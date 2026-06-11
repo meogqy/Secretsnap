@@ -150,13 +150,26 @@ final class BiometricVaultProtectionHandler {
 
     private func saveKEKToKeychain(_ kek: Data) throws {
         reset()
-        let query: [String: Any] = [
+        var aclError: Unmanaged<CFError>?
+        // .biometryCurrentSet: invalidate this Keychain item if a new fingerprint/face is enrolled.
+        // Parity with Android's setInvalidatedByBiometricEnrollment(true).
+        let access: SecAccessControl? = SecAccessControlCreateWithFlags(
+            kCFAllocatorDefault,
+            kSecAttrAccessibleWhenUnlockedThisDeviceOnly,
+            [.biometryCurrentSet],
+            &aclError
+        )
+        var query: [String: Any] = [
             kSecClass as String: kSecClassGenericPassword,
             kSecAttrService as String: keychainService,
             kSecAttrAccount as String: keychainAccount,
-            kSecValueData as String: kek,
-            kSecAttrAccessible as String: kSecAttrAccessibleWhenUnlockedThisDeviceOnly
+            kSecValueData as String: kek
         ]
+        if let access {
+            query[kSecAttrAccessControl as String] = access
+        } else {
+            query[kSecAttrAccessible as String] = kSecAttrAccessibleWhenUnlockedThisDeviceOnly
+        }
         let status = SecItemAdd(query as CFDictionary, nil)
         guard status == errSecSuccess else { throw CryptoError.keyDerivationFailed }
     }

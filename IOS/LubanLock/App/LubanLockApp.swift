@@ -35,6 +35,8 @@ struct RootView: View {
     @Environment(\.modelContext) private var modelContext
     @State private var showShareImportDialog = false
     @State private var pendingShareCount = 0
+    @State private var showWhatsNew = false
+    @ObservedObject private var config = AppConfig.shared
 
     var body: some View {
         Group {
@@ -53,7 +55,10 @@ struct RootView: View {
         .screenshotProtection()
         .onAppear { checkPendingShares() }
         .onChange(of: coordinator.route) { _, route in
-            if route == .main { checkPendingShares() }
+            if route == .main {
+                checkPendingShares()
+                checkWhatsNew()
+            }
         }
         .alert("导入共享文件", isPresented: $showShareImportDialog) {
             Button("导入 \(pendingShareCount) 个文件") {
@@ -62,6 +67,25 @@ struct RootView: View {
             Button(L10n.cancel, role: .cancel) { clearPendingShares() }
         } message: {
             Text("确定要导入 \(pendingShareCount) 个文件吗？")
+        }
+        .sheet(isPresented: $showWhatsNew) {
+            NewFeaturesSheet(
+                version: WhatsNew.currentVersion,
+                features: WhatsNew.currentFeatures,
+                onDismiss: { config.lastShownFeatureVersion = WhatsNew.currentVersion }
+            )
+        }
+    }
+
+    private func checkWhatsNew() {
+        guard !WhatsNew.currentVersion.isEmpty,
+              config.lastShownFeatureVersion != WhatsNew.currentVersion else { return }
+        // Defer slightly so the sheet doesn't compete with main-tab animation.
+        Task {
+            try? await Task.sleep(nanoseconds: 600_000_000)
+            if coordinator.route == .main {
+                showWhatsNew = true
+            }
         }
     }
 

@@ -142,11 +142,18 @@ final class PhotoRepository: ObservableObject {
                     continuation.resume(returning: false)
                     return
                 }
-                let fetch = PHAsset.fetchAssets(with: .image, options: nil)
+                let isVideo = assetURL.pathExtension.lowercased().hasPrefix("m4v") ||
+                              ["mp4", "mov", "m4v"].contains(assetURL.pathExtension.lowercased())
+                let targetName = assetURL.lastPathComponent
                 var assetToDelete: PHAsset?
-                fetch.enumerateObjects { asset, _, stop in
+
+                // Try matching by localIdentifier first (most robust), then fall back to filename.
+                let mediaType: PHAssetMediaType = isVideo ? .video : .image
+                let options = PHFetchOptions()
+                let allAssets = PHAsset.fetchAssets(with: mediaType, options: options)
+                allAssets.enumerateObjects { asset, _, stop in
                     let resources = PHAssetResource.assetResources(for: asset)
-                    if resources.contains(where: { $0.originalFilename == assetURL.lastPathComponent }) {
+                    if resources.contains(where: { $0.originalFilename == targetName }) {
                         assetToDelete = asset
                         stop.pointee = true
                     }

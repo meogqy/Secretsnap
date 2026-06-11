@@ -80,20 +80,24 @@ struct AlbumDetailView: View {
         return photoRepo.sortedPhotos(items, sort: sort, refs: refs)
     }
 
+    private var pinnedUUIDs: Set<String> {
+        Set(allRefs.filter { $0.albumUUID == album.uuid && $0.pinned }.map { $0.photoUUID })
+    }
+
     var body: some View {
         ScrollView {
             LazyVGrid(columns: [GridItem(.adaptive(minimum: 110), spacing: 2)], spacing: 2) {
                 ForEach(photos, id: \.uuid) { photo in
                     Group {
                         if selectionMode {
-                            PhotoTileView(photo: photo, isSelected: selectedIDs.contains(photo.uuid), selectionMode: true)
+                            PhotoTileView(photo: photo, isSelected: selectedIDs.contains(photo.uuid), selectionMode: true, isPinned: pinnedUUIDs.contains(photo.uuid))
                                 .onTapGesture {
                                     if selectedIDs.contains(photo.uuid) { selectedIDs.remove(photo.uuid) }
                                     else { selectedIDs.insert(photo.uuid) }
                                 }
                         } else {
                             NavigationLink(value: photo.uuid) {
-                                PhotoTileView(photo: photo, isSelected: false, selectionMode: false)
+                                PhotoTileView(photo: photo, isSelected: false, selectionMode: false, isPinned: pinnedUUIDs.contains(photo.uuid))
                             }
                             .buttonStyle(.plain)
                         }
@@ -145,7 +149,7 @@ struct AlbumDetailView: View {
         }
         .navigationDestination(for: String.self) { uuid in
             if let photo = photos.first(where: { $0.uuid == uuid }) {
-                ImageViewerView(photos: photos, initialPhoto: photo)
+                ImageViewerView(photos: photos, initialPhoto: photo, album: album)
             }
         }
     }
@@ -206,19 +210,36 @@ struct AlbumPickerSheet: View {
 struct ImageViewerView: View {
     let photos: [PhotoItem]
     let initialPhoto: PhotoItem
+    let album: AlbumItem?
+    var onDelete: ((PhotoItem) -> Void)? = nil
 
     @State private var currentUUID: String
     @State private var showDetails = false
+    @State private var showDeleteConfirm = false
+    @Environment(\.dismiss) private var dismiss
     @ObservedObject private var config = AppConfig.shared
+    @Environment(\.modelContext) private var modelContext
 
-    init(photos: [PhotoItem], initialPhoto: PhotoItem) {
+    init(photos: [PhotoItem], initialPhoto: PhotoItem, album: AlbumItem? = nil, onDelete: ((PhotoItem) -> Void)? = nil) {
         self.photos = photos
         self.initialPhoto = initialPhoto
+        self.album = album
+        self.onDelete = onDelete
         _currentUUID = State(initialValue: initialPhoto.uuid)
     }
 
     private var currentPhoto: PhotoItem? {
         photos.first { $0.uuid == currentUUID }
+    }
+
+    private var currentPinned: Bool {
+        guard let album, let photo = currentPhoto else { return false }
+        let photoUUID = photo.uuid
+        let albumUUID = album.uuid
+        let refs = (try? modelContext.fetch(
+            FetchDescriptor<AlbumPhotoRef>(predicate: #Predicate { $0.albumUUID == albumUUID && $0.photoUUID == photoUUID })
+        )) ?? []
+        return refs.first?.pinned ?? false
     }
 
     var body: some View {
@@ -231,18 +252,62 @@ struct ImageViewerView: View {
         .tabViewStyle(.page(indexDisplayMode: .never))
         .background(Color.black)
         .toolbar {
+            ToolbarItem(placement: .topBarLeading) {
+                Button {
+                    dismiss()
+                } label: {
+                    Image(systemName: "chevron.left")
+                        .foregroundStyle(.white)
+                }
+            }
+            ToolbarItem(placement: .topBarTrailing) {
+                Button { showDeleteConfirm = true } label: {
+                    Image(systemName: "trash")
+                        .foregroundStyle(.white)
+                }
+            }
             ToolbarItem(placement: .topBarTrailing) {
                 Button { showDetails = true } label: {
                     Image(systemName: "info.circle")
+                        .foregroundStyle(.white)
+                }
+            }
+            if album != nil {
+                ToolbarItem(placement: .topBarTrailing) {
+                    Button { togglePin() } label: {
+                        Image(systemName: currentPinned ? "pin.fill" : "pin")
+                            .foregroundStyle(.white)
+                    }
                 }
             }
         }
         .toolbarBackground(.hidden, for: .navigationBar)
+        .alert(L10n.delete, isPresented: $showDeleteConfirm) {
+            Button(L10n.delete, role: .destructive) { deleteCurrent() }
+            Button(L10n.cancel, role: .cancel) {}
+        } message: {
+            Text("确定要删除这张\(currentPhoto?.type.isVideo == true ? "视频" : "照片")吗？此操作不可撤销。")
+        }
         .sheet(isPresented: $showDetails) {
             if let photo = currentPhoto {
                 PhotoDetailsSheet(photo: photo)
             }
         }
+    }
+
+    private func togglePin() {
+        guard let album, let photo = currentPhoto else { return }
+        try? AlbumRepository().setPinned(photos: [photo], album: album, pinned: !currentPinned, modelContext: modelContext)
+    }
+
+    private func deleteCurrent() {
+        guard let photo = currentPhoto else { return }
+        if let onDelete {
+            onDelete(photo)
+        } else {
+            try? PhotoRepository().delete(photos: [photo], modelContext: modelContext)
+        }
+        dismiss()
     }
 }
 

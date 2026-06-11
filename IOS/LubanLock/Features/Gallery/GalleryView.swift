@@ -41,6 +41,7 @@ struct GalleryView: View {
     @State private var importResultMessage = ""
     @State private var importSuccessCount = 0
     @State private var importFailureCount = 0
+    @State private var importCancelled = false
 
     private let photoRepo = PhotoRepository()
 
@@ -142,7 +143,8 @@ struct GalleryView: View {
                     progress: importProgress,
                     status: importStatus,
                     isFinished: importProgress >= 1,
-                    onClose: { showImportProgress = false; pickerItems = [] }
+                    onClose: { showImportProgress = false; pickerItems = [] },
+                    onCancel: { importCancelled = true }
                 )
             }
             .alert(L10n.importLabel, isPresented: $showImportResult) {
@@ -235,8 +237,10 @@ struct GalleryView: View {
         importStatus = L10n.preparing
         importSuccessCount = 0
         importFailureCount = 0
+        importCancelled = false
 
         for (index, item) in items.enumerated() {
+            if importCancelled { break }
             importStatus = "\(index + 1) / \(items.count)"
             do {
                 if let data = try await item.loadTransferable(type: Data.self) {
@@ -262,8 +266,10 @@ struct GalleryView: View {
             }
             importProgress = Double(index + 1) / Double(items.count)
         }
-        importStatus = L10n.finished
-        if importFailureCount > 0 {
+        importStatus = importCancelled ? "已取消" : L10n.finished
+        if importCancelled {
+            importResultMessage = "已取消，导入 \(importSuccessCount) 项"
+        } else if importFailureCount > 0 {
             importResultMessage = "成功 \(importSuccessCount) 项，失败 \(importFailureCount) 项"
         } else {
             importResultMessage = "成功导入 \(importSuccessCount) 项"
@@ -289,6 +295,7 @@ struct PhotoTileView: View {
     let photo: PhotoItem
     let isSelected: Bool
     let selectionMode: Bool
+    var isPinned: Bool = false
 
     @State private var thumbnail: UIImage?
 
@@ -318,6 +325,17 @@ struct PhotoTileView: View {
                     .shadow(radius: 2)
                     .padding(6)
                     .frame(maxWidth: .infinity, maxHeight: .infinity, alignment: .bottomLeading)
+            }
+
+            if isPinned {
+                Image(systemName: "pin.fill")
+                    .font(.caption2)
+                    .foregroundStyle(.white)
+                    .padding(4)
+                    .background(Color.black.opacity(0.5))
+                    .clipShape(Circle())
+                    .padding(4)
+                    .frame(maxWidth: .infinity, maxHeight: .infinity, alignment: .topTrailing)
             }
 
             if selectionMode {

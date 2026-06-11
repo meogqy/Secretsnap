@@ -92,6 +92,9 @@ final class AppConfig: ObservableObject {
     @Published var imageViewerPlaybackSpeed: Float {
         didSet { defaults.set(imageViewerPlaybackSpeed, forKey: Keys.playbackSpeed) }
     }
+    @Published var lastShownFeatureVersion: String {
+        didSet { defaults.set(lastShownFeatureVersion, forKey: Keys.lastFeatureVersion) }
+    }
 
     var justFinishedSetup = false
     private(set) var backgroundTimestamp: Date?
@@ -112,6 +115,7 @@ final class AppConfig: ObservableObject {
         static let gallerySortOrder = "sort^galleryOrder"
         static let albumSortField = "sort^albumField"
         static let albumSortOrder = "sort^albumOrder"
+        static let lastFeatureVersion = "system^lastFeatureVersion"
     }
 
     private init() {
@@ -127,6 +131,7 @@ final class AppConfig: ObservableObject {
         imageViewerLoopVideos = defaults.bool(forKey: Keys.loopVideos)
         imageViewerMuteVideoPlayer = defaults.bool(forKey: Keys.muteVideos)
         imageViewerPlaybackSpeed = defaults.object(forKey: Keys.playbackSpeed) as? Float ?? 1.0
+        lastShownFeatureVersion = defaults.string(forKey: Keys.lastFeatureVersion) ?? ""
     }
 
     func gallerySort() -> SortPreference {

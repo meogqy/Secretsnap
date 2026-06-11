@@ -12,6 +12,7 @@
 		25BB0CDD34540C8F44E43E38 /* VaultService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1E99AEDA655B3F2F421122DF /* VaultService.swift */; };
 		341EC697CB50613763062261 /* AppConfig.swift in Sources */ = {isa = PBXBuildFile; fileRef = F127D8ECB0F3C3CBA097D0F1 /* AppConfig.swift */; };
 		51CF22F07B307AAC8001856E /* LubanLockShareExtension.appex in Embed Foundation Extensions */ = {isa = PBXBuildFile; fileRef = FFFCE091D02A0B57B35405EF /* LubanLockShareExtension.appex */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
+		5736FEE81975BAC1EB3D2790 /* NewFeaturesSheet.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9F588FF70F6BA92E281AFE42 /* NewFeaturesSheet.swift */; };
 		5A01DD2FAC123028E82A8D82 /* AppCoordinator.swift in Sources */ = {isa = PBXBuildFile; fileRef = BAFF706367FC192EC67F527E /* AppCoordinator.swift */; };
 		5C1EF35CBCA5AD28BF051FC8 /* GalleryView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 071411E8B1C5DEABB4D32A69 /* GalleryView.swift */; };
 		5ED32C720C57CE434F92C8C8 /* ShareViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = C2845D081FA53AFDC1A9594A /* ShareViewController.swift */; };
@@ -21,11 +22,13 @@
 		ABB04DDFF1484AB1A743F7E2 /* SessionRepository.swift in Sources */ = {isa = PBXBuildFile; fileRef = E80073BD99978B1ABEC35B7C /* SessionRepository.swift */; };
 		CC0163782E773257D8262C50 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 1FEFC3967CD5DF19D9A6DA2C /* Assets.xcassets */; };
 		D06AB8F7C78425FF1C7C3703 /* SettingsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3F8FB4DE7F3BE360C73E928C /* SettingsView.swift */; };
+		D42FA382F2CAD7CBC475E857 /* LegacyMigrationService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 67B97F3A684A69E92BF4E5B3 /* LegacyMigrationService.swift */; };
 		E02E8CB1C5BC3C505765CC65 /* Models.swift in Sources */ = {isa = PBXBuildFile; fileRef = 39DDA16DE156CFB10B4BD12B /* Models.swift */; };
 		EC2B58622CB43168AB4053D5 /* LubanLockApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 785BBA50BE9B0DDF10E2951C /* LubanLockApp.swift */; };
 		EE8D93C8C7A039895AFB5394 /* CbcCryptoEngine.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6D65A248BC5997862F60F360 /* CbcCryptoEngine.swift */; };
 		F154E32B86E85F526A07AAF7 /* AuthViews.swift in Sources */ = {isa = PBXBuildFile; fileRef = 40700E85767C155C8A5A295F /* AuthViews.swift */; };
 		FB91DB40CCB0C1201205E5E5 /* PhotoRepository.swift in Sources */ = {isa = PBXBuildFile; fileRef = D8C81A3CD69986F5821913CE /* PhotoRepository.swift */; };
+		FBD268B80F07798832E908F2 /* LegacyCryptoEngine.swift in Sources */ = {isa = PBXBuildFile; fileRef = 01017740C2D9A281111974EE /* LegacyCryptoEngine.swift */; };
 		FD1228D8C592E8C5FC7E12A6 /* AlbumsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = CCA2887B3DAD74BAD46A5079 /* AlbumsView.swift */; };
 /* End PBXBuildFile section */
 
@@ -54,6 +57,7 @@
 /* End PBXCopyFilesBuildPhase section */
 
 /* Begin PBXFileReference section */
+		01017740C2D9A281111974EE /* LegacyCryptoEngine.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LegacyCryptoEngine.swift; sourceTree = "<group>"; };
 		071411E8B1C5DEABB4D32A69 /* GalleryView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GalleryView.swift; sourceTree = "<group>"; };
 		0DAF4D7E6E627F31385AB2E7 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = Info.plist; sourceTree = "<group>"; };
 		1D18F5E8495160E1651AD179 /* LubanLockShareExtension.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = LubanLockShareExtension.entitlements; sourceTree = "<group>"; };
@@ -66,10 +70,12 @@
 		3F8FB4DE7F3BE360C73E928C /* SettingsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SettingsView.swift; sourceTree = "<group>"; };
 		40700E85767C155C8A5A295F /* AuthViews.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AuthViews.swift; sourceTree = "<group>"; };
 		672DEE2F2A03540AB7C465EF /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = Info.plist; sourceTree = "<group>"; };
+		67B97F3A684A69E92BF4E5B3 /* LegacyMigrationService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LegacyMigrationService.swift; sourceTree = "<group>"; };
 		6D65A248BC5997862F60F360 /* CbcCryptoEngine.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CbcCryptoEngine.swift; sourceTree = "<group>"; };
 		785BBA50BE9B0DDF10E2951C /* LubanLockApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LubanLockApp.swift; sourceTree = "<group>"; };
+		9F588FF70F6BA92E281AFE42 /* NewFeaturesSheet.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NewFeaturesSheet.swift; sourceTree = "<group>"; };
 		A5375D06FFF1EB0531E9DF23 /* VaultFileStorage.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = VaultFileStorage.swift; sourceTree = "<group>"; };
-		B08A2622702D70432A1420BD /* LubanLock.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = LubanLock.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		B08A2622702D70432A1420BD /* LubanLock.app */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.application; path = LubanLock.app; sourceTree = BUILT_PRODUCTS_DIR; };
 		BAFF706367FC192EC67F527E /* AppCoordinator.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppCoordinator.swift; sourceTree = "<group>"; };
 		C2845D081FA53AFDC1A9594A /* ShareViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ShareViewController.swift; sourceTree = "<group>"; };
 		CBE0AA8587131E58953636E6 /* BackupService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BackupService.swift; sourceTree = "<group>"; };
@@ -78,7 +84,7 @@
 		E80073BD99978B1ABEC35B7C /* SessionRepository.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SessionRepository.swift; sourceTree = "<group>"; };
 		E88B104706FC2163F68B47F8 /* L10n.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = L10n.swift; sourceTree = "<group>"; };
 		F127D8ECB0F3C3CBA097D0F1 /* AppConfig.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppConfig.swift; sourceTree = "<group>"; };
-		FFFCE091D02A0B57B35405EF /* LubanLockShareExtension.appex */ = {isa = PBXFileReference; explicitFileType = "wrapper.app-extension"; includeInIndex = 0; path = LubanLockShareExtension.appex; sourceTree = BUILT_PRODUCTS_DIR; };
+		FFFCE091D02A0B57B35405EF /* LubanLockShareExtension.appex */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = "wrapper.app-extension"; path = LubanLockShareExtension.appex; sourceTree = BUILT_PRODUCTS_DIR; };
 /* End PBXFileReference section */
 
 /* Begin PBXGroup section */
@@ -110,6 +116,7 @@
 		2F215FE6D41869450F39287F /* Settings */ = {
 			isa = PBXGroup;
 			children = (
+				9F588FF70F6BA92E281AFE42 /* NewFeaturesSheet.swift */,
 				3F8FB4DE7F3BE360C73E928C /* SettingsView.swift */,
 			);
 			path = Settings;
@@ -184,6 +191,7 @@
 			isa = PBXGroup;
 			children = (
 				6D65A248BC5997862F60F360 /* CbcCryptoEngine.swift */,
+				01017740C2D9A281111974EE /* LegacyCryptoEngine.swift */,
 				E80073BD99978B1ABEC35B7C /* SessionRepository.swift */,
 				1E99AEDA655B3F2F421122DF /* VaultService.swift */,
 			);
@@ -243,6 +251,7 @@
 			isa = PBXGroup;
 			children = (
 				CBE0AA8587131E58953636E6 /* BackupService.swift */,
+				67B97F3A684A69E92BF4E5B3 /* LegacyMigrationService.swift */,
 				D8C81A3CD69986F5821913CE /* PhotoRepository.swift */,
 				A5375D06FFF1EB0531E9DF23 /* VaultFileStorage.swift */,
 			);
@@ -305,6 +314,14 @@
 			attributes = {
 				BuildIndependentTargetsInParallel = YES;
 				LastUpgradeCheck = 1500;
+				TargetAttributes = {
+					D86849F54A5FD5C5EAA30091 = {
+						DevelopmentTeam = "";
+					};
+					ED66DDE614A208E6454E43A2 = {
+						DevelopmentTeam = "";
+					};
+				};
 			};
 			buildConfigurationList = E25A0E6B90BE57A3D78648EA /* Build configuration list for PBXProject "LubanLock" */;
 			developmentRegion = en;
@@ -358,8 +375,11 @@
 				EE8D93C8C7A039895AFB5394 /* CbcCryptoEngine.swift in Sources */,
 				5C1EF35CBCA5AD28BF051FC8 /* GalleryView.swift in Sources */,
 				74919677BFEC6BF48760463B /* L10n.swift in Sources */,
+				FBD268B80F07798832E908F2 /* LegacyCryptoEngine.swift in Sources */,
+				D42FA382F2CAD7CBC475E857 /* LegacyMigrationService.swift in Sources */,
 				EC2B58622CB43168AB4053D5 /* LubanLockApp.swift in Sources */,
 				E02E8CB1C5BC3C505765CC65 /* Models.swift in Sources */,
+				5736FEE81975BAC1EB3D2790 /* NewFeaturesSheet.swift in Sources */,
 				FB91DB40CCB0C1201205E5E5 /* PhotoRepository.swift in Sources */,
 				ABB04DDFF1484AB1A743F7E2 /* SessionRepository.swift in Sources */,
 				D06AB8F7C78425FF1C7C3703 /* SettingsView.swift in Sources */,
@@ -385,7 +405,6 @@
 			isa = XCBuildConfiguration;
 			buildSettings = {
 				CODE_SIGN_ENTITLEMENTS = LubanLockShareExtension/LubanLockShareExtension.entitlements;
-				DEVELOPMENT_TEAM = MCGKA3J844;
 				INFOPLIST_FILE = LubanLockShareExtension/Info.plist;
 				LD_RUNPATH_SEARCH_PATHS = (
 					"$(inherited)",
@@ -402,7 +421,6 @@
 			isa = XCBuildConfiguration;
 			buildSettings = {
 				CODE_SIGN_ENTITLEMENTS = LubanLockShareExtension/LubanLockShareExtension.entitlements;
-				DEVELOPMENT_TEAM = MCGKA3J844;
 				INFOPLIST_FILE = LubanLockShareExtension/Info.plist;
 				LD_RUNPATH_SEARCH_PATHS = (
 					"$(inherited)",
@@ -468,7 +486,6 @@
 				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
 				GCC_WARN_UNUSED_FUNCTION = YES;
 				GCC_WARN_UNUSED_VARIABLE = YES;
-				INFOPLIST_KEY_CFBundleDisplayName = "鲁班锁";
 				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.photography";
 				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
 				MARKETING_VERSION = 1.0.0;
@@ -530,7 +547,6 @@
 				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
 				GCC_WARN_UNUSED_FUNCTION = YES;
 				GCC_WARN_UNUSED_VARIABLE = YES;
-				INFOPLIST_KEY_CFBundleDisplayName = "鲁班锁";
 				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.photography";
 				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
 				MARKETING_VERSION = 1.0.0;
@@ -550,7 +566,6 @@
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				CODE_SIGN_ENTITLEMENTS = LubanLock/Resources/LubanLock.entitlements;
 				CODE_SIGN_IDENTITY = "iPhone Developer";
-				DEVELOPMENT_TEAM = MCGKA3J844;
 				ENABLE_PREVIEWS = YES;
 				INFOPLIST_FILE = LubanLock/Resources/Info.plist;
 				LD_RUNPATH_SEARCH_PATHS = (
@@ -569,7 +584,6 @@
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				CODE_SIGN_ENTITLEMENTS = LubanLock/Resources/LubanLock.entitlements;
 				CODE_SIGN_IDENTITY = "iPhone Developer";
-				DEVELOPMENT_TEAM = MCGKA3J844;
 				ENABLE_PREVIEWS = YES;
 				INFOPLIST_FILE = LubanLock/Resources/Info.plist;
 				LD_RUNPATH_SEARCH_PATHS = (

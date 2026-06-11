@@ -8,6 +8,12 @@ export default defineConfig(({ mode }) => {
 
   return {
     plugins: [vue()],
+    // Use relative asset URLs so the same bundle can be served at
+    // /admin/ or /pricing/ without vite having to know the prefix.
+    // The caddy file_server / FastAPI StaticFiles mount always uses
+    // the same dist, but the browser resolves './assets/X.js'
+    // relative to whatever URL it's currently on.
+    base: './',
     resolve: {
       alias: {
         '@': fileURLToPath(new URL('./src', import.meta.url))

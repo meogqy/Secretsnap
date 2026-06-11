@@ -73,6 +73,7 @@ struct ProcessSheet: View {
     let status: String
     let isFinished: Bool
     let onClose: () -> Void
+    var onCancel: (() -> Void)? = nil
 
     var body: some View {
         NavigationStack {
@@ -84,6 +85,9 @@ struct ProcessSheet: View {
                 if isFinished {
                     Button(L10n.close, action: onClose)
                         .buttonStyle(PrimaryButtonStyle())
+                } else if let onCancel {
+                    Button(L10n.cancel, role: .cancel, action: onCancel)
+                        .buttonStyle(.bordered)
                 }
             }
             .padding()

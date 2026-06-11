@@ -8,10 +8,20 @@ struct SettingsView: View {
     @ObservedObject private var config = AppConfig.shared
     @State private var showChangePassword = false
     @State private var showResetConfirm = false
+    @State private var showResetPasswordConfirm = false
+    @State private var resetPassword = ""
     @State private var showBackupProgress = false
     @State private var backupProgress: Double = 0
+    @State private var showBackupResult = false
+    @State private var backupResultMessage = ""
     @State private var showRestorePicker = false
     @State private var restoreURL: URL?
+    @State private var showRestorePassword = false
+    @State private var restorePassword = ""
+    @State private var showRestoreProgress = false
+    @State private var restoreProgress: Double = 0
+    @State private var showRestoreResult = false
+    @State private var restoreResultMessage = ""
     @State private var showBackupPassword = false
     @State private var backupPassword = ""
 
@@ -61,10 +71,14 @@ struct SettingsView: View {
                     Button(L10n.backup) {
                         showBackupPassword = true
                     }
+                    Button("恢复备份") {
+                        showRestorePicker = true
+                    }
                     Toggle(L10n.deleteImported, isOn: $config.deleteImportedFiles)
                     Toggle(L10n.deleteExported, isOn: $config.deleteExportedFiles)
                     Button(L10n.resetVault, role: .destructive) {
-                        showResetConfirm = true
+                        resetPassword = ""
+                        showResetPasswordConfirm = true
                     }
                 } header: {
                     Text(L10n.categoryAdvanced)
@@ -92,6 +106,13 @@ struct SettingsView: View {
             } message: {
                 Text(L10n.resetConfirm)
             }
+            .alert("确认密码", isPresented: $showResetPasswordConfirm) {
+                SecureField(L10n.password, text: $resetPassword)
+                Button(L10n.continue) { confirmReset() }
+                Button(L10n.cancel, role: .cancel) {}
+            } message: {
+                Text("请输入当前密码以确认重置保险库")
+            }
             .alert("备份密码", isPresented: $showBackupPassword) {
                 SecureField(L10n.password, text: $backupPassword)
                 Button(L10n.continue) { createBackup() }
@@ -105,6 +126,45 @@ struct SettingsView: View {
                     isFinished: backupProgress >= 1,
                     onClose: { showBackupProgress = false }
                 )
+            }
+            .alert(L10n.backup, isPresented: $showBackupResult) {
+                Button(L10n.ok) { showBackupResult = false }
+            } message: {
+                Text(backupResultMessage)
+            }
+            .fileImporter(
+                isPresented: $showRestorePicker,
+                allowedContentTypes: [.zip],
+                allowsMultipleSelection: false
+            ) { result in
+                switch result {
+                case .success(let urls):
+                    if let url = urls.first {
+                        restoreURL = url
+                        showRestorePassword = true
+                    }
+                case .failure:
+                    break
+                }
+            }
+            .alert("恢复备份密码", isPresented: $showRestorePassword) {
+                SecureField(L10n.password, text: $restorePassword)
+                Button(L10n.continue) { startRestore() }
+                Button(L10n.cancel, role: .cancel) {}
+            }
+            .sheet(isPresented: $showRestoreProgress) {
+                ProcessSheet(
+                    title: "恢复备份",
+                    progress: restoreProgress,
+                    status: restoreProgress >= 1 ? L10n.finished : L10n.preparing,
+                    isFinished: restoreProgress >= 1,
+                    onClose: { showRestoreProgress = false }
+                )
+            }
+            .alert("恢复备份", isPresented: $showRestoreResult) {
+                Button(L10n.ok) { showRestoreResult = false }
+            } message: {
+                Text(restoreResultMessage)
             }
         }
     }
@@ -134,13 +194,57 @@ struct SettingsView: View {
                 password: backupPassword,
                 onProgress: { backupProgress = $0 }
             )
+            backupResultMessage = "已生成备份：\(url.lastPathComponent)"
+            showBackupResult = true
             let activityVC = UIActivityViewController(activityItems: [url], applicationActivities: nil)
             if let scene = UIApplication.shared.connectedScenes.first as? UIWindowScene,
                let root = scene.windows.first?.rootViewController {
                 root.present(activityVC, animated: true)
             }
         } catch {
+            backupResultMessage = "备份失败：\(error.localizedDescription)"
+            showBackupResult = true
             backupProgress = 1
+        }
+        backupPassword = ""
+    }
+
+    private func startRestore() {
+        guard let url = restoreURL else { return }
+        showRestorePassword = false
+        showRestoreProgress = true
+        restoreProgress = 0
+        let password = restorePassword
+        restorePassword = ""
+
+        Task {
+            do {
+                _ = try BackupService.shared.validateBackup(at: url, password: password)
+                try await BackupService.shared.restoreBackup(
+                    from: url,
+                    password: password,
+                    modelContext: modelContext,
+                    onProgress: { restoreProgress = $0 }
+                )
+                restoreResultMessage = "恢复成功"
+            } catch {
+                restoreResultMessage = "恢复失败：\(error.localizedDescription)"
+            }
+            showRestoreResult = true
+        }
+    }
+
+    private func confirmReset() {
+        let password = resetPassword
+        resetPassword = ""
+        Task {
+            do {
+                _ = try await VaultService.shared.unlock(request: .password(password))
+                try? coordinator.resetApp(modelContext: modelContext)
+            } catch {
+                resetPassword = ""
+                showResetPasswordConfirm = false
+            }
         }
     }
 }
