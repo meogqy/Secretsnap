@@ -1,0 +1,21 @@
+# Editor
+.vscode/
+.idea/
+
+# Node
+node_modules/
+.pnpm-store/
+
+# Build
+dist/
+*.log
+.cache/
+
+# OS
+.DS_Store
+
+# Local env
+.env
+.env.local
+.env.development
+.env.production

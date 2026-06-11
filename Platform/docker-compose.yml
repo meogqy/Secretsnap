@@ -1,0 +1,74 @@
+# =============================================================
+# Luban Platform — FastAPI + Vue SPA in a single image
+# =============================================================
+# Production (default):
+#   Connects to the shared `central-postgres` container on the host
+#   (defined by the pandas-shared-infra convention).
+#
+# Local dev with bundled PG:
+#   docker compose --profile dev up
+# =============================================================
+
+x-api-vars: &api-vars
+  # 'host.docker.internal' is the gateway the host exposes for the central
+  # container's published 5432 port. We use the container's bridge IP at
+  # build/runtime of this compose so it's stable across reboots of central.
+  DATABASE_URL: postgresql+asyncpg://luban_api:luban_api@host.docker.internal:5432/luban
+  APP_ENV: production
+  APP_BASE_URL: https://luban.meogqy.com
+  HEARTBEAT_GRACE_HOURS: "24"
+  BIND_CODE_TO_DEVICE: "true"
+  ACTIVATION_RATE_LIMIT: "5"
+  FREE_TIER_QUOTA: "10"
+
+services:
+  api:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    image: luban-platform:latest
+    container_name: luban-api
+    restart: unless-stopped
+    # Bind only to host loopback so Caddy (on the host) can reverse-proxy it.
+    # Other containers on the host network can still reach it.
+    network_mode: host
+    environment:
+      <<: *api-vars
+      # SECRET_KEY / SIGNING_KEY / ADMIN_PASSWORD should be provided by an
+      # env_file at deploy time, e.g. .env.production. They are intentionally
+      # not committed to git.
+    env_file:
+      - path: ./.env.production
+        required: false
+    volumes:
+      # Mount the SPA so live-edits to web/dist are picked up without a
+      # rebuild (in dev). In prod we don't need this — the image already
+      # contains the dist — but it doesn't hurt to keep it for hotfixes.
+      - ./web/dist:/app/web/dist:ro
+    healthcheck:
+      test: ["CMD", "curl", "-fsS", "http://127.0.0.1:8800/health"]
+      interval: 30s
+      timeout: 5s
+      retries: 3
+      start_period: 10s
+
+  # ------- Optional: bundled PG for local dev -------
+  postgres:
+    profiles: ["dev"]
+    image: postgres:16-alpine
+    environment:
+      POSTGRES_USER: luban_api
+      POSTGRES_PASSWORD: luban_api
+      POSTGRES_DB: luban
+    volumes:
+      - pgdata:/var/lib/postgresql/data
+    ports:
+      - "5432:5432"
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U luban_api -d luban"]
+      interval: 5s
+      timeout: 3s
+      retries: 10
+
+volumes:
+  pgdata:

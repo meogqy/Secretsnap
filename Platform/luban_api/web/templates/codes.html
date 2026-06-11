@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>所有卡密 · 鲁班锁后台</title>
+<style>
+  :root{--bg:#0f0d1a;--card:#1a1633;--txt:#ECE6F4;--muted:#B0A8C0;--grad1:#6750A4;--grad2:#9575CD;--good:#7fc77f;--bad:#e57373;--border:rgba(255,255,255,.08)}
+  *{box-sizing:border-box}
+  body{margin:0;padding:0;font-family:-apple-system,BlinkMacSystemFont,"PingFang SC",sans-serif;background:var(--bg);color:var(--txt);line-height:1.6}
+  .wrap{max-width:1200px;margin:0 auto;padding:24px}
+  header{display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid var(--border);padding-bottom:14px;margin-bottom:24px}
+  header h1{font-size:20px;margin:0}
+  header a{color:var(--muted);text-decoration:none;font-size:13px;padding:6px 12px;border:1px solid var(--border);border-radius:6px;margin-left:6px}
+  .filter{background:var(--card);border:1px solid var(--border);border-radius:10px;padding:14px;margin-bottom:14px;display:flex;gap:10px;align-items:end;flex-wrap:wrap}
+  .filter label{display:flex;flex-direction:column;font-size:12px;color:var(--muted)}
+  .filter input,.filter select{padding:6px 10px;background:#0f0d1a;border:1px solid var(--border);border-radius:6px;color:var(--txt);font-size:13px}
+  .filter button{padding:7px 14px;background:linear-gradient(135deg,var(--grad1),var(--grad2));color:#fff;border:0;border-radius:6px;cursor:pointer;font-size:13px}
+  table{width:100%;border-collapse:collapse;font-size:12px}
+  th{text-align:left;padding:8px;color:var(--muted);font-weight:500;border-bottom:1px solid var(--border);background:rgba(255,255,255,.02)}
+  td{padding:8px;border-bottom:1px solid var(--border);font-family:ui-monospace,Menlo,monospace}
+  .tag{display:inline-block;padding:2px 7px;border-radius:4px;font-size:11px;font-weight:600}
+  .tag-MONTHLY{background:rgba(149,117,205,.2);color:var(--grad2)}
+  .tag-YEARLY{background:rgba(127,199,127,.15);color:var(--good)}
+  .tag-LIFETIME{background:rgba(255,200,80,.15);color:#ffd97a}
+  .consumed{color:var(--good)}
+  .revoked{color:var(--bad)}
+  form.inline{display:inline}
+  button.revoke{padding:4px 8px;background:transparent;color:var(--bad);border:1px solid var(--bad);border-radius:4px;cursor:pointer;font-size:11px}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <h1>所有卡密 (最近 200 条)</h1>
+    <nav>
+      <a href="/admin/">← 返回首页</a>
+    </nav>
+  </header>
+
+  <form class="filter" method="get" action="/admin/codes">
+    <label>套餐
+      <select name="tier">
+        <option value="">— 全部 —</option>
+        {% for t in tiers %}
+        <option value="{{ t.value }}" {% if tier and tier.value == t.value %}selected{% endif %}>{{ t.value }}</option>
+        {% endfor %}
+      </select>
+    </label>
+    <label>批次
+      <input type="text" name="batch" value="{{ batch or '' }}" />
+    </label>
+    <label>状态
+      <select name="is_active">
+        <option value="">— 全部 —</option>
+        <option value="true"  {% if is_active == True %}selected{% endif %}>未使用</option>
+        <option value="false" {% if is_active == False %}selected{% endif %}>已用/已吊销</option>
+      </select>
+    </label>
+    <button type="submit">筛选</button>
+  </form>
+
+  <table>
+    <thead><tr><th>套餐</th><th>批次</th><th>状态</th><th>Code Hash</th><th>创建</th><th>激活</th><th>设备</th><th>备注</th><th></th></tr></thead>
+    <tbody>
+      {% for c in codes %}
+      <tr>
+        <td><span class="tag tag-{{ c.tier }}">{{ c.tier }}</span></td>
+        <td>{{ c.batch or '-' }}</td>
+        <td>
+          {% if c.revoked_at %}<span class="revoked">已吊销</span>
+          {% elif c.consumed_at %}<span class="consumed">已激活</span>
+          {% else %}未使用{% endif %}
+        </td>
+        <td title="{{ c.code_hash }}">{{ c.code_hash[:16] }}…</td>
+        <td>{{ c.issued_at.strftime('%m-%d %H:%M') if c.issued_at else '-' }}</td>
+        <td>{{ c.consumed_at.strftime('%m-%d %H:%M') if c.consumed_at else '-' }}</td>
+        <td title="{{ c.consumed_by_device or '' }}">{{ (c.consumed_by_device or '-')[:16] }}</td>
+        <td>{{ c.note or '-' }}</td>
+        <td>
+          {% if not c.revoked_at %}
+          <form class="inline" method="post" action="/admin/codes/{{ c.code_hash }}/revoke" onsubmit="return confirm('确定吊销?')">
+            <button class="revoke" type="submit">吊销</button>
+          </form>
+          {% endif %}
+        </td>
+      </tr>
+      {% endfor %}
+    </tbody>
+  </table>
+</div>
+</body>
+</html>

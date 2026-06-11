@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  ~   Copyright 2020-2026 Leon Latsch
+  ~
+  ~   Licensed under the Apache License, Version 2.0 (the "License");
+  ~   you may not use this file except in compliance with the License.
+  ~   You may obtain a copy of the License at
+  ~
+  ~        http://www.apache.org/licenses/LICENSE-2.0
+  ~
+  ~   Unless required by applicable law or agreed to in writing, software
+  ~   distributed under the License is distributed on an "AS IS" BASIS,
+  ~   WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+  ~   See the License for the specific language governing permissions and
+  ~   limitations under the License.
+  -->
+
+<resources>
+
+    <string name="release_title_1">焕然一新的相册体验</string>
+    <string name="release_summary_1">全屏浏览从底层重写，滑动更顺、加载更快，浏览照片前所未有的流畅。</string>
+
+    <string name="release_title_2">视频性能大幅提升</string>
+    <string name="release_summary_2">视频启动更快、缓冲更聪明、跳转更即时，长视频播放也更顺滑。</string>
+
+    <string name="release_title_3">更清晰的缩略图</string>
+    <string name="release_summary_3">缩略图清晰度显著提升，文件大小不变，相册看起来更精致。</string>
+
+    <string name="release_title_4">一键添加到相册</string>
+    <string name="release_summary_4">在全屏查看照片时，可直接加入相册，再也不用反复跳转。</string>
+
+</resources>

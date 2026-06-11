@@ -1,0 +1,28 @@
+[Unit]
+Description=Luban Platform API (FastAPI)
+After=network.target
+# We use the shared central-postgres container; no local PG dependency.
+
+[Service]
+Type=simple
+User=luban
+Group=luban
+WorkingDirectory=/opt/luban-api
+Environment="PATH=/var/lib/luban-api/venv/bin:/usr/bin"
+Environment="UV_PROJECT_ENVIRONMENT=/var/lib/luban-api/venv"
+EnvironmentFile=-/opt/luban-api/.env
+ExecStart=/var/lib/luban-api/venv/bin/uvicorn luban_api.main:app --host 127.0.0.1 --port 8800 --workers 2 --proxy-headers --forwarded-allow-ips=127.0.0.1
+Restart=on-failure
+RestartSec=3
+StandardOutput=journal
+StandardError=journal
+
+# Hardening
+NoNewPrivileges=true
+PrivateTmp=true
+ProtectSystem=full
+ProtectHome=true
+ReadWritePaths=/opt/luban-api /var/lib/luban-api
+
+[Install]
+WantedBy=multi-user.target

@@ -1,0 +1,40 @@
+// Element Plus dark-mode tweaks. Imported after the default theme.
+
+html.dark, body, #app {
+  // Element Plus uses CSS variables in v2.6+
+  --el-bg-color:           #{$color-bg-2};
+  --el-bg-color-page:      #{$color-bg-1};
+  --el-bg-color-overlay:   #{$color-bg-2};
+  --el-text-color-primary:   #{$color-text};
+  --el-text-color-regular:   #{$color-text};
+  --el-text-color-secondary: #{$color-muted};
+  --el-text-color-placeholder:#{$color-dim};
+  --el-border-color:        #{$color-border};
+  --el-border-color-light:  #{$color-border};
+  --el-border-color-lighter:#{$color-border};
+  --el-border-color-extra-light: #{$color-border};
+  --el-fill-color:        #{$color-card};
+  --el-fill-color-light:  #{$color-card};
+  --el-fill-color-blank:  #{$color-bg-2};
+  --el-color-primary:           #{$color-grad-1};
+  --el-color-primary-light-3:   #{lighten($color-grad-1, 8%)};
+  --el-color-primary-light-5:   #{lighten($color-grad-1, 16%)};
+  --el-color-primary-light-7:   #{lighten($color-grad-1, 28%)};
+  --el-color-primary-light-9:   #{lighten($color-grad-1, 44%)};
+  --el-color-primary-dark-2:    #{darken($color-grad-1, 6%)};
+}
+
+// Tables
+.el-table {
+  --el-table-bg-color: transparent;
+  --el-table-tr-bg-color: transparent;
+  --el-table-header-bg-color: rgba(255,255,255,.04);
+  --el-table-border-color: #{$color-border};
+  --el-table-header-text-color: #{$color-muted};
+}
+
+// Card
+.el-card {
+  background: $color-card;
+  border: 1px solid $color-border;
+}

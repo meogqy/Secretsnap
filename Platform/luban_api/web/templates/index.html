@@ -1,0 +1,117 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>鲁班锁 · 会员管理后台</title>
+<style>
+  :root{--bg:#0f0d1a;--card:#1a1633;--txt:#ECE6F4;--muted:#B0A8C0;--grad1:#6750A4;--grad2:#9575CD;--good:#7fc77f;--bad:#e57373;--border:rgba(255,255,255,.08)}
+  *{box-sizing:border-box}
+  body{margin:0;padding:0;font-family:-apple-system,BlinkMacSystemFont,"PingFang SC",sans-serif;background:var(--bg);color:var(--txt);line-height:1.6}
+  .wrap{max-width:1100px;margin:0 auto;padding:24px}
+  header{display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid var(--border);padding-bottom:14px;margin-bottom:24px}
+  header h1{font-size:20px;margin:0}
+  header a{color:var(--muted);text-decoration:none;font-size:13px;padding:6px 12px;border:1px solid var(--border);border-radius:6px;margin-left:6px}
+  header a:hover{color:var(--txt);border-color:var(--grad2)}
+  .stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:12px;margin-bottom:24px}
+  .stat{background:var(--card);border:1px solid var(--border);border-radius:10px;padding:14px}
+  .stat .v{font-size:24px;font-weight:700;color:var(--grad2)}
+  .stat .l{font-size:12px;color:var(--muted);text-transform:uppercase;letter-spacing:.05em}
+  section{background:var(--card);border:1px solid var(--border);border-radius:10px;padding:18px;margin-bottom:18px}
+  section h2{font-size:15px;margin:0 0 14px;font-weight:600}
+  label{display:block;margin-bottom:10px;font-size:13px}
+  label span{display:block;color:var(--muted);margin-bottom:4px}
+  input,select{padding:8px 10px;background:#0f0d1a;border:1px solid var(--border);border-radius:6px;color:var(--txt);font-size:13px;width:200px}
+  input:focus,select:focus{outline:0;border-color:var(--grad2)}
+  button{padding:9px 16px;background:linear-gradient(135deg,var(--grad1),var(--grad2));color:#fff;border:0;border-radius:6px;cursor:pointer;font-size:13px;font-weight:600}
+  button:hover{filter:brightness(1.1)}
+  table{width:100%;border-collapse:collapse;font-size:12.5px}
+  th{text-align:left;padding:8px;color:var(--muted);font-weight:500;border-bottom:1px solid var(--border)}
+  td{padding:8px;border-bottom:1px solid var(--border);font-family:ui-monospace,Menlo,monospace}
+  .tag{display:inline-block;padding:2px 7px;border-radius:4px;font-size:11px;font-weight:600}
+  .tag-MONTHLY{background:rgba(149,117,205,.2);color:var(--grad2)}
+  .tag-YEARLY{background:rgba(127,199,127,.15);color:var(--good)}
+  .tag-LIFETIME{background:rgba(255,200,80,.15);color:#ffd97a}
+  .tag-FREE{background:rgba(255,255,255,.08);color:var(--muted)}
+  .consumed{color:var(--good)}
+  .revoked{color:var(--bad)}
+  .flash{background:rgba(127,199,127,.15);color:var(--good);padding:8px 12px;border-radius:6px;margin-bottom:14px;font-size:13px}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <h1>🔐 鲁班锁 · 会员管理后台</h1>
+    <nav>
+      <a href="/admin/">首页</a>
+      <a href="/admin/codes">所有卡密</a>
+    </nav>
+  </header>
+
+  {% if request.query_params.get('generated') %}
+  <div class="flash">✓ 已生成 {{ request.query_params.get('generated') }} 张卡密,在「所有卡密」查看完整明文</div>
+  {% endif %}
+  {% if request.query_params.get('revoked') %}
+  <div class="flash">✓ 已吊销</div>
+  {% endif %}
+
+  <div class="stats">
+    <div class="stat"><div class="v">{{ stats.codes_total }}</div><div class="l">卡密总数</div></div>
+    <div class="stat"><div class="v">{{ stats.codes_unused }}</div><div class="l">未使用</div></div>
+    <div class="stat"><div class="v">{{ stats.codes_consumed }}</div><div class="l">已激活</div></div>
+    <div class="stat"><div class="v">{{ stats.codes_revoked }}</div><div class="l">已吊销</div></div>
+    <div class="stat"><div class="v">{{ stats.activations_active }}</div><div class="l">活跃会员</div></div>
+  </div>
+
+  <section>
+    <h2>生成新卡密</h2>
+    <form method="post" action="/admin/codes/generate">
+      <label>
+        <span>套餐</span>
+        <select name="tier" required>
+          {% for t in tiers %}
+          <option value="{{ t.value }}">{{ t.value }} ({{ {MONTHLY:9.9,YEARLY:99,LIFETIME:199}[t.value] }} CNY)</option>
+          {% endfor %}
+        </select>
+      </label>
+      <label>
+        <span>数量 (1-1000)</span>
+        <input type="number" name="count" min="1" max="1000" value="10" required />
+      </label>
+      <label>
+        <span>批次 (可选)</span>
+        <input type="text" name="batch" placeholder="e.g. 2026-Q3-promo" />
+      </label>
+      <label>
+        <span>备注 (可选)</span>
+        <input type="text" name="note" />
+      </label>
+      <button type="submit">生成</button>
+    </form>
+  </section>
+
+  <section>
+    <h2>最近 20 张卡密</h2>
+    <table>
+      <thead><tr><th>套餐</th><th>批次</th><th>状态</th><th>Hash (前 12 位)</th><th>创建时间</th><th>设备</th></tr></thead>
+      <tbody>
+        {% for c in recent_codes %}
+        <tr>
+          <td><span class="tag tag-{{ c.tier }}">{{ c.tier }}</span></td>
+          <td>{{ c.batch or '-' }}</td>
+          <td>
+            {% if c.revoked_at %}<span class="revoked">已吊销</span>
+            {% elif c.consumed_at %}<span class="consumed">已激活</span>
+            {% else %}未使用{% endif %}
+          </td>
+          <td>{{ c.code_hash[:12] }}…</td>
+          <td>{{ c.issued_at.strftime('%Y-%m-%d %H:%M') if c.issued_at else '-' }}</td>
+          <td>{{ c.consumed_by_device or '-' }}</td>
+        </tr>
+        {% endfor %}
+      </tbody>
+    </table>
+  </section>
+</div>
+</body>
+</html>

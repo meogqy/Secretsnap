@@ -1,0 +1,35 @@
+// Global resets and base typography.
+*, *::before, *::after { box-sizing: border-box; }
+html, body, #app { height: 100%; }
+body {
+  margin: 0;
+  font-family: -apple-system, BlinkMacSystemFont, "PingFang SC",
+    "Microsoft YaHei", Helvetica, Arial, sans-serif;
+  color: $color-text;
+  background: radial-gradient(900px 600px at 15% -10%, #2a1f4a 0%, transparent 55%),
+              linear-gradient(180deg, $color-bg-1 0%, $color-bg-2 100%);
+  background-attachment: fixed;
+  -webkit-tap-highlight-color: transparent;
+  -webkit-text-size-adjust: 100%;
+}
+a { color: #b9a0ff; text-decoration: none; }
+a:hover { text-decoration: underline; }
+img { max-width: 100%; display: block; }
+
+// Scrollbar
+::-webkit-scrollbar { width: 8px; height: 8px; }
+::-webkit-scrollbar-thumb {
+  background: rgba(149, 117, 205, 0.3);
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(149, 117, 205, 0.55);
+}
+
+// Common utility
+.brand-grad {
+  background: linear-gradient(135deg, $color-grad-1, $color-grad-2);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}

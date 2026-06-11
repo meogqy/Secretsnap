@@ -1,0 +1,113 @@
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+Icon?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# IDE
+.idea/
+*.iml
+.vscode/
+.cursor/
+*.swp
+*.swo
+
+# ===== Android =====
+# Built application files
+*.apk
+*.aar
+*.ap_
+*.aab
+
+# Files for the ART/Dalvik VM
+*.dex
+
+# Java class files
+*.class
+
+# Generated files
+bin/
+gen/
+out/
+release/
+
+# Gradle
+.gradle/
+build/
+*/build/
+*/.gradle/
+.kotlin/
+
+# IntelliJ / Android Studio
+*.iws
+*.ipr
+captures/
+.externalNativeBuild
+.cxx
+local.properties
+google-services.json
+*.keystore
+*.jks
+keystore.properties
+
+# Proguard
+proguard/
+
+# Fastlane
+*/fastlane/report.xml
+*/fastlane/Preview.html
+*/fastlane/screenshots
+*/fastlane/test_output
+fastlane/README.md
+
+# Logs
+*.log
+
+# ============== Platform (FastAPI + Vue) ==============
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+.tox/
+.nox/
+
+# Virtualenv
+.venv/
+venv/
+env/
+
+# Env
+.env
+.env.local
+.env.*.local
+
+# uv
+.uv-cache/
+
+# Distribution
+dist/
+build/
+*.egg-info/
+
+# Node / Vue / Vite
+node_modules/
+dist/
+.vite/
+*.local
+coverage/
+.nyc_output/
+
+# IDEs
+.history/

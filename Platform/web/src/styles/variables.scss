@@ -1,0 +1,54 @@
+// Brand & theme variables. Mirrors the colors used on luban.meogqy.com
+// landing page so the admin/pricing feel like the same product.
+
+// ── Color tokens ──
+$color-bg-1:       #0f0d1a;
+$color-bg-2:       #1a1633;
+$color-grad-1:     #6750A4;
+$color-grad-2:     #9575CD;
+$color-grad-3:     #d6c2ff;
+$color-text:       #ECE6F4;
+$color-muted:      #B0A8C0;
+$color-dim:        #7a7290;
+$color-card:       rgba(255, 255, 255, 0.04);
+$color-card-2:     rgba(255, 255, 255, 0.07);
+$color-border:     rgba(255, 255, 255, 0.08);
+$color-border-2:   rgba(255, 255, 255, 0.14);
+$color-success:    #7fc77f;
+$color-danger:     #e57373;
+$color-warning:    #ffd97a;
+
+// ── Element Plus overrides (applied via element-overrides.scss) ──
+$el-color-primary: $color-grad-1;
+$el-color-primary-light-3: lighten($color-grad-1, 8%);
+$el-color-primary-light-5: lighten($color-grad-1, 16%);
+$el-color-primary-light-7: lighten($color-grad-1, 28%);
+$el-color-primary-light-9: lighten($color-grad-1, 44%);
+$el-color-primary-dark-2:  darken($color-grad-1, 6%);
+
+$el-bg-color:           $color-bg-2;
+$el-bg-color-page:      $color-bg-1;
+$el-bg-color-overlay:   $color-bg-2;
+
+$el-text-color-primary:   $color-text;
+$el-text-color-regular:   $color-text;
+$el-text-color-secondary: $color-muted;
+$el-text-color-placeholder:$color-dim;
+
+$el-border-color:        $color-border;
+$el-border-color-light:  $color-border;
+$el-border-color-lighter:$color-border;
+$el-border-color-extra-light:$color-border;
+
+$el-fill-color:        $color-card;
+$el-fill-color-light:  $color-card;
+$el-fill-color-blank:  $color-bg-2;
+
+// ── Spacing / radius ──
+$radius-sm: 6px;
+$radius:    10px;
+$radius-lg: 14px;
+
+// ── Layout ──
+$layout-sider-width: 220px;
+$layout-header-height: 56px;
