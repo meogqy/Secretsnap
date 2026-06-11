@@ -40,11 +40,10 @@ services:
     env_file:
       - path: ./.env.production
         required: false
-    volumes:
-      # Mount the SPA so live-edits to web/dist are picked up without a
-      # rebuild (in dev). In prod we don't need this — the image already
-      # contains the dist — but it doesn't hurt to keep it for hotfixes.
-      - ./web/dist:/app/web/dist:ro
+    # NOTE: we deliberately do NOT mount ./web/dist here. The image's
+    # /app/web/dist was produced by the `web` build stage of the
+    # Dockerfile; mounting an empty host directory on top would shadow
+    # it. For live SPA iteration during dev, run `pnpm dev` on the host.
     healthcheck:
       test: ["CMD", "curl", "-fsS", "http://127.0.0.1:8800/health"]
       interval: 30s
