@@ -69,6 +69,7 @@ struct AlbumDetailView: View {
     @State private var selectedIDs: Set<String> = []
     @State private var showRename = false
     @State private var newName = ""
+    @State private var showDeleteConfirm = false
 
     private let photoRepo = PhotoRepository()
     private let albumRepo = AlbumRepository()
@@ -118,6 +119,12 @@ struct AlbumDetailView: View {
                         Button(L10n.pin) { pinSelected(true) }
                         Button(L10n.unpin) { pinSelected(false) }
                     }
+                    Divider()
+                    Button(role: .destructive) {
+                        showDeleteConfirm = true
+                    } label: {
+                        Label(L10n.delete + "相簿", systemImage: "trash")
+                    }
                 } label: {
                     Image(systemName: "ellipsis.circle")
                 }
@@ -129,6 +136,12 @@ struct AlbumDetailView: View {
                 try? albumRepo.rename(album: album, name: newName, modelContext: modelContext)
             }
             Button(L10n.cancel, role: .cancel) {}
+        }
+        .alert("删除相簿", isPresented: $showDeleteConfirm) {
+            Button(L10n.delete, role: .destructive) { deleteAlbum() }
+            Button(L10n.cancel, role: .cancel) {}
+        } message: {
+            Text("确定要删除相簿 \"\(album.name)\" 吗？相簿内的照片不会被删除。")
         }
         .navigationDestination(for: String.self) { uuid in
             if let photo = photos.first(where: { $0.uuid == uuid }) {
@@ -149,6 +162,10 @@ struct AlbumDetailView: View {
         try? albumRepo.setPinned(photos: items, album: album, pinned: pinned, modelContext: modelContext)
         selectionMode = false
         selectedIDs.removeAll()
+    }
+
+    private func deleteAlbum() {
+        try? albumRepo.delete(album: album, modelContext: modelContext)
     }
 }
 
@@ -272,6 +289,7 @@ struct ViewerPage: View {
                 }
                 player = avPlayer
                 avPlayer.play()
+                avPlayer.rate = Float(AppConfig.shared.imageViewerPlaybackSpeed)
             } else {
                 image = UIImage(data: data)
             }

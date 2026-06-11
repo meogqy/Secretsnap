@@ -52,12 +52,15 @@ LUBAN_BLOCK = """luban.meogqy.com {
 \t# network_mode: host, listening on 127.0.0.1:8800)
 \thandle /api/* {
 \t\treverse_proxy 127.0.0.1:8800
+\t\theader Cache-Control "no-store, no-cache, must-revalidate, max-age=0"
 \t}
 \thandle /admin/* {
 \t\treverse_proxy 127.0.0.1:8800
+\t\theader Cache-Control "no-store, no-cache, must-revalidate, max-age=0"
 \t}
 \thandle /pricing/* {
 \t\treverse_proxy 127.0.0.1:8800
+\t\theader Cache-Control "no-store, no-cache, must-revalidate, max-age=0"
 \t}
 \t# landing + sub-pages (legacy)
 \thandle {

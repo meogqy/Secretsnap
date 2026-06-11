@@ -50,6 +50,7 @@ struct RootView: View {
             }
         }
         .animation(.easeInOut, value: coordinator.route)
+        .screenshotProtection()
         .onAppear { checkPendingShares() }
         .onChange(of: coordinator.route) { _, route in
             if route == .main { checkPendingShares() }

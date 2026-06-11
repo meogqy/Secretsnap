@@ -110,11 +110,18 @@ struct SettingsView: View {
     }
 
     private func toggleBiometric(_ enabled: Bool) async {
-        guard enabled, let session = SessionRepository.shared.session else { return }
-        do {
-            try await VaultService.shared.create(request: .biometric(session: session))
-        } catch {
-            config.biometricAuthenticationEnabled = false
+        if enabled {
+            guard let session = SessionRepository.shared.session else {
+                config.biometricAuthenticationEnabled = false
+                return
+            }
+            do {
+                try await VaultService.shared.create(request: .biometric(session: session))
+            } catch {
+                config.biometricAuthenticationEnabled = false
+            }
+        } else {
+            VaultService.shared.reset(type: .biometric)
         }
     }
 

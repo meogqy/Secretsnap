@@ -164,6 +164,14 @@ struct UnlockView: View {
             Spacer()
         }
         .padding(24)
+        .onAppear {
+            if config.biometricAuthenticationEnabled && BiometricVaultProtectionHandler().isAvailable {
+                Task {
+                    try? await Task.sleep(nanoseconds: 400_000_000)
+                    await unlockWithBiometric()
+                }
+            }
+        }
     }
 
     private func unlockWithPassword() async {
