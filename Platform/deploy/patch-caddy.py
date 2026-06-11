@@ -70,29 +70,31 @@ LUBAN_BLOCK = """luban.meogqy.com {
 
 text = CADDY.read_text()
 
-# Drop any existing luban.meogqy.com { ... } block (matched via balanced
-# braces; we walk the text character-by-character starting after the
-# opening brace, balancing until depth returns to 0).
-def drop_block(src, start_marker):
-    m = re.search(start_marker, src)
-    if not m:
-        return src, False
-    i = m.end()
-    depth = 1
-    while i < len(src) and depth:
-        if src[i] == '{':
-            depth += 1
-        elif src[i] == '}':
-            depth -= 1
-        i += 1
-    # consume trailing newline if any
-    if i < len(src) and src[i] == '\n':
-        i += 1
-    return src[:m.start()] + src[i:], True
+# Drop any existing luban.meogqy.com { ... } blocks (balanced-brace
+# scan). Iterate from the end so prior offsets stay valid as we chop.
+def drop_all_blocks(src, start_marker):
+    out = src
+    n_removed = 0
+    while True:
+        m = re.search(start_marker, out, flags=re.MULTILINE)
+        if not m:
+            break
+        i = m.end()
+        depth = 1
+        while i < len(out) and depth:
+            if out[i] == '{':
+                depth += 1
+            elif out[i] == '}':
+                depth -= 1
+            i += 1
+        if i < len(out) and out[i] == '\n':
+            i += 1
+        out = out[:m.start()] + out[i:]
+        n_removed += 1
+    return out, n_removed
 
-text, removed = drop_block(text, r"^luban\.meogqy\.com\s*\{")
-if removed:
-    print("Dropped existing luban.meogqy.com block")
+text, removed = drop_all_blocks(text, r"^luban\.meogqy\.com\s*\{")
+print(f"Dropped {removed} existing luban.meogqy.com block(s)")
 
 # Re-insert at end
 if not text.endswith("\n"):

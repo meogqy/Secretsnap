@@ -55,7 +55,6 @@ def create_app() -> FastAPI:
     app.include_router(plans.router)
     app.include_router(activate.router)
     app.include_router(heartbeat.router)
-    app.include_router(admin.router)
     app.include_router(admin.api_router)
 
     @app.get("/")
