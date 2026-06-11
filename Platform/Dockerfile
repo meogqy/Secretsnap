@@ -10,6 +10,9 @@ WORKDIR /web
 RUN corepack enable
 
 COPY web/package.json web/pnpm-lock.yaml* ./
+# pnpm 10+ blocks postinstall scripts by default; allowed via
+# package.json#pnpm.onlyBuiltDependencies (esbuild, @parcel/watcher,
+# vue-demi).
 RUN pnpm install --frozen-lockfile=false
 
 COPY web/ ./
