@@ -1,57 +1,107 @@
 #!/usr/bin/env python3
 """Patch /etc/caddy/Caddyfile to add luban-platform reverse-proxy blocks.
 
-Idempotent: detects existing /api/*, /admin/*, /pricing blocks and exits
-early if already patched.
+Strategy: rewrite the ENTIRE luban.meogqy.com { ... } block each run,
+keeping only the static header section. Idempotent and bulletproof
+against partial-patch state.
 """
 import re
 import pathlib
 import subprocess
 import sys
+import time
 
 CADDY = pathlib.Path("/etc/caddy/Caddyfile")
 
-text = CADDY.read_text()
-
-if "/api/*" in text and "/pricing" in text:
-    print("Caddyfile already patched; forcing rewrite...")
-    # Drop existing /api /admin /pricing handles so we re-insert with wildcards
-    text = re.sub(r"\n\s*handle(?:_path)? /api/\* \{[^{}]*(?:\{[^{}]*\}[^{}]*)*\}\n", "\n", text)
-    text = re.sub(r"\n\s*handle(?:_path)? /admin/assets/\* \{[^{}]*(?:\{[^{}]*\}[^{}]*)*\}\n", "\n", text)
-    text = re.sub(r"\n\s*handle(?:_path)? /admin(?:/\*)? \{[^{}]*(?:\{[^{}]*\}[^{}]*)*\}\n", "\n", text)
-    text = re.sub(r"\n\s*handle(?:_path)? /pricing(?:/\*)? \{[^{}]*(?:\{[^{}]*\}[^{}]*)*\}\n", "\n", text)
-
-addition = """\thandle /api/* {
+# Replacement luban block. Same tls + static-cache + security-headers
+# as the legacy version, but the SPA routes are simple reverse_proxies
+# to the FastAPI service on :8800 (which serves /admin and /pricing
+# out of its own image's web/dist).
+LUBAN_BLOCK = """luban.meogqy.com {
+\ttls /etc/caddy/origin-cert.pem /etc/caddy/origin-key.pem
+\tencode zstd gzip
+\t@static {
+\t\tfile
+\t\tpath /assets/* /images/* /css/* /js/* /icons/* /icons /apk/*
+\t}
+\theader @static {
+\t\tCache-Control "public, max-age=31536000, immutable"
+\t\tX-Content-Type-Options "nosniff"
+\t}
+\theader {
+\t\tX-Frame-Options "SAMEORIGIN"
+\t\tX-Content-Type-Options "nosniff"
+\t\tX-XSS-Protection "1; mode=block"
+\t\tX-Download-Options "noopen"
+\t\tReferrer-Policy "strict-origin-when-cross-origin"
+\t\tPermissions-Policy "accelerometer=(), camera=(), geolocation=(), gyroscope=(), magnetometer=(), microphone=(), payment=(), usb=()"
+\t\tX-UA-Compatible "IE=edge"
+\t}
+\t# Legacy / short URLs
+\thandle /feedback {
+\t\tredir mailto:contact@luban.meogqy.com 302
+\t}
+\t# /apk/* is served as static + forces download
+\thandle /apk/* {
+\t\troot * /opt/luban-lock/site
+\t\theader Content-Disposition "attachment"
+\t\theader Cache-Control "no-store, no-cache, must-revalidate, max-age=0"
+\t\tfile_server
+\t}
+\t# /api/* and SPA bundles → FastAPI service (luban-api container,
+\t# network_mode: host, listening on 127.0.0.1:8800)
+\thandle /api/* {
 \t\treverse_proxy 127.0.0.1:8800
 \t}
-\t@admin_spa path /admin /admin/* /admin/**
-\t\thandle @admin_spa {
+\thandle /admin/* {
 \t\treverse_proxy 127.0.0.1:8800
 \t}
-\t@pricing_spa path /pricing /pricing/* /pricing/**
-\t\thandle @pricing_spa {
+\thandle /pricing/* {
 \t\treverse_proxy 127.0.0.1:8800
 \t}
+\t# landing + sub-pages (legacy)
+\thandle {
+\t\troot * /opt/luban-lock/site
+\t\ttry_files {path} {path}.html /index.html
+\t\tfile_server
+\t}
+}
 """
 
-# Find the luban.meogqy.com block and insert before its catch-all `handle {`
-m = re.search(r"(luban\.meogqy\.com\s*\{)(.*?)(\n\})", text, re.S)
-if not m:
-    print("ERROR: luban.meogqy.com block not found in Caddyfile", file=sys.stderr)
-    sys.exit(1)
+text = CADDY.read_text()
 
-block = m.group(2)
-idx = block.rfind("\thandle {")
-if idx == -1:
-    print("ERROR: catch-all handle { not found in luban block", file=sys.stderr)
-    sys.exit(1)
+# Drop any existing luban.meogqy.com { ... } block (matched via balanced
+# braces; we walk the text character-by-character starting after the
+# opening brace, balancing until depth returns to 0).
+def drop_block(src, start_marker):
+    m = re.search(start_marker, src)
+    if not m:
+        return src, False
+    i = m.end()
+    depth = 1
+    while i < len(src) and depth:
+        if src[i] == '{':
+            depth += 1
+        elif src[i] == '}':
+            depth -= 1
+        i += 1
+    # consume trailing newline if any
+    if i < len(src) and src[i] == '\n':
+        i += 1
+    return src[:m.start()] + src[i:], True
 
-new_block = block[:idx] + addition + block[idx:]
-new_text = text[:m.start(2)] + new_block + text[m.end(2):]
-CADDY.write_text(new_text)
-print("Patched Caddyfile")
+text, removed = drop_block(text, r"^luban\.meogqy\.com\s*\{")
+if removed:
+    print("Dropped existing luban.meogqy.com block")
 
-# Validate
+# Re-insert at end
+if not text.endswith("\n"):
+    text += "\n"
+text += "\n# Luban Lock - Android private photo vault\n"
+text += LUBAN_BLOCK
+CADDY.write_text(text)
+print("Wrote new luban.meogqy.com block")
+
 r = subprocess.run(["/usr/bin/caddy", "validate", "--config", str(CADDY)],
                    capture_output=True, text=True)
 if r.returncode != 0:
@@ -61,9 +111,8 @@ print("Caddy config valid")
 
 # Restart caddy (admin off, so we have to kill+start)
 subprocess.run(["pkill", "-f", "caddy run --environ"], check=False)
-import time
 time.sleep(1)
 subprocess.run(["systemctl", "start", "caddy"], check=True)
-time.sleep(1)
+time.sleep(2)
 r = subprocess.run(["systemctl", "is-active", "caddy"], capture_output=True, text=True)
 print("caddy status:", r.stdout.strip())
