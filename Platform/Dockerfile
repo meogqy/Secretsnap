@@ -6,16 +6,17 @@ FROM node:22-alpine AS web
 
 WORKDIR /web
 
-# Install pnpm via corepack (matches repo's packageManager pin)
-RUN corepack enable
+# Pin pnpm to 10.32.1 (matches package.json#packageManager). Avoids
+# corepack picking up pnpm 11, which changed the build-scripts API.
+RUN corepack disable \
+ && npm install -g pnpm@10.32.1 \
+ && pnpm --version
 
 COPY web/package.json web/pnpm-lock.yaml* ./
-# pnpm 10+ blocks postinstall scripts by default. The whitelist lives in
-# package.json#pnpm.onlyBuiltDependencies, but pnpm still needs the lockfile
-# to be present (and trusted) to honor it. --no-frozen-lockfile lets pnpm
-# create/refresh the lock, and --allow-build explicitly runs the postinstall
-# scripts for the allowed packages.
-RUN pnpm install --no-frozen-lockfile --allow-build=esbuild --allow-build=@parcel/watcher --allow-build=vue-demi
+# pnpm 10+ blocks postinstall scripts by default; the whitelist in
+# package.json#pnpm.onlyBuiltDependencies re-enables esbuild,
+# @parcel/watcher, vue-demi.
+RUN pnpm install --frozen-lockfile
 
 COPY web/ ./
 RUN pnpm build

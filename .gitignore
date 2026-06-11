@@ -108,6 +108,8 @@ dist/
 *.local
 coverage/
 .nyc_output/
+# Keep pnpm-lock.yaml (it MUST be committed) but ignore pnpm cache
+.pnpm-store/
 
 # IDEs
 .history/
