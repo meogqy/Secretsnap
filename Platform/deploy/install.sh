@@ -79,53 +79,20 @@ docker compose -f docker-compose.yml build
 docker compose -f docker-compose.yml up -d
 
 echo ">> 6. Run migrations"
-docker compose -f docker-compose.yml run --rm api \
+# We use `docker run --network host` instead of `docker compose run` so
+# the migration container can reach the host (and central-postgres via
+# the published 5432 port). This is needed because the api service uses
+# network_mode: host.
+docker run --rm --network host \
+  -e DATABASE_URL="postgresql+asyncpg://luban_api:luban_api@host.docker.internal:5432/luban" \
+  -e UV_PROJECT_ENVIRONMENT=/app/.venv \
+  -w /app \
+  -v "$APP_DIR":/app \
+  luban-platform:latest \
   alembic upgrade head
 
 echo ">> 7. Patch Caddyfile to add /api + /admin + /pricing reverse-proxy"
-CADDY="/etc/caddy/Caddyfile"
-if ! grep -q "/api/\*" "$CADDY"; then
-  python3 - <<'PY'
-import re, pathlib
-p = pathlib.Path("/etc/caddy/Caddyfile")
-text = p.read_text()
-addition = """
-\thandle /api/* {
-\t\treverse_proxy 127.0.0.1:8800
-\t}
-\thandle /admin/assets/* {
-\t\troot * /opt/privatealbum/Platform/web/dist
-\t\theader Cache-Control "public, max-age=31536000, immutable"
-\t\tfile_server
-\t}
-\thandle /admin {
-\t\troot * /opt/privatealbum/Platform/web/dist
-\t\trewrite * /index.html
-\t\tfile_server
-\t}
-\thandle /pricing {
-\t\troot * /opt/privatealbum/Platform/web/dist
-\t\trewrite * /index.html
-\t\tfile_server
-\t}
-"""
-m = re.search(r"(luban\.meogqy\.com\s*\{)(.*?)(\n\})", text, re.S)
-if not m: raise SystemExit("no luban block")
-block = m.group(2)
-idx = block.rfind("\thandle {")
-if idx == -1: raise SystemExit("no catch-all handle")
-new_block = block[:idx] + addition + block[idx:]
-new_text = text[:m.start(2)] + new_block + text[m.end(2):]
-p.write_text(new_text)
-print("Patched Caddyfile")
-PY
-  /usr/bin/caddy validate --config "$CADDY" || { echo "Caddy invalid"; exit 1; }
-  pkill -f "caddy run --environ" || true
-  sleep 1
-  systemctl start caddy
-  sleep 1
-  systemctl is-active caddy
-fi
+python3 "$APP_DIR/deploy/patch-caddy.py"
 
 echo
 echo "============================================================"

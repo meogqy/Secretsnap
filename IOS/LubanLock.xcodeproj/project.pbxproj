@@ -69,7 +69,7 @@
 		6D65A248BC5997862F60F360 /* CbcCryptoEngine.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CbcCryptoEngine.swift; sourceTree = "<group>"; };
 		785BBA50BE9B0DDF10E2951C /* LubanLockApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LubanLockApp.swift; sourceTree = "<group>"; };
 		A5375D06FFF1EB0531E9DF23 /* VaultFileStorage.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = VaultFileStorage.swift; sourceTree = "<group>"; };
-		B08A2622702D70432A1420BD /* LubanLock.app */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.application; path = LubanLock.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		B08A2622702D70432A1420BD /* LubanLock.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = LubanLock.app; sourceTree = BUILT_PRODUCTS_DIR; };
 		BAFF706367FC192EC67F527E /* AppCoordinator.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppCoordinator.swift; sourceTree = "<group>"; };
 		C2845D081FA53AFDC1A9594A /* ShareViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ShareViewController.swift; sourceTree = "<group>"; };
 		CBE0AA8587131E58953636E6 /* BackupService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BackupService.swift; sourceTree = "<group>"; };
@@ -78,7 +78,7 @@
 		E80073BD99978B1ABEC35B7C /* SessionRepository.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SessionRepository.swift; sourceTree = "<group>"; };
 		E88B104706FC2163F68B47F8 /* L10n.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = L10n.swift; sourceTree = "<group>"; };
 		F127D8ECB0F3C3CBA097D0F1 /* AppConfig.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppConfig.swift; sourceTree = "<group>"; };
-		FFFCE091D02A0B57B35405EF /* LubanLockShareExtension.appex */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = "wrapper.app-extension"; path = LubanLockShareExtension.appex; sourceTree = BUILT_PRODUCTS_DIR; };
+		FFFCE091D02A0B57B35405EF /* LubanLockShareExtension.appex */ = {isa = PBXFileReference; explicitFileType = "wrapper.app-extension"; includeInIndex = 0; path = LubanLockShareExtension.appex; sourceTree = BUILT_PRODUCTS_DIR; };
 /* End PBXFileReference section */
 
 /* Begin PBXGroup section */
@@ -305,14 +305,6 @@
 			attributes = {
 				BuildIndependentTargetsInParallel = YES;
 				LastUpgradeCheck = 1500;
-				TargetAttributes = {
-					D86849F54A5FD5C5EAA30091 = {
-						DevelopmentTeam = "";
-					};
-					ED66DDE614A208E6454E43A2 = {
-						DevelopmentTeam = "";
-					};
-				};
 			};
 			buildConfigurationList = E25A0E6B90BE57A3D78648EA /* Build configuration list for PBXProject "LubanLock" */;
 			developmentRegion = en;
@@ -393,6 +385,7 @@
 			isa = XCBuildConfiguration;
 			buildSettings = {
 				CODE_SIGN_ENTITLEMENTS = LubanLockShareExtension/LubanLockShareExtension.entitlements;
+				DEVELOPMENT_TEAM = MCGKA3J844;
 				INFOPLIST_FILE = LubanLockShareExtension/Info.plist;
 				LD_RUNPATH_SEARCH_PATHS = (
 					"$(inherited)",
@@ -409,6 +402,7 @@
 			isa = XCBuildConfiguration;
 			buildSettings = {
 				CODE_SIGN_ENTITLEMENTS = LubanLockShareExtension/LubanLockShareExtension.entitlements;
+				DEVELOPMENT_TEAM = MCGKA3J844;
 				INFOPLIST_FILE = LubanLockShareExtension/Info.plist;
 				LD_RUNPATH_SEARCH_PATHS = (
 					"$(inherited)",
@@ -556,6 +550,7 @@
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				CODE_SIGN_ENTITLEMENTS = LubanLock/Resources/LubanLock.entitlements;
 				CODE_SIGN_IDENTITY = "iPhone Developer";
+				DEVELOPMENT_TEAM = MCGKA3J844;
 				ENABLE_PREVIEWS = YES;
 				INFOPLIST_FILE = LubanLock/Resources/Info.plist;
 				LD_RUNPATH_SEARCH_PATHS = (
@@ -574,6 +569,7 @@
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				CODE_SIGN_ENTITLEMENTS = LubanLock/Resources/LubanLock.entitlements;
 				CODE_SIGN_IDENTITY = "iPhone Developer";
+				DEVELOPMENT_TEAM = MCGKA3J844;
 				ENABLE_PREVIEWS = YES;
 				INFOPLIST_FILE = LubanLock/Resources/Info.plist;
 				LD_RUNPATH_SEARCH_PATHS = (

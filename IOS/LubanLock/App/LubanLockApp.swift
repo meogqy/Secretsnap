@@ -23,8 +23,6 @@ struct LubanLockApp: App {
                 .environmentObject(coordinator)
                 .modelContainer(sharedModelContainer)
                 .preferredColorScheme(AppTheme.colorScheme(for: config.systemDesign))
-                .handleShareImports()
-                .screenshotProtection()
                 .onChange(of: scenePhase) { _, phase in
                     coordinator.handleScenePhase(phase)
                 }
@@ -34,6 +32,9 @@ struct LubanLockApp: App {
 
 struct RootView: View {
     @EnvironmentObject private var coordinator: AppCoordinator
+    @Environment(\.modelContext) private var modelContext
+    @State private var showShareImportDialog = false
+    @State private var pendingShareCount = 0
 
     var body: some View {
         Group {
@@ -49,5 +50,50 @@ struct RootView: View {
             }
         }
         .animation(.easeInOut, value: coordinator.route)
+        .onAppear { checkPendingShares() }
+        .onChange(of: coordinator.route) { _, route in
+            if route == .main { checkPendingShares() }
+        }
+        .alert("导入共享文件", isPresented: $showShareImportDialog) {
+            Button("导入 \(pendingShareCount) 个文件") {
+                Task { await importPendingShares() }
+            }
+            Button(L10n.cancel, role: .cancel) { clearPendingShares() }
+        } message: {
+            Text("确定要导入 \(pendingShareCount) 个文件吗？")
+        }
+    }
+
+    private func checkPendingShares() {
+        guard coordinator.route == .main, SessionRepository.shared.isUnlocked else { return }
+        let defaults = UserDefaults(suiteName: AppConfig.appGroupID)
+        guard defaults?.bool(forKey: "hasPendingShareImports") == true else { return }
+        let urls = defaults?.stringArray(forKey: "pendingShareImports") ?? []
+        pendingShareCount = urls.count
+        if pendingShareCount > 0 { showShareImportDialog = true }
+    }
+
+    private func importPendingShares() async {
+        guard let vmk = SessionRepository.shared.session?.vmk else { return }
+        let defaults = UserDefaults(suiteName: AppConfig.appGroupID)
+        let urlStrings = defaults?.stringArray(forKey: "pendingShareImports") ?? []
+        let repo = PhotoRepository()
+        for urlString in urlStrings {
+            let url = URL(string: urlString) ?? URL(fileURLWithPath: urlString)
+            _ = try? await repo.importPhoto(
+                from: url,
+                source: .share,
+                modelContext: modelContext,
+                vmk: vmk,
+                deleteOriginal: false
+            )
+        }
+        clearPendingShares()
+    }
+
+    private func clearPendingShares() {
+        let defaults = UserDefaults(suiteName: AppConfig.appGroupID)
+        defaults?.removeObject(forKey: "pendingShareImports")
+        defaults?.set(false, forKey: "hasPendingShareImports")
     }
 }
