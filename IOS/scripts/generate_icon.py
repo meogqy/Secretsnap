@@ -29,35 +29,35 @@ def make_icon(size=SIZE, path=None):
     draw = ImageDraw.Draw(img)
 
     cx = size / 2
-    body_w = size * 0.62
-    body_h = size * 0.46
+    body_w = size * 0.6
+    body_h = size * 0.45
     body_x0 = cx - body_w / 2
-    body_y0 = size * 0.48
+    body_y0 = size * 0.50
     body_x1 = cx + body_w / 2
     body_y1 = body_y0 + body_h
     body_radius = int(size * 0.07)
 
-    # --- Padlock shackle as a thick arc ---
+    # --- Padlock shackle: outer ring drawn as a wide stroked circle, then lower half erased ---
     shackle_w = size * 0.36
-    shackle_thickness = size * 0.07
-    arc_cx = cx
-    arc_cy = body_y0 + shackle_thickness * 1.1
+    shackle_thickness = size * 0.065
     arc_r_outer = shackle_w / 2
-    arc_r_inner = arc_r_outer - shackle_thickness
+    arc_cy = body_y0 + shackle_thickness * 0.4
 
     shackle_layer = Image.new("RGBA", (size, size), (0, 0, 0, 0))
     sd = ImageDraw.Draw(shackle_layer)
     sd.arc(
-        (arc_cx - arc_r_outer, arc_cy - arc_r_outer, arc_cx + arc_r_outer, arc_cy + arc_r_outer),
-        start=180, end=360, fill=FG, width=int(shackle_thickness),
+        (cx - arc_r_outer, arc_cy - arc_r_outer, cx + arc_r_outer, arc_cy + arc_r_outer),
+        start=180, end=360, fill=FG, width=int(shackle_thickness + 4),
     )
-    # Extend shackle legs into the body
-    leg_top = arc_cy
-    leg_bot = body_y0 + int(size * 0.04)
-    leg_w = shackle_thickness
-    sd.rectangle((arc_cx - arc_r_outer - leg_w / 2, leg_top, arc_cx - arc_r_outer + leg_w / 2, leg_bot), fill=FG)
-    sd.rectangle((arc_cx + arc_r_outer - leg_w / 2, leg_top, arc_cx + arc_r_outer + leg_w / 2, leg_bot), fill=FG)
-
+    # Erase the bottom of the ring (anything below body top with a margin)
+    erase_y0 = body_y0 - 4
+    sd.rectangle((0, erase_y0, size, size), fill=(0, 0, 0, 0))
+    # Re-draw the part we want by clipping with bg color
+    sd.rounded_rectangle(
+        (0, erase_y0, size, size),
+        radius=corner_radius,
+        fill=(0, 0, 0, 0),
+    )
     img = Image.alpha_composite(img, shackle_layer)
     draw = ImageDraw.Draw(img)
 
