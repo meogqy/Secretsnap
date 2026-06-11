@@ -29,12 +29,12 @@ addition = """\thandle /api/* {
 \t\theader Cache-Control "public, max-age=31536000, immutable"
 \t\tfile_server
 \t}
-\thandle /admin/* {
+\thandle /admin* {
 \t\troot * /opt/privatealbum/Platform/web/dist
 \t\trewrite * /index.html
 \t\tfile_server
 \t}
-\thandle /pricing/* {
+\thandle /pricing* {
 \t\troot * /opt/privatealbum/Platform/web/dist
 \t\trewrite * /index.html
 \t\tfile_server
