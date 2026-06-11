@@ -24,9 +24,11 @@ RUN pnpm build
 # ============================================================
 # Stage 2: FastAPI runtime
 # ============================================================
-FROM python:3.11-slim AS api
+FROM python:3.11-slim-bookworm AS api
 
-# System deps for asyncpg wheels and healthcheck
+# System deps for healthcheck
+# Note: python:3.11-slim currently uses debian trixie (testing) which has
+# unstable mirrors. Use the -bookworm tag for production stability.
 RUN apt-get update \
  && apt-get install -y --no-install-recommends curl \
  && rm -rf /var/lib/apt/lists/*
