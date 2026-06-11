@@ -52,8 +52,10 @@ ENV UV_INDEX_URL=https://mirrors.aliyun.com/pypi/simple \
 
 WORKDIR /app
 
-# Install uv (fast package manager). Using the China mirror.
-COPY --from=swr.cn-north-4.myhuaweicloud.com/ddn-k8s/ghcr.io/astral-sh/uv:0.5.0 /uv /uvx /usr/local/bin/
+# Install uv (fast package manager). Pulled from the standard registry
+# since ghcr.io isn't mirrored on swr.cn-north-4. The download is small
+# (~30MB) so this is fast enough.
+COPY --from=ghcr.io/astral-sh/uv:0.5.0 /uv /uvx /usr/local/bin/
 
 # Copy backend project
 COPY pyproject.toml uv.lock* ./
