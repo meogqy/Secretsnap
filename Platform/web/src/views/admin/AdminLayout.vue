@@ -90,7 +90,7 @@ function logout() {
 
 .header {
   display: flex; align-items: center; justify-content: space-between;
-  background: $color-card; border-bottom: 1px solid $color-border);
+  background: $color-card;
   border-bottom: 1px solid $color-border;
   padding: 0 20px;
 }

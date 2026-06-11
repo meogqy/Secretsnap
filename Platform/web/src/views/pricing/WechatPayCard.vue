@@ -1,11 +1,8 @@
 <script setup lang="ts">
-import { ref } from 'vue'
-import Clipboard from 'clipboard'
-import { ElMessage } from 'element-plus'
 import type { Tier } from '@/api/types'
 
 const props = defineProps<{
-  tier: Exclude<Tier, 'FREE'>
+  tier: Tier
   price: number
 }>()
 
@@ -13,48 +10,32 @@ const props = defineProps<{
 // In v1 the shop owner (you) collects money into your own WeChat
 // wallet; in v2 we'll plug a payment-gateway callback that
 // auto-issues the activation code.
-const qrSrc: Record<Exclude<Tier, 'FREE'>, string> = {
-  MONTHLY: '/img/qr-monthly.png',
-  YEARLY:  '/img/qr-yearly.png',
-  LIFETIME:'/img/qr-lifetime.png'
-}
-const contactHint: Record<Exclude<Tier, 'FREE'>, string> = {
-  MONTHLY: '9.9 月度会员',
-  YEARLY:  '99 年度会员',
-  LIFETIME:'199 终身会员'
-}
+const paidTiers = ['MONTHLY', 'YEARLY', 'LIFETIME'] as const
+type PaidTier = (typeof paidTiers)[number]
 
-const copied = ref(false)
-async function copyContact() {
-  const cb = new Clipboard('.copy-btn', {
-    text: () => 'luban_lock_buyer'
-  })
-  cb.on('success', () => {
-    copied.value = true
-    ElMessage.success('微信号已复制: luban_lock_buyer')
-    setTimeout(() => { copied.value = false; cb.destroy() }, 2000)
-  })
-  cb.on('error', () => {
-    ElMessage.warning('复制失败,请长按选择复制')
-    cb.destroy()
-  })
-  // trigger
-  document.querySelector<HTMLElement>('.copy-btn')?.click()
+const qrSrc: Record<PaidTier, string> = {
+  MONTHLY: '/img/qr-monthly.png',
+  YEARLY: '/img/qr-yearly.png',
+  LIFETIME: '/img/qr-lifetime.png',
+}
+const contactHint: Record<PaidTier, string> = {
+  MONTHLY: '9.9 月度会员',
+  YEARLY: '99 年度会员',
+  LIFETIME: '199 终身会员',
 }
 </script>
 
 <template>
-  <div class="wechat-card">
+  <!-- Free tier has no payment card -->
+  <div v-if="props.tier !== 'FREE'" class="wechat-card">
     <div class="qr">
-      <img :src="qrSrc[props.tier]" :alt="`${contactHint[props.tier]} 收款码`" />
+      <img :src="qrSrc[props.tier as PaidTier]" :alt="`${contactHint[props.tier as PaidTier]} 收款码`" />
     </div>
     <div class="info">
       <p class="step-title">📱 微信扫码付款</p>
-      <p class="step-body">¥{{ props.price }} · {{ contactHint[props.tier] }}</p>
-      <p class="step-hint">付款后请添加客服微信,发送「{{ contactHint[props.tier] }} + 付款截图」,客服会在 5 分钟内发放卡密。</p>
-      <el-button class="copy-btn" type="primary" size="small">
-        复制客服微信: luban_lock_buyer
-      </el-button>
+      <p class="step-body">¥{{ props.price }} · {{ contactHint[props.tier as PaidTier] }}</p>
+      <p class="step-hint">付款后请添加客服微信,发送「{{ contactHint[props.tier as PaidTier] }} + 付款截图」,客服会在 5 分钟内发放卡密。</p>
+      <p class="contact">客服微信: <code>luban_lock_buyer</code></p>
     </div>
   </div>
 </template>
@@ -77,5 +58,11 @@ async function copyContact() {
 .step-title { font-weight: 600; color: $color-text; margin: 0 0 4px; }
 .step-body { color: $color-grad-3; font-weight: 600; margin: 0 0 4px; }
 .step-hint { color: $color-muted; margin: 0 0 8px; line-height: 1.5; font-size: 12px; }
-.copy-btn { width: 100%; }
+.contact { color: $color-muted; font-size: 12px; margin: 0; }
+.contact code {
+  background: $color-card;
+  padding: 1px 6px;
+  border-radius: 3px;
+  color: $color-text;
+}
 </style>

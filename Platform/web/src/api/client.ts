@@ -42,7 +42,9 @@ const api = ofetch.create({
   onRequest({ options }) {
     if (adminAuth) {
       const token = btoa(`${adminAuth.username}:${adminAuth.password}`)
-      options.headers = { ...(options.headers ?? {}), Authorization: `Basic ${token}` }
+      const headers = new Headers(options.headers as HeadersInit | undefined)
+      headers.set('Authorization', `Basic ${token}`)
+      options.headers = headers
     }
   },
   onResponseError({ response }) {
@@ -59,12 +61,13 @@ const api = ofetch.create({
   }
 })
 
-export async function get<T>(url: string, opts?: FetchOptions): Promise<T> {
+// Use <"json"> response type explicitly; request body is JSON-serializable.
+export async function get<T>(url: string, opts?: FetchOptions<"json">): Promise<T> {
   return api<T>(url, { method: 'GET', ...opts })
 }
-export async function post<T>(url: string, body?: unknown, opts?: FetchOptions): Promise<T> {
-  return api<T>(url, { method: 'POST', body, ...opts })
+export async function post<T>(url: string, body?: Record<string, any> | unknown[] | null, opts?: FetchOptions<"json">): Promise<T> {
+  return api<T>(url, { method: 'POST', body: body as Record<string, any> | null, ...opts })
 }
-export async function del<T>(url: string, opts?: FetchOptions): Promise<T> {
+export async function del<T>(url: string, opts?: FetchOptions<"json">): Promise<T> {
   return api<T>(url, { method: 'DELETE', ...opts })
 }
