@@ -2,7 +2,7 @@
 # ============================================================
 # Stage 1: build the Vue admin/pricing SPA
 # ============================================================
-FROM node:22-alpine AS web
+FROM swr.cn-north-4.myhuaweicloud.com/ddn-k8s/docker.io/library/node:22-alpine AS web
 
 WORKDIR /web
 
@@ -12,11 +12,15 @@ RUN corepack disable \
  && npm install -g pnpm@10.32.1 \
  && pnpm --version
 
+# Use Chinese npm mirror for faster installs inside China
+RUN pnpm config set registry https://registry.npmmirror.com
+
 COPY web/package.json web/pnpm-lock.yaml* ./
 # pnpm 10+ blocks postinstall scripts by default; the whitelist in
 # package.json#pnpm.onlyBuiltDependencies re-enables esbuild,
 # @parcel/watcher, vue-demi.
-RUN pnpm install --frozen-lockfile
+RUN --mount=type=cache,target=/root/.local/share/pnpm/store,sharing=locked \
+    pnpm install --frozen-lockfile
 
 COPY web/ ./
 RUN pnpm build
@@ -24,19 +28,32 @@ RUN pnpm build
 # ============================================================
 # Stage 2: FastAPI runtime
 # ============================================================
-FROM python:3.11-slim-bookworm AS api
+FROM swr.cn-north-4.myhuaweicloud.com/ddn-k8s/docker.io/library/python:3.11-slim AS api
 
-# System deps for healthcheck
-# Note: python:3.11-slim currently uses debian trixie (testing) which has
-# unstable mirrors. Use the -bookworm tag for production stability.
-RUN apt-get update \
- && apt-get install -y --no-install-recommends curl \
- && rm -rf /var/lib/apt/lists/*
+# ---------- Layer 1: system deps + apt mirror switch ----------
+# Switch Debian mirrors to Aliyun (same approach as Pandas backend)
+# before any apt-get, otherwise the install will hang on slow
+# deb.debian.org from this server.
+RUN set -eux; \
+    if [ -f /etc/apt/sources.list.d/debian.sources ]; then \
+        sed -i 's|deb.debian.org|mirrors.aliyun.com|g' /etc/apt/sources.list.d/debian.sources; \
+        sed -i 's|security.debian.org|mirrors.aliyun.com|g' /etc/apt/sources.list.d/debian.sources; \
+    elif [ -f /etc/apt/sources.list ]; then \
+        sed -i 's|deb.debian.org|mirrors.aliyun.com|g' /etc/apt/sources.list; \
+        sed -i 's|security.debian.org|mirrors.aliyun.com|g' /etc/apt/sources.list; \
+    fi; \
+    apt-get update; \
+    apt-get install -y --no-install-recommends curl; \
+    rm -rf /var/lib/apt/lists/*
+
+# Use Aliyun PyPI mirror for uv/pip
+ENV UV_INDEX_URL=https://mirrors.aliyun.com/pypi/simple \
+    PIP_INDEX_URL=https://mirrors.aliyun.com/pypi/simple
 
 WORKDIR /app
 
-# Install uv (fast package manager)
-COPY --from=ghcr.io/astral-sh/uv:0.5.0 /uv /uvx /usr/local/bin/
+# Install uv (fast package manager). Using the China mirror.
+COPY --from=swr.cn-north-4.myhuaweicloud.com/ddn-k8s/ghcr.io/astral-sh/uv:0.5.0 /uv /uvx /usr/local/bin/
 
 # Copy backend project
 COPY pyproject.toml uv.lock* ./
@@ -44,8 +61,10 @@ COPY luban_api ./luban_api
 COPY alembic ./alembic
 COPY alembic.ini ./
 
-# Install deps (no dev)
-RUN uv sync --no-dev
+# Install deps (no dev). Use BuildKit cache mount so repeated builds
+# (typical on `git pull` + redeploy) reuse the downloaded wheels.
+RUN --mount=type=cache,target=/root/.cache/uv,sharing=locked \
+    uv sync --no-dev
 
 # Copy built SPA from stage 1
 COPY --from=web /web/dist /app/web/dist
