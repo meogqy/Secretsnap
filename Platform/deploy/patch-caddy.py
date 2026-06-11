@@ -14,8 +14,12 @@ CADDY = pathlib.Path("/etc/caddy/Caddyfile")
 text = CADDY.read_text()
 
 if "/api/*" in text and "/pricing" in text:
-    print("Caddyfile already patched; skipping")
-    sys.exit(0)
+    print("Caddyfile already patched; forcing rewrite...")
+    # Drop existing /api /admin /pricing handles so we re-insert with wildcards
+    text = re.sub(r"\n\s*handle /api/\* \{[^{}]*(?:\{[^{}]*\}[^{}]*)*\}\n", "\n", text)
+    text = re.sub(r"\n\s*handle /admin/assets/\* \{[^{}]*(?:\{[^{}]*\}[^{}]*)*\}\n", "\n", text)
+    text = re.sub(r"\n\s*handle /admin(?:/\*)? \{[^{}]*(?:\{[^{}]*\}[^{}]*)*\}\n", "\n", text)
+    text = re.sub(r"\n\s*handle /pricing(?:/\*)? \{[^{}]*(?:\{[^{}]*\}[^{}]*)*\}\n", "\n", text)
 
 addition = """\thandle /api/* {
 \t\treverse_proxy 127.0.0.1:8800
@@ -25,12 +29,12 @@ addition = """\thandle /api/* {
 \t\theader Cache-Control "public, max-age=31536000, immutable"
 \t\tfile_server
 \t}
-\thandle /admin {
+\thandle /admin/* {
 \t\troot * /opt/privatealbum/Platform/web/dist
 \t\trewrite * /index.html
 \t\tfile_server
 \t}
-\thandle /pricing {
+\thandle /pricing/* {
 \t\troot * /opt/privatealbum/Platform/web/dist
 \t\trewrite * /index.html
 \t\tfile_server

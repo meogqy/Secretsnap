@@ -37,6 +37,10 @@ struct GalleryView: View {
     @State private var importProgress: Double = 0
     @State private var importStatus = L10n.preparing
     @State private var pickerItems: [PhotosPickerItem] = []
+    @State private var showImportResult = false
+    @State private var importResultMessage = ""
+    @State private var importSuccessCount = 0
+    @State private var importFailureCount = 0
 
     private let photoRepo = PhotoRepository()
 
@@ -141,6 +145,11 @@ struct GalleryView: View {
                     onClose: { showImportProgress = false; pickerItems = [] }
                 )
             }
+            .alert(L10n.importLabel, isPresented: $showImportResult) {
+                Button(L10n.ok) { showImportResult = false }
+            } message: {
+                Text(importResultMessage)
+            }
             .alert(L10n.delete, isPresented: $showDeleteConfirm) {
                 Button(L10n.delete, role: .destructive) { deleteSelected() }
                 Button(L10n.cancel, role: .cancel) {}
@@ -224,24 +233,55 @@ struct GalleryView: View {
         showImportProgress = true
         importProgress = 0
         importStatus = L10n.preparing
+        importSuccessCount = 0
+        importFailureCount = 0
 
         for (index, item) in items.enumerated() {
             importStatus = "\(index + 1) / \(items.count)"
-            if let data = try? await item.loadTransferable(type: Data.self) {
-                let tempURL = FileManager.default.temporaryDirectory.appendingPathComponent(UUID().uuidString)
-                try? data.write(to: tempURL)
-                _ = try? await photoRepo.importPhoto(
-                    from: tempURL,
-                    source: .inApp,
-                    modelContext: modelContext,
-                    vmk: vmk,
-                    deleteOriginal: AppConfig.shared.deleteImportedFiles
-                )
-                try? FileManager.default.removeItem(at: tempURL)
+            do {
+                if let data = try await item.loadTransferable(type: Data.self) {
+                    let ext = preferredExtension(for: item)
+                    let tempURL = FileManager.default.temporaryDirectory
+                        .appendingPathComponent(UUID().uuidString)
+                        .appendingPathExtension(ext)
+                    try data.write(to: tempURL)
+                    _ = try await photoRepo.importPhoto(
+                        from: tempURL,
+                        source: .inApp,
+                        modelContext: modelContext,
+                        vmk: vmk,
+                        deleteOriginal: AppConfig.shared.deleteImportedFiles
+                    )
+                    importSuccessCount += 1
+                    try? FileManager.default.removeItem(at: tempURL)
+                } else {
+                    importFailureCount += 1
+                }
+            } catch {
+                importFailureCount += 1
             }
             importProgress = Double(index + 1) / Double(items.count)
         }
         importStatus = L10n.finished
+        if importFailureCount > 0 {
+            importResultMessage = "成功 \(importSuccessCount) 项，失败 \(importFailureCount) 项"
+        } else {
+            importResultMessage = "成功导入 \(importSuccessCount) 项"
+        }
+        showImportResult = true
+    }
+
+    private func preferredExtension(for item: PhotosPickerItem) -> String {
+        if let type = item.supportedContentTypes.first {
+            if type.conforms(to: .movie) { return "mp4" }
+            if type.conforms(to: .png) { return "png" }
+            if type.conforms(to: .jpeg) { return "jpg" }
+            if type.conforms(to: .heic) { return "heic" }
+            if type.conforms(to: .gif) { return "gif" }
+            if type.conforms(to: .webP) { return "webp" }
+            if let ext = type.preferredFilenameExtension { return ext }
+        }
+        return "jpg"
     }
 }
 
