@@ -58,7 +58,7 @@ WORKDIR /app
 COPY --from=ghcr.io/astral-sh/uv:0.5.0 /uv /uvx /usr/local/bin/
 
 # Copy backend project
-COPY pyproject.toml uv.lock* ./
+COPY pyproject.toml uv.lock* README.md ./
 COPY luban_api ./luban_api
 COPY alembic ./alembic
 COPY alembic.ini ./

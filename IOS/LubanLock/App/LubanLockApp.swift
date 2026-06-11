@@ -23,6 +23,8 @@ struct LubanLockApp: App {
                 .environmentObject(coordinator)
                 .modelContainer(sharedModelContainer)
                 .preferredColorScheme(AppTheme.colorScheme(for: config.systemDesign))
+                .handleShareImports()
+                .screenshotProtection()
                 .onChange(of: scenePhase) { _, phase in
                     coordinator.handleScenePhase(phase)
                 }

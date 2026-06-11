@@ -75,7 +75,7 @@ struct AlbumDetailView: View {
 
     private var photos: [PhotoItem] {
         let refs = allRefs.filter { $0.albumUUID == album.uuid }
-        let items = photoRepo.photos(in: album, allPhotos: allPhotos, refs: refs)
+        let items = albumRepo.photos(in: album, allPhotos: allPhotos, refs: refs)
         return photoRepo.sortedPhotos(items, sort: sort, refs: refs)
     }
 

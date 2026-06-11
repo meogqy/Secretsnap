@@ -131,7 +131,7 @@ final class CbcCryptoEngine {
         }
 
         let iv = encryptedData.subdata(in: ivStart ..< ivStart + CryptoConstants.ivSize)
-        let ciphertext = encryptedData.subdata(from: ivStart + CryptoConstants.ivSize)
+        let ciphertext = encryptedData.subdata(in: ivStart + CryptoConstants.ivSize ..< encryptedData.count)
         return try AESCBC.decrypt(data: ciphertext, key: vmk, iv: iv)
     }
 }
