@@ -1,0 +1,1 @@
+privato,foto,vault,crittografia,cattura,offline,sicuro,backup,decoy,faceid

@@ -95,7 +95,7 @@ def render():
 
 
 if __name__ == "__main__":
-    out = sys.argv[1] if len(sys.argv) > 1 else "/Users/qigangye/projects/Privatealbum/IOS/LubanLock/Resources/Assets.xcassets/AppIcon.appiconset/icon-1024.png"
+    out = sys.argv[1] if len(sys.argv) > 1 else "/Users/qigangye/projects/Privatealbum/IOS/SecretSnap/Resources/Assets.xcassets/AppIcon.appiconset/icon-1024.png"
     icon = render()
     icon.save(out, format="PNG")
     print(f"Saved: {out}  size={icon.size}")

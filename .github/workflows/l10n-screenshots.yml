@@ -1,0 +1,71 @@
+# Captures localized UI screenshots for visual L10n review.
+# PRs: runs P0 locales + Vision OCR gate. Manual runs can override locales.
+name: L10n Screenshots
+
+on:
+  workflow_dispatch:
+    inputs:
+      locales:
+        description: "Comma-separated locale codes (empty = P0 default)"
+        required: false
+        default: "de,fr,zh-Hans,ja,en"
+      run_vision:
+        description: "Run Vision OCR script validation after capture"
+        required: false
+        type: boolean
+        default: true
+  pull_request:
+    paths:
+      - "iOS/SecretSnap/**"
+      - "iOS/SecretSnapUITests/**"
+      - "iOS/SecretSnap/Resources/Localizable.xcstrings"
+      - "IOS/scripts/run_localization_screenshots.sh"
+      - ".github/workflows/l10n-screenshots.yml"
+
+jobs:
+  screenshots:
+    runs-on: macos-15
+    timeout-minutes: 120
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Select Xcode
+        run: sudo xcode-select -s /Applications/Xcode.app
+
+      - name: Resolve Swift packages
+        working-directory: iOS
+        run: xcodebuild -resolvePackageDependencies -project SecretSnap.xcodeproj -scheme SecretSnap
+
+      - name: Boot simulator
+        run: |
+          xcrun simctl boot "iPhone 17" 2>/dev/null || true
+          xcrun simctl bootstatus booted -b
+
+      - name: Localization coverage unit tests
+        working-directory: iOS
+        run: |
+          xcodebuild test \
+            -project SecretSnap.xcodeproj -scheme SecretSnap \
+            -destination 'platform=iOS Simulator,name=iPhone 17' \
+            -only-testing:SecretSnapTests/LocalizationCoverageTests
+
+      - name: Capture localized screenshots
+        working-directory: iOS
+        env:
+          L10N_SCREENSHOT_DIR: ${{ github.workspace }}/IOS/DerivedData/Regression/L10nScreenshots
+          L10N_SCREENSHOT_LOCALES: ${{ github.event.inputs.locales || 'de,fr,zh-Hans,ja,en' }}
+          L10N_SIM_DEST: "platform=iOS Simulator,name=iPhone 17"
+        run: |
+          if [[ "${{ github.event_name }}" == "pull_request" ]] || [[ "${{ github.event.inputs.run_vision }}" == "true" ]]; then
+            ./scripts/run_localization_screenshots.sh --vision
+          else
+            ./scripts/run_localization_screenshots.sh
+          fi
+
+      - name: Upload screenshot artifacts
+        uses: actions/upload-artifact@v4
+        with:
+          name: l10n-screenshots-${{ github.run_id }}
+          path: iOS/DerivedData/Regression/L10nScreenshots/**/*.png
+          if-no-files-found: error
+          retention-days: 14

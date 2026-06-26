@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Generate LubanLock iOS app icon as a 3D-looking Luban lock (Chinese wooden puzzle)."""
+"""Generate SecretSnap iOS app icon as a 3D-looking Luban lock (Chinese wooden puzzle)."""
 from PIL import Image, ImageDraw, ImageFilter
 import math
 import sys

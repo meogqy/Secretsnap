@@ -1,335 +1,361 @@
 <?xml version="1.0" encoding="utf-8"?>
 <!--
-  ~   Copyright 2020–2026 Leon Latsch
-  ~
-  ~   Licensed under the Apache License, Version 2.0 (the "License");
-  ~   you may not use this file except in compliance with the License.
-  ~   You may obtain a copy of the License at
-  ~
-  ~        http://www.apache.org/licenses/LICENSE-2.0
-  ~
-  ~   Unless required by applicable law or agreed to in writing, software
-  ~   distributed under the License is distributed on an "AS IS" BASIS,
-  ~   WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
-  ~   See the License for the specific language governing permissions and
-  ~   limitations under the License.
-  -->
+  Auto-generated from ios_en/SecretSnap/Resources/Localizable.xcstrings
+  Run: python3 scripts/export_android_strings.py
+  Merges with existing Android translations when present.
+ -->
 
 <resources>
 
-    <!-- COMMON -->
-    <string name="common_copyright_notice">Copyright \u00A9 2020-2026 Leon Latsch</string>
-    <string name="common_slash">/</string>
-    <string name="common_percent">%</string>
-    <string name="common_pipe">|</string>
-    <string name="common_loading">Laden …</string>
-    <string name="common_password">Passwort</string>
+    <string name="about_brand_tagline">Ein sicherer Ort für Ihre privaten Fotos und Videos.</string>
+    <string name="about_privacy_policy_url">https://luban.meogqy.com/privacy</string>
+    <string name="about_version">Version:</string>
+    <string name="backup_confirm_password">Bestätige dein Passwort um ein Backup zu erstellen.</string>
+    <string name="backup_processing_title">Erstelle Backup…</string>
+    <string name="backup_restore_button">Entsperren und wiederherstellen</string>
+    <string name="backup_restore_details_compatible">Kompatibel:</string>
+    <string name="backup_restore_details_created_at">Erstellt am:</string>
+    <string name="backup_restore_details_photos_contained">Beinhaltet Fotos:</string>
+    <string name="backup_restore_details_size">Größe:</string>
+    <string name="backup_restore_invalid_file">\\u26A0 Ungültige Datei</string>
+    <string name="backup_restore_processing">Backup wiederherstellen…</string>
+    <string name="backup_restore_title">Backup wiederherstellen</string>
+    <string name="backup_restore_validating">Überprüfe Backup…</string>
+    <string name="backup_unlock_title">Backup Entsperren</string>
+    <string name="biometric_unlock_cancel">SecretSnap Passwort benutzen</string>
+    <string name="biometric_unlock_error">Biometrisches entsperren fehlgeschlagen. Benutze dein SecretSnap Passwort.</string>
+    <string name="biometric_unlock_hint_button">Mit Biometrie entsperren</string>
+    <string name="biometric_unlock_setup_subtitle">Bestätige deine Identität zum aktivieren</string>
+    <string name="biometric_unlock_setup_title">Biometrisches Entsperren aktivieren</string>
+    <string name="biometric_unlock_subtitle">Bestätige deine Identität zum entsperren</string>
+    <string name="biometric_unlock_title">SecretSnap entsperren</string>
+    <string name="capture_add_menu">Aufnahme hinzufügen</string>
+    <string name="capture_record_audio">Audio aufnehmen</string>
+    <string name="capture_take_photo">Foto aufnehmen</string>
+    <string name="capture_take_video">Video aufnehmen</string>
+    <string name="change_password_button">Passwort ändern</string>
+    <string name="change_password_check">Prüfen</string>
+    <string name="change_password_confirm_message">Backup empfohlen!</string>
+    <string name="change_password_confirm_new_password">Neues Passwort bestätigen</string>
+    <string name="change_password_done">Passwort wurde geändert</string>
+    <string name="change_password_enter_new_password">Neues Passwort eingeben</string>
+    <string name="change_password_new_password">Neues Passwort</string>
+    <string name="change_password_old_password">Altes Passwort</string>
+    <string name="change_password_reencrypting">Dateien neu verschlüsseln…</string>
+    <string name="change_password_title">Passwort ändern</string>
+    <string name="common_are_you_sure">Bist du sicher, dass du %lld Dateien</string>
+    <string name="common_bullet">•</string>
+    <string name="common_cancel">Abbrechen</string>
+    <string name="common_continue">Weiter</string>
+    <string name="common_copyright_notice">Copyright \\u00A9 2020-2026 Leon Latsch</string>
+    <string name="common_create">Erstellen</string>
     <string name="common_delete">Löschen</string>
-    <string name="common_export">Exportieren</string>
+    <string name="common_empty">Leer</string>
     <string name="common_error">Ein Fehler ist aufgetreten. Bitte versuche es erneut.</string>
-    <string name="common_yes">Ja</string>
+    <string name="common_export">Exportieren</string>
+    <string name="common_loading">Laden …</string>
+    <string name="common_more">Mehr</string>
     <string name="common_no">Nein</string>
     <string name="common_ok">OK</string>
-    <string name="common_are_you_sure">Bist du sicher?</string>
-    <string name="common_bullet">•</string>
-    <string name="common_more">Mehr</string>
-    <string name="common_cancel">Abbrechen</string>
-    <string name="common_create">Erstellen</string>
-    <string name="common_empty">Leer</string>
+    <string name="common_password">Passwort</string>
+    <string name="common_percent">%</string>
+    <string name="common_pipe">|</string>
     <string name="common_rename">Umbenennen</string>
+    <string name="common_save">Speichern</string>
+    <string name="common_slash">/</string>
     <string name="common_try_again">Erneut versuchen</string>
-    <string name="common_continue">Weiter</string>
-
-    <!-- IMPORT -->
-    <string name="import_importing">Importiere Dateien</string>
-    <string name="import_permission_rationale">Luban Lock benötigt Zugang zu deinem Speicher, um Dateien zu importieren.</string>
-    <string name="import_sharted_question">Willst du %1$d Dateien importieren?</string>
-
-    <!-- SETUP -->
-    <string name="setup_create_your_password">Erstelle dein Passwort</string>
-    <string name="setup_enter_password">Passwort eingeben</string>
-    <string name="setup_confirm_password">Passwort bestätigen</string>
-    <string name="setup_password_strength_label">Passwort stärke:</string>
-    <string name="setup_button">Erstellen</string>
-    <string name="setup_password_strength_weak">Schwach</string>
-    <string name="setup_password_strength_moderate">Moderat</string>
-    <string name="setup_password_strength_strong">Stark</string>
-    <string name="setup_password_match_warning">\u26A0 Die Passwörter stimmen nicht überein</string>
-    <string name="setupSetup">Setup</string>
-
-    <!-- UNLOCK -->
-    <string name="unlock_title">Entsperre deinen Safe</string>
-    <string name="unlock_enter_password">Passwort eingeben</string>
-    <string name="unlock_button">Entsperren</string>
-    <string name="unlock_wrong_password">\u26A0 Falsches Passwort</string>
-
-    <!-- GALLERY -->
-    <string name="gallery_placeholder">In deinem Safe sind kein Dateien</string>
-    <string name="gallery_all_photos_label">Alle Dateien</string>
-    <string name="gallery_albums_label">Alben</string>
-    <string name="gallery_albums_placeholder">Erstelle dein erstes Album</string>
-    <string name="gallery_albums_create_title">Album erstellen</string>
-    <string name="gallery_albums_rename_title">Album Umbenennen</string>
+    <string name="common_yes">Ja</string>
+    <string name="content_validity_confirm">Weiter aufnehmen</string>
+    <string name="content_validity_days_format">%d Tage</string>
+    <string name="content_validity_days_label">Gültig für</string>
+    <string name="content_validity_max_days">Maximal 720 Tage</string>
+    <string name="content_validity_summary">In SecretSnap aufgenommene Fotos Videos und Aufnahmen werden nach diesem Zeitraum dauerhaft gelöscht.</string>
+    <string name="content_validity_title">Inhaltsgültigkeit</string>
+    <string name="decoy_password_change">Täuschungs-Passwort ändern</string>
+    <string name="decoy_password_configured">Eingestellt</string>
+    <string name="decoy_password_confirm">Täuschungs-Passwort bestätigen</string>
+    <string name="decoy_password_current">Aktuelles Täuschungs-Passwort</string>
+    <string name="decoy_password_current_wrong">Current decoy password is incorrect</string>
+    <string name="decoy_password_enter">Täuschungs-Passwort eingeben</string>
+    <string name="decoy_password_mismatch">Passwörter stimmen nicht überein.</string>
+    <string name="decoy_password_new">Neues Täuschungs-Passwort</string>
+    <string name="decoy_password_not_configured">Nicht festgelegt</string>
+    <string name="decoy_password_remove">Täuschungs-Passwort entfernen</string>
+    <string name="decoy_password_removed">Decoy vault removed</string>
+    <string name="decoy_password_same_as_primary">Das Täuschungs-Passwort muss sich von Ihrem echten Passwort unterscheiden.</string>
+    <string name="decoy_password_set">Täuschungs-Passwort festlegen</string>
+    <string name="decoy_password_set_success">Täuschungs-Passwort gespeichert. Fügen Sie harmlose Fotos zum Fake-Vault hinzu, damit es natürlich aussieht.</string>
+    <string name="decoy_password_summary">Öffnen Sie einen separaten Fake-Vault mit harmlosen Fotos, wenn jemand nach Ihrem Passwort fragt.</string>
+    <string name="decoy_password_title">Täuschungs-Passwort</string>
+    <string name="delete_are_you_sure">Bist du sicher, dass du %lld Dateien</string>
+    <string name="delete_are_you_sure_this">Bist du sicher, dass du diese Datei </string>
+    <string name="delete_deleting">Lösche Dateien…</string>
+    <string name="duplicate_review_delete_confirm">%1$d doppelte(r) Foto(s) dauerhaft löschen? Dies kann nicht rückgängig gemacht werden.</string>
+    <string name="duplicate_review_delete_selected">Ausgewählte löschen (%1$d)</string>
+    <string name="duplicate_review_select_all">Alle Duplikate auswählen</string>
+    <string name="duplicate_scan_delete_success">%1$d %2$s gelöscht</string>
+    <string name="duplicate_scan_empty">Keine %1$s zum Bereinigen gefunden</string>
+    <string name="duplicate_scan_exact_empty">exakte Duplikate</string>
+    <string name="duplicate_scan_exact_menu">Doppelte Fotos finden</string>
+    <string name="duplicate_scan_exact_option">Nur genau identische Dateien</string>
+    <string name="duplicate_scan_exact_progress">Suche nach doppelten Fotos…</string>
+    <string name="duplicate_scan_exact_result">doppelte Fotos</string>
+    <string name="duplicate_scan_exact_title">Doppelte entfernen</string>
+    <string name="duplicate_scan_search">Suche</string>
+    <string name="duplicate_scan_similar_empty">ähnliche Fotos</string>
+    <string name="duplicate_scan_similar_menu">Ähnliche Fotos finden</string>
+    <string name="duplicate_scan_similar_option">Visuell ähnliche Fotos finden</string>
+    <string name="duplicate_scan_similar_progress">Suche nach ähnlichen Fotos…</string>
+    <string name="duplicate_scan_similar_result">ähnliche Fotos</string>
+    <string name="duplicate_scan_similar_title">Ähnliche entfernen</string>
+    <string name="export_and_delete_are_you_sure">Bist du sicher, dass du %1$d Dateien, zurück in deine Galerie, </string>
+    <string name="export_and_delete_are_you_sure_this">Bist du sicher, dass du diese Datei, zurück in deine Galerie, </string>
+    <string name="export_and_delete_finished">Exportiert und gelöscht</string>
+    <string name="export_are_you_sure">Bist du sicher, dass du %1$d Dateien, zurück in deine Galerie, </string>
+    <string name="export_are_you_sure_this">Bist du sicher, dass du diese Datei, zurück in deine Galerie, </string>
+    <string name="export_complete_title">Export abgeschlossen</string>
+    <string name="export_delete_from_vault">Aus Tresor löschen</string>
+    <string name="export_delete_from_vault_prompt">%1$d Element(e) erfolgreich in die Galerie exportiert.\\n\\nDiese Originale aus dem SecretSnap Tresor löschen? Nur die Kopien in der Galerie bleiben.</string>
+    <string name="export_delete_from_vault_success">%1$d Original(e) aus dem Tresor gelöscht</string>
+    <string name="export_exporting">Exportiere Dateien…</string>
+    <string name="export_failed_retry">Export fehlgeschlagen. Bitte versuchen Sie es erneut.</string>
+    <string name="export_finished">Exportiert</string>
+    <string name="export_keep_in_vault">Im Tresor aufbewahren</string>
+    <string name="export_permission_rationale">SecretSnap benötigt Zugang zu deinem Speicher, um Fotos zu exportieren.</string>
+    <string name="export_result_title">Export Ergebnis</string>
+    <string name="export_success_to_gallery">Erfolgreich in die Galerie exportiert</string>
     <string name="gallery_albums_create_placeholder">Hausaufgaben ;)</string>
-    <string name="gallery_albums_select_title">Wähle ein Album</string>
+    <string name="gallery_albums_create_title">Album erstellen</string>
     <string name="gallery_albums_deleted">Album gelöscht</string>
+    <string name="gallery_albums_label">Alben</string>
     <string name="gallery_albums_photos_added">%1$d elemente hinzugefügt</string>
-    <string name="magic_fab_new_album_label">Neues Album</string>
-
-    <!-- IMPORT MENU -->
-    <string name="import_menu_fab_label">Importieren</string>
-    <string name="import_menu_new_files_title">Neue Dateien importieren</string>
-    <string name="import_menu_new_files_description">Importiere Fotos und Videos aus deiner Galerie.</string>
-    <string name="import_menu_restore_title">Ein Backup wiederherstellen</string>
-    <string name="import_menu_restore_description">Stelle ein Luban Lock Backup wieder her. Die Dateien werden zu den aktuellen Dateien hinzugefügt.</string>
+    <string name="gallery_albums_placeholder">Erstelle dein erstes Album</string>
+    <string name="gallery_albums_rename_title">Album Umbenennen</string>
+    <string name="gallery_albums_select_title">Wähle ein Album</string>
+    <string name="gallery_all_photos_label">Alle Dateien</string>
+    <string name="gallery_filter_all">Alle</string>
+    <string name="gallery_filter_no_results">Keine Elemente entsprechen diesem Filter</string>
+    <string name="gallery_filter_photos">Fotos</string>
+    <string name="gallery_filter_videos">Videos</string>
+    <string name="gallery_placeholder">In deinem Safe sind kein Dateien</string>
+    <string name="hide_app_app_name_stealth">Telefon</string>
+    <string name="hide_app_confirm_hide">Willst du SecretSnap wirklich verstecken?</string>
+    <string name="hide_app_confirm_show">Willst du SecretSnap wieder anzeigen?</string>
+    <string name="hide_app_hint">Sobald es versteckt ist, kann SecretSnap nur über die Telefon Wahltastatur, mit deinem geheimen Start-Code gestartet werden.</string>
+    <string name="hide_app_hint_current_code">Momentaner Start-Code:</string>
+    <string name="hide_app_status_hidden">VERSTECKT</string>
+    <string name="hide_app_status_label">SecretSnap ist momentan:</string>
+    <string name="hide_app_status_visible">SICHTBAR</string>
+    <string name="hide_app_title_hide">SecretSnap verstecken</string>
+    <string name="hide_app_title_show">SecretSnap zeigen</string>
+    <string name="import_complete_title">Import abgeschlossen</string>
+    <string name="import_delete_originals">Ursprünge löschen</string>
+    <string name="import_delete_originals_prompt">Importiert %1$d Element(e).\\n%2$d Originaldatei(en) aus der Systemgalerie löschen?</string>
+    <string name="import_delete_partial_failed">%1$d gelöscht, %2$d konnte nicht gelöscht werden (Berechtigung oder Datei verschoben)</string>
+    <string name="import_delete_success">%1$d Originaldatei(en) aus der Galerie gelöscht</string>
+    <string name="import_destination_hint">Wählen Sie ein Album vor dem Import, damit die Dateien organisiert sind und Originals aus der Galerie entfernt werden können.</string>
+    <string name="import_destination_title">Importziel wählen</string>
+    <string name="import_importing">Importiere Dateien</string>
+    <string name="import_keep_originals">Originale aufbewahren</string>
+    <string name="import_menu_album_tooltip">Dateien werden nach dem Importieren zu &quot;%s&quot; hinzugefügt</string>
+    <string name="import_menu_back_to_home_description">Zurück zur Liste aller Dateien, ohne etwas zu importieren.</string>
+    <string name="import_menu_back_to_home_title">Zurück zu allen Dateien</string>
     <string name="import_menu_delete_warning">Importierte Dateien werden gelöscht</string>
-    <string name="import_menu_album_tooltip">Dateien werden nach dem Importieren zu \"%s\" hinzugefügt</string>
-
-    <!-- PROCESS -->
-    <string name="process_close">Schließen</string>
-    <string name="process_abort">Abbrechen</string>
-    <string name="process_finished">Abgeschlossen</string>
-    <string name="process_initialize">Vorbereiten…</string>
-    <string name="process_aborted">Abgebrochen</string>
-    <string name="process_failures_occurred">\u26A0 Einige Elemente konnten nicht verarbeitet werden</string>
-
-    <!-- VIEW PHOTO -->
-    <string name="view_photo_detail_title">Details</string>
-    <string name="view_photo_detail_file_name_label">Dateiname</string>
-    <string name="view_photo_detail_import_at_label">Importiert am</string>
-    <string name="view_photo_detail_file_type_label">Datei Typ</string>
-    <string name="view_photo_detail_size_label">Dateigröße</string>
-    <string name="view_photo_detail_last_modified">Zuletzt geändert</string>
-    <string name="view_photo_loop_video_disabled">Wiederholung deaktiviert</string>
-    <string name="view_photo_loop_video_enabled">Wiederholdung aktiviert</string>
-    <string name="view_photo_video_playback_speed">Wiedergabegeschwindigkeit</string>
-
-    <!-- MAIN MENU -->
+    <string name="import_menu_fab_label">Importieren</string>
+    <string name="import_menu_new_files_description">Importiere Fotos und Videos aus deiner Galerie.</string>
+    <string name="import_menu_new_files_title">Neue Dateien importieren</string>
+    <string name="import_menu_restore_description">Stelle ein SecretSnap Backup wieder her. Die Dateien werden zu den aktuellen Dateien hinzugefügt.</string>
+    <string name="import_menu_restore_title">Ein Backup wiederherstellen</string>
+    <string name="import_permission_rationale">SecretSnap benötigt Zugang zu deinem Speicher, um Dateien zu importieren.</string>
+    <string name="import_sharted_question">Willst du %1$d Dateien importieren?</string>
+    <string name="intrusion_note_password_failed">Password unlock failed</string>
+    <string name="magic_fab_new_album_label">Neues Album</string>
     <string name="menu_main_lock">Sperren</string>
     <string name="menu_main_settings">Einstellungen</string>
-
-    <!-- MULTI SELECT MENU -->
-    <string name="menu_ms_select_all">Alle auswählen</string>
+    <string name="menu_ms_add_to_album">Zu Album hinzufügen</string>
     <string name="menu_ms_delete">Löschen</string>
     <string name="menu_ms_export">Exportieren</string>
     <string name="menu_ms_info">%1$d Element(e) ausgewählt</string>
-    <string name="menu_ms_add_to_album">Zu Album hinzufügen</string>
-    <string name="menu_ms_remove_from_album">Aus Album entfernen</string>
     <string name="menu_ms_pin">Oben anheften</string>
+    <string name="menu_ms_remove_from_album">Aus Album entfernen</string>
+    <string name="menu_ms_select_all">Alle auswählen</string>
     <string name="menu_ms_unpin">Lösen</string>
+    <string name="migration_done_progress">Alle Dateien migriert</string>
+    <string name="migration_done_title">Galerie-Migration abgeschlossen</string>
+    <string name="migration_error_button">Fehlerbericht senden</string>
+    <string name="migration_error_extract_confirmation_text"> Bist du sicher, dass du alle Dateien, UNVERSCHLÜSSELT in eine ZIP Datei exportieren willst?</string>
+    <string name="migration_error_extract_data">Daten extrahieren</string>
+    <string name="migration_error_extracting_title">Entschlüssele in ZIP…</string>
+    <string name="migration_error_report_body">SecretSnap error migration report.\\n\\nPlease don\'t change the content below.\\n\\n %1$s</string>
+    <string name="migration_error_report_chooser">Send Error Report</string>
+    <string name="migration_error_report_subject">SecretSnap Migration Error Report (App %1$s / Android %2$s)</string>
+    <string name="migration_error_title">Fehler bei der Migration deiner Galerie</string>
+    <string name="migration_initial_button">Los geht’s</string>
+    <string name="migration_initial_explaination">Diese Version von SecretSnap führt eine neue Verschlüsselungsmethode ein. Um zu deiner Galerie zu gelangen, ist eine Migration erforderlich.</string>
+    <string name="migration_initial_stage_backup_button">Sicherung erstellen</string>
+    <string name="migration_initial_stage_backup_checklist">Sichere deine Daten</string>
+    <string name="migration_initial_stage_backup_explanation">Erstelle eine Sicherung deiner Daten, bevor du fortfährst</string>
+    <string name="migration_initial_stage_permission_button">Berechtigung erteilen</string>
+    <string name="migration_initial_stage_permission_checklist">Berechtigung erteilen</string>
+    <string name="migration_initial_stage_permission_explanation">Bitte erteile die Benachrichtigungsberechtigung, damit die Migration zuverlässig im Hintergrund ausgeführt werden kann.</string>
+    <string name="migration_initial_stage_ready_button">Migration starten</string>
+    <string name="migration_initial_stage_ready_explanation">Alles ist bereit</string>
+    <string name="migration_initial_title_welcome">Willkommen bei</string>
+    <string name="migration_running_advice">Bleibt dieser Bildschirm geöffnet, verläuft die Migration schneller.</string>
+    <string name="migration_running_progress">%1$d von %2$d Dateien verarbeitet</string>
+    <string name="migration_running_title">Galerie wird migriert</string>
+    <string name="news_changelog_url">https://luban.meogqy.com/log</string>
+    <string name="news_new_in_title">Neu bei</string>
+    <string name="news_view_changelog">Changelog ansehen</string>
+    <string name="notification_channel_background_tasks">Hintergrundprozesse</string>
+    <string name="onboarding_finish">Los geht’s</string>
+    <string name="onboarding_next">Weiter</string>
+    <string name="onboarding_skip">Überspringen</string>
+    <string name="onboarding_skip_plain">Überspringen</string>
+    <string name="onboarding_slide1_bullet1">Dein privater Foto-, Video- und Audio-Tresor</string>
+    <string name="onboarding_slide1_bullet2">Fotos, Videos und Aufnahmen lokal verschlüsselt</string>
+    <string name="onboarding_slide1_bullet3">Vollständig vom System-Fotos getrennt</string>
+    <string name="onboarding_slide1_description">Ein sicherer Ort für deine privaten Inhalte.</string>
+    <string name="onboarding_slide1_title">Willkommen bei</string>
+    <string name="onboarding_slide2_bullet1">Passwort bleibt nur auf deinem Gerät</string>
+    <string name="onboarding_slide2_bullet2">Dateien verschlüsselt in deinem Tresor</string>
+    <string name="onboarding_slide2_bullet3">Kein automatischer Cloud-Upload — du behältst die Kontrolle</string>
+    <string name="onboarding_slide2_description">Erstelle ein sicheres Passwort. Dein Passwort wird benutzt um deine Fotos direkt auf deinem Smartphone zu verschlüsseln.</string>
+    <string name="onboarding_slide2_title">Lokale Verschlüsselung</string>
+    <string name="onboarding_slide3_bullet1">Face ID / Touch ID für schnelles Entsperren</string>
+    <string name="onboarding_slide3_bullet2">Notfall-Sperre: Telefon umdrehen für sofortige Sperre</string>
+    <string name="onboarding_slide3_bullet3">Eindringungsalarm protokolliert falsche Passwortversuche</string>
+    <string name="onboarding_slide3_description">Schnell entsperren und deinen Tresor vor Eindringlingen schützen.</string>
+    <string name="onboarding_slide3_title">Schnelles Entsperren</string>
+    <string name="onboarding_slide4_bullet1">Lege Ablaufdaten für Fotos, Videos und Aufnahmen in der App fest</string>
+    <string name="onboarding_slide4_bullet2">Abgelaufene Inhalte werden automatisch vernichtet</string>
+    <string name="onboarding_slide4_bullet3">Gilt auf jedem Gerät — auch nach Wiederherstellung mit ZIP und Passwort</string>
+    <string name="onboarding_slide4_title">Ablaufschutz</string>
+    <string name="onboarding_slide5_bullet1">In-App-Freigabe vollständig deaktiviert — kein direkter Export in andere Apps</string>
+    <string name="onboarding_slide5_bullet2">Einziger Exportweg: verschlüsseltes ZIP-Backup über iCloud (Pro)</string>
+    <string name="onboarding_slide5_bullet3">Eingebauter Schutz vor Screenshots und Bildschirmaufnahmen</string>
+    <string name="onboarding_slide5_title">Backup &amp; Leak-Schutz</string>
+    <string name="process_abort">Abbrechen</string>
+    <string name="process_aborted">Abgebrochen</string>
+    <string name="process_close">Schließen</string>
+    <string name="process_failures_occurred">\\u26A0 Einige Elemente konnten nicht verarbeitet werden</string>
+    <string name="process_finished">Abgeschlossen</string>
+    <string name="process_initialize">Vorbereiten…</string>
+    <string name="recording_failed">Aufnahme konnte nicht gestartet werden: %@</string>
+    <string name="recording_too_short">Die Aufnahme ist zu kurz. Bitte versuche es erneut.</string>
+    <string name="recovery_menu_item_open_photok">SecretSnap Öffnen</string>
+    <string name="recovery_subtitle">Wiederherstellungs Menu</string>
+    <string name="recovery_subtitle_reset_hide_app">App Verstecken Einstellung zurücksetzen</string>
+    <string name="settings_advanced_backup_summary">Erstelle ein Backup von deinem Safe</string>
+    <string name="settings_advanced_backup_title">Sicherung</string>
+    <string name="settings_advanced_delete_exported_summary">Lösche Dateien nach dem Exportieren</string>
+    <string name="settings_advanced_delete_exported_title">Lösche exportierte Dateien</string>
+    <string name="settings_advanced_delete_imported_summary">Lösche Dateien nach dem Importieren</string>
+    <string name="settings_advanced_delete_imported_title">Lösche importierte Dateien</string>
+    <string name="settings_advanced_reset_confirmation">Wilst du deinen Safe WIRKLICH zurücksetzen? Alle Daten gehen verloren!</string>
+    <string name="settings_advanced_reset_summary">Daten löschen und Passwort zurücksetzen</string>
+    <string name="settings_advanced_reset_title">Safe zurücksetzen</string>
+    <string name="settings_advanced_restore_summary">Stellen Sie Ihr sicheres Verzeichnis aus einer Sicherungsdatei wieder her</string>
+    <string name="settings_advanced_restore_title">Backup wiederherstellen</string>
+    <string name="settings_app_design_system_dark">Dunkel</string>
+    <string name="settings_app_design_system_default">System Standard</string>
+    <string name="settings_app_design_system_light">Hell</string>
+    <string name="settings_app_design_title">Erscheinungsbild</string>
+    <string name="settings_app_language_summary">App-Anzeigesprache</string>
+    <string name="settings_app_language_title">Sprache</string>
+    <string name="settings_category_advanced">Erweitert</string>
+    <string name="settings_category_advanced_summary">Vorsichtig verwenden</string>
+    <string name="settings_category_app">App</string>
+    <string name="settings_category_security">Sicherheit</string>
+    <string name="settings_gallery_start_page_title">Startseite</string>
+    <string name="settings_other_about_summary">Informationen über SecretSnap</string>
+    <string name="settings_other_about_title">Über</string>
+    <string name="settings_other_feedback_mail_body">Schreibe ein Feedback zu SecretSnap :)</string>
+    <string name="settings_other_feedback_mail_emailaddress">contact@luban.meogqy.com</string>
+    <string name="settings_other_feedback_mail_subject">Feedback zu SecretSnap</string>
+    <string name="settings_other_feedback_summary">Sende ein Feedback über SecretSnap</string>
+    <string name="settings_other_feedback_title">Feedback</string>
+    <string name="settings_other_telemetry_summary">Verwaltung der Erfassung von Nutzungsstatistiken</string>
+    <string name="settings_other_telemetry_title">Nutzungsstatistiken</string>
+    <string name="settings_other_title">Andere</string>
+    <string name="settings_security_allow_screenshots_summary">Erlaube das erstellen von Screenshots. Erfordert Neustart.</string>
+    <string name="settings_security_allow_screenshots_title">Erlaube Screenshots</string>
+    <string name="settings_security_biometric_not_available">Biometrisches entsperren ist nicht verfügbar</string>
+    <string name="settings_security_biometric_summary">Entsperre SecretSnap mit Biometrie.</string>
+    <string name="settings_security_biometric_title">Mit Biometrie entsperren</string>
+    <string name="settings_security_change_password_summary">Ändere dein Passwort</string>
+    <string name="settings_security_change_password_title">Passwort ändern</string>
+    <string name="settings_security_check_password_title">Passwort prüfen</string>
+    <string name="settings_security_emergency_lock_summary">Sofort sperren, wenn das Telefon mit der Vorderseite nach unten gelegt wird</string>
+    <string name="settings_security_emergency_lock_title">Notfall-Sperre</string>
+    <string name="settings_security_hide_app_summary">Verstecket App Icon aus dem App Menu.</string>
+    <string name="settings_security_hide_app_title">App Verstecken</string>
+    <string name="settings_security_intrusion_clear">Alle Aufzeichnungen löschen</string>
+    <string name="settings_security_intrusion_empty">Keine Einbruchaufzeichnungen vorhanden</string>
+    <string name="settings_security_intrusion_no_photo">Kein Foto aufgenommen</string>
+    <string name="settings_security_intrusion_records_summary">Fehlgeschlagene Entsperrversuche anzeigen</string>
+    <string name="settings_security_intrusion_records_title">Einbruchsprotokolle</string>
+    <string name="settings_security_intrusion_summary">Fehlgeschlagene Entsperrversuche aufzeichnen</string>
+    <string name="settings_security_intrusion_title">Einbruchsalarm</string>
+    <string name="settings_security_launch_code_message">Gib *#*#[dein code]#*#* in die Wahltastatur ein, um SecretSnap zu starten.</string>
+    <string name="settings_security_launch_code_prefix">*#*#</string>
+    <string name="settings_security_launch_code_suffix">#*#*</string>
+    <string name="settings_security_launch_code_summary">Geheimer Code um SecretSnap von der Wahltastatur aus zu starten.</string>
+    <string name="settings_security_launch_code_title">Geheimer Start-Code</string>
+    <string name="settings_security_timeout_five_minute">5 Minuten</string>
+    <string name="settings_security_timeout_immediately">Sofort</string>
+    <string name="settings_security_timeout_never">Niemals</string>
+    <string name="settings_security_timeout_one_minute">1 Minute</string>
+    <string name="settings_security_timeout_summary">Automatischer Sperren nach bestimmter Zeit im Hintergrund</string>
+    <string name="settings_security_timeout_ten_minute">10 Minuten</string>
+    <string name="settings_security_timeout_title">Automatischer Sperr-Timeout</string>
+    <string name="settings_security_timeout_two_minute">2 Minuten</string>
+    <string name="settings_title">Einstellungen</string>
+    <string name="setupSetup">Einrichten</string>
+    <string name="setup_button">Erstellen</string>
+    <string name="setup_confirm_password">Passwort bestätigen</string>
+    <string name="setup_create_your_password">Erstelle dein Passwort</string>
+    <string name="setup_enter_password">Passwort eingeben</string>
+    <string name="setup_password_match_warning">⚠️ Die Passwörter stimmen nicht überein</string>
+    <string name="setup_password_strength_label">Passwort stärke:</string>
+    <string name="setup_password_strength_moderate">Moderat</string>
+    <string name="setup_password_strength_strong">Stark</string>
+    <string name="setup_password_strength_weak">Schwach</string>
+    <string name="sorting_field_added_to_album_label">Zum Album hinzugefügt</string>
+    <string name="sorting_field_filename_label">Dateiname</string>
+    <string name="sorting_field_import_date_label">Import Datum</string>
+    <string name="sorting_field_last_modified">Zuletzt geändert</string>
+    <string name="sorting_field_size_label">Dateigröße</string>
+    <string name="sorting_order_asc_label">Aufsteigend</string>
+    <string name="sorting_order_desc_label">Absteigend</string>
+    <string name="sorting_restore_default">Standard wiederherstellen</string>
+    <string name="sorting_sort">Sortierung</string>
+    <string name="telemetry_choice_no">Nein danke</string>
+    <string name="telemetry_choice_yes">Anonyme Nutzungsdaten teilen</string>
+    <string name="telemetry_learn_more">Mehr erfahren</string>
+    <string name="telemetry_sheet_paragraph_1">SecretSnap kann optional anonyme Nutzungsstatistiken senden, um die App zu verbessern.</string>
+    <string name="telemetry_sheet_paragraph_2">Die verarbeiteten Daten sind vollständig anonymisiert und lassen keine Rückschlüsse auf personenbezogene Daten zu.</string>
+    <string name="telemetry_sheet_paragraph_3">Das Senden anonymer Nutzungsdaten ist optional und kann jederzeit in den Einstellungen deaktiviert werden.</string>
+    <string name="telemetry_sheet_title">Hilf mit, SecretSnap zu verbessern</string>
+    <string name="telemetry_toggle">Teilen von Nutzungsdaten erlauben</string>
+    <string name="unlock_button">Entsperren</string>
+    <string name="unlock_enter_password">Passwort eingeben</string>
+    <string name="unlock_title">Entsperre deinen Safe</string>
+    <string name="unlock_wrong_password">⚠️ Falsches Passwort</string>
+    <string name="video_player_mute">Stummschalten</string>
+    <string name="video_player_pause">Pause</string>
+    <string name="video_player_play">Abspielen</string>
+    <string name="video_player_unmute">Stummschaltung aufheben</string>
+    <string name="view_photo_detail_file_name_label">Dateiname</string>
+    <string name="view_photo_detail_file_type_label">Datei Typ</string>
+    <string name="view_photo_detail_import_at_label">Importiert am</string>
+    <string name="view_photo_detail_last_modified">Zuletzt geändert</string>
+    <string name="view_photo_detail_size_label">Dateigröße</string>
+    <string name="view_photo_detail_title">Details</string>
+    <string name="view_photo_loop_video_disabled">Wiederholung deaktiviert</string>
+    <string name="view_photo_loop_video_enabled">Wiederholdung aktiviert</string>
+    <string name="view_photo_video_playback_speed">Wiedergabegeschwindigkeit</string>
     <string name="viewer_pin_confirmation">Oben angeheftet</string>
     <string name="viewer_unpin_confirmation">Anheftung entfernt</string>
 
-    <!-- DELETE -->
-    <string name="delete_are_you_sure">Bist du sicher, dass du %1$d Dateien <b>löschen</b> willst?</string>
-    <string name="delete_are_you_sure_this">Bist du sicher, dass du diese Datei <b>löschen</b> willst?</string>
-    <string name="delete_deleting">Lösche Dateien…</string>
-
-    <!-- EXPORT -->
-    <string name="export_are_you_sure">Bist du sicher, dass du %1$d Dateien, zurück in deine Galerie, <b>exportieren</b> willst?</string>
-    <string name="export_are_you_sure_this">Bist du sicher, dass du diese Datei, zurück in deine Galerie, <b>exportieren</b> willst?</string>
-    <string name="export_and_delete_are_you_sure">Bist du sicher, dass du %1$d Dateien, zurück in deine Galerie, <b>exportieren</b> und <b>löschen</b> willst?</string>
-    <string name="export_and_delete_are_you_sure_this">Bist du sicher, dass du diese Datei, zurück in deine Galerie, <b>exportieren</b> und <b>löschen</b> willst?</string>
-    <string name="export_and_delete_finished">Exportiert und gelöscht</string>
-    <string name="export_exporting">Exportiere Dateien…</string>
-    <string name="export_permission_rationale">Luban Lock benötigt Zugang zu deinem Speicher, um Fotos zu exportieren.</string>
-    <string name="export_finished">Exportiert</string>
-
-    <!-- ABOUT -->
-    <string name="about_version">Version:</string>
-    <!-- SETTINGS -->
-    <string name="settings_title">Einstellungen</string>
-
-    <string name="settings_category_app">App</string>
-    <string name="settings_app_design_title">Erscheinungsbild</string>
-    <string name="settings_app_design_system_default">System Standard</string>
-    <string name="settings_app_design_system_light">Hell</string>
-    <string name="settings_app_design_system_dark">Dunkel</string>
-    <string name="settings_gallery_start_page_title">Startseite</string>
-
-    <string name="settings_category_security">Sicherheit</string>
-    <string name="settings_security_allow_screenshots_title">Erlaube Screenshots</string>
-    <string name="settings_security_allow_screenshots_summary">Erlaube das erstellen von Screenshots. Erfordert Neustart.</string>
-    <string name="settings_security_change_password_title">Passwort ändern</string>
-    <string name="settings_security_change_password_summary">Ändere dein Passwort</string>
-    <string name="settings_security_biometric_title">Mit Biometrie entsperren</string>
-    <string name="settings_security_biometric_summary">Entsperre Luban Lock mit Biometrie.</string>
-    <string name="settings_security_biometric_not_available">Biometrisches entsperren ist nicht verfügbar</string>
-    <string name="settings_security_timeout_title">Automatischer Sperr-Timeout</string>
-    <string name="settings_security_timeout_summary">Automatischer Sperren nach bestimmter Zeit im Hintergrund</string>
-    <string name="settings_security_timeout_immediately">Sofort</string>
-    <string name="settings_security_timeout_one_minute">1 Minute</string>
-    <string name="settings_security_timeout_two_minute">2 Minuten</string>
-    <string name="settings_security_timeout_five_minute">5 Minuten</string>
-    <string name="settings_security_timeout_ten_minute">10 Minuten</string>
-    <string name="settings_security_timeout_never">Niemals</string>
-    <string name="settings_security_launch_code_title">Geheimer Start-Code</string>
-    <string name="settings_security_launch_code_summary">Geheimer Code um Luban Lock von der Wahltastatur aus zu starten.</string>
-    <string name="settings_security_launch_code_message">Gib *#*#[dein code]#*#* in die Wahltastatur ein, um Luban Lock zu starten.</string>
-    <string name="settings_security_launch_code_prefix">*#*#</string>
-    <string name="settings_security_launch_code_suffix">#*#*</string>
-    <string name="settings_security_hide_app_title">App Verstecken</string>
-    <string name="settings_security_hide_app_summary">Verstecket App Icon aus dem App Menu.</string>
-
-    <string name="settings_category_advanced">Erweitert</string>
-    <string name="settings_category_advanced_summary">Vorsichtig verwenden</string>
-    <string name="settings_advanced_reset_title">Safe zurücksetzen</string>
-    <string name="settings_advanced_reset_summary">Daten löschen und Passwort zurücksetzen</string>
-    <string name="settings_advanced_reset_confirmation">Wilst du deinen Safe WIRKLICH zurücksetzen? Alle Daten gehen verloren!</string>
-    <string name="settings_advanced_backup_title">Backup</string>
-    <string name="settings_advanced_backup_summary">Erstelle ein Backup von deinem Safe</string>
-    <string name="settings_advanced_delete_imported_title">Lösche importierte Dateien</string>
-    <string name="settings_advanced_delete_imported_summary">Lösche Dateien nach dem Importieren</string>
-    <string name="settings_advanced_delete_exported_title">Lösche exportierte Dateien</string>
-    <string name="settings_advanced_delete_exported_summary">Lösche Dateien nach dem Exportieren</string>
-
-    <string name="settings_other_title">Andere</string>
-    <string name="settings_other_feedback_title">Feedback</string>
-    <string name="settings_other_feedback_summary">Sende ein Feedback über Luban Lock</string>
-    <string name="settings_other_feedback_mail_subject">Feedback zu Luban Lock</string>
-    <string name="settings_other_feedback_mail_body">Schreibe ein Feedback zu Luban Lock :)</string>
-    <string name="settings_other_feedback_mail_emailaddress">contact@luban.meogqy.com</string>
-    <string name="settings_other_telemetry_title">Nutzungsstatistiken</string>
-    <string name="settings_other_telemetry_summary">Verwaltung der Erfassung von Nutzungsstatistiken</string>
-    <string name="settings_other_about_title">Über</string>
-    <string name="settings_other_about_summary">Informationen über Luban Lock</string>
-
-    <!-- CREDITS -->
-    <!-- CHANGE PASSWORD -->
-    <string name="change_password_title">Passwort ändern</string>
-    <string name="change_password_old_password">Altes Passwort</string>
-    <string name="change_password_new_password">Neues Passwort</string>
-    <string name="change_password_check">Prüfen</string>
-    <string name="change_password_enter_new_password">Neues Passwort eingeben</string>
-    <string name="change_password_confirm_new_password">Neues Passwort bestätigen</string>
-    <string name="change_password_button">Passwort ändern</string>
-    <string name="change_password_confirm_message">Backup empfohlen!<br /> Durch das Ändern des Passwortes müssen alle deine Dateien neu verschlüsselt werden! Willst du fortfahren?</string>
-    <string name="change_password_reencrypting">Dateien neu verschlüsseln…</string>
-    <string name="change_password_done">Passwort wurde geändert</string>
-
-    <!-- CHECK PASSWORD -->
-    <string name="settings_security_check_password_title">Passwort prüfen</string>
-
-    <!-- HIDE APP -->
-    <string name="hide_app_title_hide">Luban Lock verstecken</string>
-    <string name="hide_app_title_show">Luban Lock zeigen</string>
-    <string name="hide_app_status_label">Luban Lock ist momentan:</string>
-    <string name="hide_app_status_visible">SICHTBAR</string>
-    <string name="hide_app_status_hidden">VERSTECKT</string>
-    <string name="hide_app_app_name_stealth">Telefon</string>
-    <string name="hide_app_confirm_hide">Willst du Luban Lock wirklich verstecken?</string>
-    <string name="hide_app_confirm_show">Willst du Luban Lock wieder anzeigen?</string>
-    <string name="hide_app_hint">Sobald es versteckt ist, kann Luban Lock nur über die Telefon Wahltastatur, mit deinem geheimen Start-Code gestartet werden.</string>
-    <string name="hide_app_hint_current_code">Momentaner Start-Code:</string>
-
-    <!-- ON BOARDING -->
-    <string name="onboarding_next">Weiter</string>
-    <string name="onboarding_finish">Fertig</string>
-    <string name="onboarding_skip"><u>Überspringen</u></string>
-
-    <string name="onboarding_slide1_title">Willkommen bei</string>
-    <string name="onboarding_slide1_description">Ein sicherer Ort für deine Fotos.</string>
-    <string name="onboarding_slide2_title">Erstelle ein Passwort</string>
-    <string name="onboarding_slide2_description">Erstelle ein sicheres Passwort. Dein Passwort wird benutzt um deine Fotos direkt auf deinem Smartphone zu verschlüsseln.</string>
-    <string name="onboarding_slide3_title">Fang an zu importieren</string>
-    <string name="onboarding_slide3_description">Importiere deine Fotos und halte sie sicher vor anderen.\nDanach kannst du sie in deiner Galerie löschen.</string>
-
-    <!-- BACKUP -->
-    <string name="backup_processing_title">Erstelle Backup…</string>
-    <string name="backup_restore_title">Backup wiederherstellen</string>
-    <string name="backup_restore_validating">Überprüfe Backup…</string>
-    <string name="backup_restore_details_created_at">Erstellt am:</string>
-    <string name="backup_restore_details_photos_contained">Beinhaltet Fotos:</string>
-    <string name="backup_restore_details_compatible">Kompatibel:</string>
-    <string name="backup_restore_details_size">Größe:</string>
-    <string name="backup_restore_button">Entsperren und wiederherstellen</string>
-    <string name="backup_restore_invalid_file">\u26A0 Ungültige Datei</string>
-    <string name="backup_restore_processing">Backup wiederherstellen…</string>
-    <string name="backup_unlock_title">Backup Entsperren</string>
-    <string name="backup_confirm_password">Bestätige dein Passwort um ein Backup zu erstellen.</string>
-
-    <!-- NEWS -->
-    <string name="news_new_in_title">Neu bei</string>
-    <string name="news_view_changelog">Changelog ansehen</string>
-    <string name="news_changelog_url">https://luban.meogqy.com/log</string>
-
-    <!-- Recovery Menu -->
-    <string name="recovery_subtitle">Wiederherstellungs Menu</string>
-    <string name="recovery_menu_item_open_photok">Luban Lock Öffnen</string>
-    <string name="recovery_subtitle_reset_hide_app">App Verstecken Einstellung zurücksetzen</string>
-
-    <!-- Migration -->
-    <string name="migration_initial_title_welcome">Willkommen bei</string>
-    <string name="migration_initial_explaination">Diese Version von Luban Lock führt eine neue Verschlüsselungsmethode ein. Um zu deiner Galerie zu gelangen, ist eine Migration erforderlich.</string>
-    <string name="migration_initial_button">Los geht’s</string>
-
-    <string name="migration_initial_stage_backup_checklist">Sichere deine Daten</string>
-    <string name="migration_initial_stage_backup_explanation">Erstelle eine Sicherung deiner Daten, bevor du fortfährst</string>
-    <string name="migration_initial_stage_backup_button">Sicherung erstellen</string>
-
-    <string name="migration_initial_stage_permission_checklist">Berechtigung erteilen</string>
-    <string name="migration_initial_stage_permission_explanation">Bitte erteile die Benachrichtigungsberechtigung, damit die Migration zuverlässig im Hintergrund ausgeführt werden kann.</string>
-    <string name="migration_initial_stage_permission_button">Berechtigung erteilen</string>
-
-    <string name="migration_initial_stage_ready_explanation">Alles ist bereit</string>
-    <string name="migration_initial_stage_ready_button">Migration starten</string>
-
-    <string name="migration_running_title">Galerie wird migriert</string>
-    <string name="migration_running_progress">%d von %d Dateien verarbeitet</string>
-    <string name="migration_running_advice">Bleibt dieser Bildschirm geöffnet, verläuft die Migration schneller.</string>
-
-
-    <string name="migration_done_title">Galerie-Migration abgeschlossen</string>
-    <string name="migration_done_progress">Alle Dateien migriert</string>
-
-    <string name="migration_error_title">Fehler bei der Migration deiner Galerie</string>
-    <string name="migration_error_button">Fehlerbericht senden</string>
-
-    <string name="notification_channel_background_tasks">Hintergrundprozesse</string>
-    <string name="migration_error_extract_data">Daten extrahieren</string>
-    <string name="migration_error_extract_confirmation_text"> Bist du sicher, dass du alle Dateien, UNVERSCHLÜSSELT in eine ZIP Datei exportieren willst?</string>
-    <string name="migration_error_extracting_title">Entschlüssele in ZIP…</string>
-
-
-    <!-- Biometric -->
-    <string name="biometric_unlock_title">Luban Lock entsperren</string>"
-    <string name="biometric_unlock_subtitle">Bestätige deine Identität zum entsperren</string>
-    <string name="biometric_unlock_cancel">Luban Lock Passwort benutzen</string>
-
-    <string name="biometric_unlock_setup_title">Biometrisches Entsperren aktivieren</string>
-    <string name="biometric_unlock_setup_subtitle">Bestätige deine Identität zum aktivieren</string>
-
-    <string name="biometric_unlock_error">Biometrisches entsperren fehlgeschlagen. Benutze dein Luban Lock Passwort.</string>
-    <string name="biometric_unlock_hint_button">Mit Biometrie entsperren</string>
-
-
-    <!-- Sorting -->
-    <string name="sorting_sort">Sortierung</string>
-
-    <string name="sorting_order_asc_label">Aufsteigend</string>
-    <string name="sorting_order_desc_label">Absteigend</string>
-
-    <string name="sorting_field_import_date_label">Import Datum</string>
-    <string name="sorting_field_filename_label">Dateiname</string>
-    <string name="sorting_field_size_label">Dateigröße</string>
-    <string name="sorting_field_added_to_album_label">Zum Album hinzugefügt</string>
-    <string name="sorting_field_last_modified">Zuletzt geändert</string>
-
-    <string name="sorting_restore_default">Standard wiederherstellen</string>
-
-    <!-- Video Player -->
-    <string name="video_player_play">Play</string>
-    <string name="video_player_pause">Pause</string>
-    <string name="video_player_mute">Stummschalten</string>
-    <string name="video_player_unmute">Stummschaltung aufheben</string>
-
-    <!-- Telemetry -->
-    <string name="telemetry_sheet_title">Hilf mit, Luban Lock zu verbessern</string>
-    <string name="telemetry_sheet_paragraph_1">Luban Lock kann optional anonyme Nutzungsstatistiken senden, um die App zu verbessern.</string>
-    <string name="telemetry_sheet_paragraph_2">Die verarbeiteten Daten sind vollständig anonymisiert und lassen keine Rückschlüsse auf personenbezogene Daten zu.</string>
-    <string name="telemetry_sheet_paragraph_3">Das Senden anonymer Nutzungsdaten ist optional und kann jederzeit in den Einstellungen deaktiviert werden.</string>
-    <string name="telemetry_learn_more">Mehr erfahren</string>
-    <string name="telemetry_choice_no">Nein danke</string>
-    <string name="telemetry_choice_yes">Anonyme Nutzungsdaten teilen</string>
-    <string name="telemetry_toggle">Teilen von Nutzungsdaten erlauben</string>
 </resources>

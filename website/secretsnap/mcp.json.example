@@ -1,0 +1,12 @@
+{
+  "mcpServers": {
+    "lubanlock-deploy": {
+      "command": "python3",
+      "args": ["scripts/mcp_deploy_server.py"],
+      "cwd": "website/lubanlock",
+      "env": {
+        "PYTHONPATH": "website/lubanlock"
+      }
+    }
+  }
+}

@@ -1,0 +1,175 @@
+type,hans,hant,priority,notes
+phrase,备份密码,備份密碼,P0,backup password
+phrase,应用程序,應用程式,P3,application
+phrase,系统相册,系統相簿,P2,system photo library
+phrase,诱饵密码,誘餌密碼,P0,decoy password
+phrase,保险库,保險庫,P0,vault
+phrase,保险箱,保險箱,P0,safe / vault UI
+phrase,对比度,對比度,P4,contrast
+phrase,文件夹,資料夾,P3,folder
+phrase,服务器,伺服器,P3,server
+phrase,重复项,重複項目,P2,duplicate items
+phrase,饱和度,飽和度,P4,saturation
+phrase,马赛克,馬賽克,P2,mosaic
+phrase,上传,上傳,P3,upload
+phrase,下载,下載,P3,download
+phrase,中止,中止,P4,abort (same in TW)
+phrase,为你,為你,P4,for you
+phrase,亮度,亮度,P4,brightness (same glyph)
+phrase,优化,最佳化,P3,optimize
+phrase,你的,你的,P4,your (same)
+phrase,保存,儲存,P4,save
+phrase,信息,資訊,P3,information
+phrase,光泽,光澤,P4,brilliance
+phrase,免费,免費,P3,free
+phrase,关于,關於,P4,about
+phrase,关闭,關閉,P4,close
+phrase,内存,記憶體,P3,memory
+phrase,创建,建立,P1,create (TW 建立)
+phrase,删除,刪除,P1,delete
+phrase,刷新,重新整理,P1,refresh
+phrase,加载,載入,P3,load
+phrase,升级,升級,P3,upgrade
+phrase,占用,佔用,P3,occupy/usage
+phrase,压缩,壓縮,P3,compress
+phrase,原件,原始檔,P2,original file
+phrase,发送,傳送,P4,send
+phrase,后台,背景,P3,background
+phrase,启动,啟動,P1,launch/start
+phrase,启用,啟用,P3,enable
+phrase,图片,圖片,P2,image
+phrase,备份,備份,P0,backup noun/verb
+phrase,备注,備註,P4,note/remark
+phrase,复制,複製,P4,copy
+phrase,存储,儲存,P1,storage/store
+phrase,安装,安裝,P3,install
+phrase,密码,密碼,P0,password
+phrase,密钥,金鑰,P0,cryptographic key
+phrase,导入,匯入,P1,import (TW 匯入)
+phrase,导出,匯出,P1,export (TW 匯出)
+phrase,屏幕,螢幕,P3,screen
+phrase,帮助,說明,P4,help (TW UI often 說明)
+phrase,应用,App,P3,app; use App or 應用程式 by context
+phrase,录制,錄製,P2,record
+phrase,恢复,還原,P1,restore (backup context)
+phrase,打开,開啟,P4,open
+phrase,扫描,掃描,P3,scan
+phrase,指纹,指紋,P0,fingerprint
+phrase,推送,推播,P3,push notification
+phrase,搜索,搜尋,P3,search
+phrase,支持,支援,P3,support
+phrase,文件,檔案,P2,file (TW 檔案)
+phrase,日志,記錄檔,P3,log file
+phrase,显示,顯示,P0,show
+phrase,权限,權限,P0,permission
+phrase,查看,檢視,P1,view
+phrase,检测,偵測,P3,detect
+phrase,正在,正在,P4,progressive (same)
+phrase,注册,註冊,P3,register
+phrase,浏览,瀏覽,P3,browse
+phrase,添加,加入,P4,add (TW 加入)
+phrase,滤镜,濾鏡,P2,filter
+phrase,照片,照片,P4,photo (same)
+phrase,登录,登入,P3,log in
+phrase,相册,相簿,P2,album (TW 相簿)
+phrase,确认,確認,P1,confirm
+phrase,磁盘,磁碟,P4,disk
+phrase,禁用,停用,P3,disable
+phrase,继续,繼續,P1,continue
+phrase,缓存,快取,P3,cache
+phrase,编辑,編輯,P1,edit
+phrase,网络,網路,P3,network
+phrase,联系,聯絡,P4,contact
+phrase,色调,色調,P4,tint
+phrase,视频,影片,P2,video (TW 影片)
+phrase,解锁,解鎖,P0,unlock
+phrase,订阅,訂閱,P3,subscription
+phrase,设备,裝置,P3,device
+phrase,设置,設定,P0,settings (TW prefers 設定 over 設置)
+phrase,识别,辨識,P3,recognize
+phrase,试用,試用,P3,trial
+phrase,语言,語言,P3,language
+phrase,诱饵,誘餌,P0,decoy
+phrase,调整,調整,P4,adjust
+phrase,账户,帳號,P3,account
+phrase,质量,品質,P3,quality
+phrase,购买,購買,P3,purchase
+phrase,跳过,略過,P1,skip
+phrase,软件,軟體,P3,software
+phrase,运行,執行,P3,run/execute
+phrase,进程,程序,P3,process (TW 程序)
+phrase,连接,連線,P3,connection
+phrase,选择,選擇,P1,choose/select
+phrase,选项,選項,P1,option
+phrase,配置,設定,P3,configuration
+phrase,重复,重複,P2,duplicate
+phrase,重置,重設,P1,reset
+phrase,锁定,鎖定,P0,lock
+phrase,错误,錯誤,P3,error
+phrase,阴影,陰影,P4,shadows
+phrase,隐藏,隱藏,P0,hide
+phrase,音频,音訊,P2,audio
+phrase,验证,驗證,P0,verify
+phrase,高光,亮部,P4,highlights (photo)
+phrase,默认,預設,P1,default
+char,体,體,P3,char: 软件/媒体
+char,储,儲,P1,char: 存储/保存
+char,关,關,P4,char: 关于/关闭
+char,册,冊,P2,char: 相册
+char,删,刪,P1,char: 删除
+char,务,務,P3,char: 服务器/任务
+char,动,動,P1,char: 启动/自动
+char,启,啟,P1,char: 启动/启用
+char,图,圖,P2,char: 图片
+char,备,備,P0,char: 备份/准备
+char,复,復,P1,char: 恢复/复制
+char,夹,夾,P3,char: 文件夹
+char,对,對,P4,char: 对比度
+char,导,匯,P1,char: 导入/导出 (phrase-level safer)
+char,帮,幫,P4,char: 帮助
+char,库,庫,P0,char: 保险库
+char,录,錄,P2,char: 录制/登录
+char,显,顯,P0,char: 显示
+char,暂,暫,P1,char: 暂停
+char,权,權,P0,char: 权限
+char,档,檔,P2,char: 文件/档案
+char,泽,澤,P4,char: 光泽
+char,滤,濾,P2,char: 滤镜
+char,码,碼,P0,char: 密码/验证码
+char,级,級,P3,char: 升级
+char,纹,紋,P0,char: 指纹
+char,续,續,P1,char: 继续
+char,编,編,P1,char: 编辑
+char,网,網,P3,char: 网络
+char,联,聯,P4,char: 联系
+char,装,裝,P3,char: 安装/装置
+char,览,覽,P3,char: 浏览/预览
+char,订,訂,P3,char: 订阅
+char,认,認,P1,char: 确认/认证
+char,讯,訊,P2,char: 信息/音频
+char,设,設,P0,char: 设置/设计
+char,试,試,P3,char: 试用
+char,语,語,P3,char: 语言
+char,调,調,P4,char: 调整/色调
+char,账,帳,P3,char: 账户
+char,质,質,P3,char: 质量
+char,购,購,P3,char: 购买
+char,费,費,P3,char: 免费
+char,跃,躍,P1,char: 跳过 (phrase safer)
+char,软,軟,P3,char: 软件
+char,载,載,P3,char: 下载/加载
+char,辉,輝,P4,char: 光泽
+char,运,運,P3,char: 运行
+char,连,連,P3,char: 连接
+char,选,選,P1,char: 选择/选项
+char,钥,鑰,P0,char: 密钥
+char,锁,鎖,P0,char: 解锁/锁定
+char,镜,鏡,P2,char: 滤镜
+char,阴,陰,P4,char: 阴影
+char,险,險,P0,char: 保险
+char,隐,隱,P0,char: 隐私/隐藏
+char,项,項,P1,char: 选项/项目
+char,频,頻,P2,char: 视频/音频
+char,饱,飽,P4,char: 饱和度
+char,饵,餌,P0,char: 诱饵
+char,验,驗,P0,char: 验证

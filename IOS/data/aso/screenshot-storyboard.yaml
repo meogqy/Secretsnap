@@ -1,0 +1,87 @@
+# App Store 产品介绍页截图分镜（与 store-metadata.yaml → screenshot_captions 一一对应）
+#
+# 流程：XCUITest 抓 raw UI → Figma/Sketch 加 headline/subline → 导出 1290×2796 上传 ASC
+# Raw 图目录：aso_screenshots/<locale>/
+# 官网展示图：website/secretsnap/assets/screenshots/web-*.jpg
+
+meta:
+  device_primary: iPhone 17 Pro Max
+  asc_size_portrait: 1290x2796
+  slides: 5
+  brand_colors:
+    teal: "#50C9C3"
+    deep_teal: "#006A66"
+
+# 5 张 App Store 截图故事线（所有 locale 共用顺序，文案见 store-metadata.yaml screenshot_captions）
+slides:
+  - id: 01_vault
+    asc_order: 1
+    headline_key: screenshot_captions[0].headline
+    subline_key: screenshot_captions[0].subline
+    ui_source: onboarding_01
+    uitest_file: "<locale>_onboarding_01.png"
+    aso_copy_file: "01_onboarding_01.png"
+    notes: 首屏 Hero — 本地加密、零云端；可用 onboarding 第 1 页或解锁后主相册
+
+  - id: 02_organize
+    asc_order: 2
+    headline_key: screenshot_captions[1].headline
+    subline_key: screenshot_captions[1].subline
+    ui_source: gallery
+    uitest_file: "<locale>_gallery.png"
+    aso_copy_file: "05_gallery.png"
+    notes: 相册网格 + 导入 FAB；展示批量整理能力
+
+  - id: 03_intrusion
+    asc_order: 3
+    headline_key: screenshot_captions[2].headline
+    subline_key: screenshot_captions[2].subline
+    ui_source: unlock_wrong_password
+    uitest_file: "<locale>_unlock_wrong_password.png"
+    aso_copy_file: "10_unlock_wrong_password.png"
+    notes: 入侵警报 / 输错密码；可叠加 onboarding_02 入侵说明
+
+  - id: 04_decoy
+    asc_order: 4
+    headline_key: screenshot_captions[3].headline
+    subline_key: screenshot_captions[3].subline
+    ui_source: onboarding_03
+    uitest_file: "<locale>_onboarding_03.png"
+    aso_copy_file: "03_onboarding_03.png"
+    notes: 诱饵密码 / 伪装模式；Pro 功能
+
+  - id: 05_pro
+    asc_order: 5
+    headline_key: screenshot_captions[4].headline
+    subline_key: screenshot_captions[4].subline
+    ui_source: paywall
+    uitest_file: "<locale>_paywall.png"
+    aso_copy_file: "04_paywall.png"
+    notes: SecretSnap Pro · 7 天试用；转化帧放最后
+
+# 官网 lubanlock.app 四宫格（英文 UI 即可，与 App Store 叙事一致）
+website:
+  - web_file: web-01-onboarding-privacy.jpg
+    source: 01-onboarding-privacy.png
+    maps_to_slide: 01_vault
+  - web_file: web-02-intrusion-capture.jpg
+    source: 02-intrusion-capture.png
+    maps_to_slide: 03_intrusion
+  - web_file: web-03-decoy-vault.jpg
+    source: 03-decoy-vault.png
+    maps_to_slide: 04_decoy
+  - web_file: web-04-paywall.jpg
+    source: 04-paywall.png
+    maps_to_slide: 05_pro
+
+commands:
+  app_store_all_locales: |
+    cd iOS
+    python3 scripts/generate_aso_assets.py --capture-screenshots
+  app_store_single_locale: |
+    cd iOS
+    L10N_SCREENSHOT_LOCALES=zh-Hans bash scripts/run_localization_screenshots.sh
+    python3 scripts/generate_aso_assets.py --screenshot-source DerivedData/Regression/L10nScreenshots
+  website_english: |
+    cd iOS
+    bash scripts/capture_website_screenshots.sh

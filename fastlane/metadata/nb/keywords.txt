@@ -1,0 +1,1 @@
+private,photo,vault,encrypt,capture,secure,offline,lock,backup,decoy,faceid,privacy,safe

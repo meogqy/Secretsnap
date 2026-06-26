@@ -1,0 +1,7 @@
+// Debug builds: pick ONE key source below.
+// • Sandbox / real StoreKit on device (App Review) → PRODUCTION (appl_…)
+// • Fast simulated purchases in Simulator → TEST (test_…), swap the lines below.
+#include? "Secrets.xcconfig"
+
+REVENUECAT_API_KEY = $(REVENUECAT_PRODUCTION_API_KEY)
+// REVENUECAT_API_KEY = $(REVENUECAT_TEST_API_KEY)

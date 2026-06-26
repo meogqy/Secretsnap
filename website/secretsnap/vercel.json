@@ -1,0 +1,31 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "buildCommand": "bash scripts/build_site.sh",
+  "outputDirectory": ".",
+  "installCommand": "echo 'No npm install — static site'",
+  "framework": null,
+  "cleanUrls": true,
+  "trailingSlash": false,
+  "headers": [
+    {
+      "source": "/locales/(.*)",
+      "headers": [
+        { "key": "Cache-Control", "value": "public, max-age=300" },
+        { "key": "Content-Type", "value": "application/json; charset=utf-8" }
+      ]
+    },
+    {
+      "source": "/assets/(.*)",
+      "headers": [
+        { "key": "Cache-Control", "value": "public, max-age=86400" }
+      ]
+    }
+  ],
+  "rewrites": [
+    { "source": "/(de|zh-Hans|zh-Hant|ja|ko|fr|es|pt|it|ru|vi|th)", "destination": "/$1/index.html" },
+    { "source": "/(de|zh-Hans|zh-Hant|ja|ko|fr|es|pt|it|ru|vi|th)/features", "destination": "/$1/features/index.html" },
+    { "source": "/(de|zh-Hans|zh-Hant|ja|ko|fr|es|pt|it|ru|vi|th)/support", "destination": "/$1/support/index.html" },
+    { "source": "/(de|zh-Hans|zh-Hant|ja|ko|fr|es|pt|it|ru|vi|th)/privacy", "destination": "/$1/privacy/index.html" },
+    { "source": "/(de|zh-Hans|zh-Hant|ja|ko|fr|es|pt|it|ru|vi|th)/terms", "destination": "/$1/terms/index.html" }
+  ]
+}

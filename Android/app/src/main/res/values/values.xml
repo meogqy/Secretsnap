@@ -15,6 +15,6 @@
   -->
 
 <resources>
-    <string name="app_name" translatable="false">Luban Lock</string>
-    <string name="app_launcher_name">Luban Lock</string>
+    <string name="app_name" translatable="false">SecretSnap</string>
+    <string name="app_launcher_name">SecretSnap</string>
 </resources>

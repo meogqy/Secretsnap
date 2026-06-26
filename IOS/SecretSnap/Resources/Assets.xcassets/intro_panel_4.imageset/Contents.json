@@ -1,0 +1,13 @@
+{
+  "images": [
+    {
+      "filename": "intro_panel_4.png",
+      "idiom": "universal",
+      "scale": "1x"
+    }
+  ],
+  "info": {
+    "author": "xcode",
+    "version": 1
+  }
+}

@@ -21,7 +21,7 @@
 
         <variable
             name="viewModel"
-            type="com.lubanlock.app.recoverymenu.RecoveryMenuViewModel" />
+            type="com.secretsnap.app.recoverymenu.RecoveryMenuViewModel" />
     </data>
 
     <androidx.constraintlayout.widget.ConstraintLayout

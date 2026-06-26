@@ -18,15 +18,15 @@
 
     <data>
 
-        <import type="com.lubanlock.app.databinding.BindingConverters" />
+        <import type="com.secretsnap.app.databinding.BindingConverters" />
 
         <variable
             name="context"
-            type="com.lubanlock.app.backup.ui.RestoreBackupDialogFragment" />
+            type="com.secretsnap.app.backup.ui.RestoreBackupDialogFragment" />
 
         <variable
             name="viewModel"
-            type="com.lubanlock.app.backup.ui.RestoreBackupViewModel" />
+            type="com.secretsnap.app.backup.ui.RestoreBackupViewModel" />
 
     </data>
 

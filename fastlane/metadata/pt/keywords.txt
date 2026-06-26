@@ -1,0 +1,1 @@
+privado,foto,cofre,criptografar,captura,offline,seguro,backup,isca,faceid

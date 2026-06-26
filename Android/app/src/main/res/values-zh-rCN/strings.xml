@@ -1,339 +1,413 @@
-<?xml version="1.0" encoding="utf-8"?><!--
-  ~   Copyright 2020–2026 Leon Latsch
-  ~
-  ~   Licensed under the Apache License, Version 2.0 (the "License");
-  ~   you may not use this file except in compliance with the License.
-  ~   You may obtain a copy of the License at
-  ~
-  ~        http://www.apache.org/licenses/LICENSE-2.0
-  ~
-  ~   Unless required by applicable law or agreed to in writing, software
-  ~   distributed under the License is distributed on an "AS IS" BASIS,
-  ~   WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
-  ~   See the License for the specific language governing permissions and
-  ~   limitations under the License.
-  -->
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  Auto-generated from ios_en/SecretSnap/Resources/Localizable.xcstrings
+  Run: python3 scripts/export_android_strings.py
+  Merges with existing Android translations when present.
+ -->
 
 <resources>
 
-    <!-- COMMON -->
-    <string name="common_copyright_notice">版权所有 \u00A9 2020-2026 鲁班锁</string>
-    <string name="common_slash">/</string>
-    <string name="common_percent">%</string>
-    <string name="common_pipe">|</string>
-    <string name="common_loading">加载中…</string>
-    <string name="common_password">密码</string>
+    <string name="about_brand_tagline">为你的照片和视频打造的私密空间。</string>
+    <string name="about_privacy_policy_url">https://luban.meogqy.com/privacy</string>
+    <string name="about_version">版本：</string>
+    <string name="app_launcher_name">SecretSnap</string>
+    <string name="backup_confirm_password">请输入密码以创建备份</string>
+    <string name="backup_processing_title">正在创建备份…</string>
+    <string name="backup_restore_button">解锁并恢复</string>
+    <string name="backup_restore_details_compatible">兼容性：</string>
+    <string name="backup_restore_details_created_at">备份时间：</string>
+    <string name="backup_restore_details_photos_contained">包含文件：</string>
+    <string name="backup_restore_details_size">大小：</string>
+    <string name="backup_restore_invalid_file">\\u26A0 文件无效</string>
+    <string name="backup_restore_processing">正在恢复备份…</string>
+    <string name="backup_restore_title">恢复备份</string>
+    <string name="backup_restore_validating">正在验证备份…</string>
+    <string name="backup_unlock_title">解锁备份</string>
+    <string name="biometric_unlock_cancel">使用密码解锁</string>
+    <string name="biometric_unlock_error">生物识别验证失败，请使用密码解锁。</string>
+    <string name="biometric_unlock_hint_button">使用生物识别解锁</string>
+    <string name="biometric_unlock_setup_subtitle">请验证身份以启用生物识别解锁</string>
+    <string name="biometric_unlock_setup_title">启用生物识别解锁</string>
+    <string name="biometric_unlock_subtitle">请验证身份以解锁</string>
+    <string name="biometric_unlock_title">解锁 SecretSnap</string>
+    <string name="capture_add_menu">添加拍摄</string>
+    <string name="capture_camera_permission_required">需要相机权限才能拍照或录像。</string>
+    <string name="capture_ingest_failed">无法将拍摄内容保存到保险箱</string>
+    <string name="capture_launch_failed">启动相机失败，请检查权限或重试</string>
+    <string name="capture_microphone_permission_required">需要麦克风权限才能录音。</string>
+    <string name="capture_no_camera_app">未找到可用的相机应用</string>
+    <string name="capture_permission_settings">请在系统设置中允许该权限</string>
+    <string name="capture_record_audio">录音</string>
+    <string name="capture_take_photo">拍照</string>
+    <string name="capture_take_video">录像</string>
+    <string name="change_password_button">修改密码</string>
+    <string name="change_password_check">验证</string>
+    <string name="change_password_confirm_message">建议先备份！</string>
+    <string name="change_password_confirm_new_password">再次输入新密码</string>
+    <string name="change_password_done">密码修改成功</string>
+    <string name="change_password_enter_new_password">请输入新密码</string>
+    <string name="change_password_new_password">新密码</string>
+    <string name="change_password_old_password">当前密码</string>
+    <string name="change_password_reencrypting">正在重新加密…</string>
+    <string name="change_password_title">修改密码</string>
+    <string name="common_are_you_sure">确定要</string>
+    <string name="common_bullet">•</string>
+    <string name="common_cancel">取消</string>
+    <string name="common_continue">继续</string>
+    <string name="common_copyright_notice">版权所有 \\u00A9 2020-2026 SecretSnap</string>
+    <string name="common_create">创建</string>
     <string name="common_delete">删除</string>
-    <string name="common_export">导出</string>
+    <string name="common_empty">空</string>
     <string name="common_error">出错了，请重试。</string>
-    <string name="common_yes">是</string>
+    <string name="common_export">导出</string>
+    <string name="common_loading">加载中…</string>
+    <string name="common_more">更多</string>
     <string name="common_no">否</string>
     <string name="common_ok">确定</string>
-    <string name="common_are_you_sure">确定要继续吗？</string>
-    <string name="common_bullet">•</string>
-    <string name="common_more">更多</string>
-    <string name="common_cancel">取消</string>
-    <string name="common_create">创建</string>
-    <string name="common_empty">空</string>
+    <string name="common_password">密码</string>
+    <string name="common_percent">%</string>
+    <string name="common_pipe">|</string>
     <string name="common_rename">重命名</string>
+    <string name="common_save">保存</string>
+    <string name="common_slash">/</string>
     <string name="common_try_again">重试</string>
-    <string name="common_continue">继续</string>
-
-    <!-- IMPORT -->
-    <string name="import_importing">正在导入文件</string>
-    <string name="import_permission_rationale">鲁班锁 需要访问你的存储空间以导入文件。</string>
-    <string name="import_sharted_question">确定要导入 %1$d 个文件吗？</string>
-
-    <!-- SETUP -->
-    <string name="setup_create_your_password">设置你的密码</string>
-    <string name="setup_enter_password">请输入密码</string>
-    <string name="setup_confirm_password">再次输入密码</string>
-    <string name="setup_password_strength_label">密码强度：</string>
-    <string name="setup_button">创建</string>
-    <string name="setup_password_strength_weak">弱</string>
-    <string name="setup_password_strength_moderate">中等</string>
-    <string name="setup_password_strength_strong">强</string>
-    <string name="setup_password_match_warning">\u26A0 两次输入的密码不一致</string>
-    <string name="setupSetup">设置</string>
-
-    <!-- UNLOCK -->
-    <string name="unlock_title">解锁你的私密相册</string>
-    <string name="unlock_enter_password">请输入密码</string>
-    <string name="unlock_button">解锁</string>
-    <string name="unlock_wrong_password">\u26A0 密码错误</string>
-
-    <!-- GALLERY -->
-    <string name="gallery_placeholder">相册里还没有任何文件</string>
-    <string name="gallery_all_photos_label">全部文件</string>
-    <string name="gallery_albums_label">相簿</string>
-    <string name="gallery_albums_placeholder">创建你的第一个相簿</string>
-    <string name="gallery_albums_create_title">新建相簿</string>
-    <string name="gallery_albums_rename_title">重命名相簿</string>
+    <string name="common_yes">是</string>
+    <string name="content_validity_confirm">继续拍摄</string>
+    <string name="content_validity_days_format">%d 天</string>
+    <string name="content_validity_days_label">有效期</string>
+    <string name="content_validity_max_days">最长 720 天</string>
+    <string name="content_validity_summary">在 SecretSnap 内拍摄或录制的照片、视频和录音将在该期限后永久删除。</string>
+    <string name="content_validity_title">内容有效期</string>
+    <string name="decoy_password_change">更改诱饵密码</string>
+    <string name="decoy_password_configured">已配置</string>
+    <string name="decoy_password_confirm">确认诱饵密码</string>
+    <string name="decoy_password_current">当前诱饵密码</string>
+    <string name="decoy_password_current_wrong">Current decoy password is incorrect</string>
+    <string name="decoy_password_enter">输入诱饵密码</string>
+    <string name="decoy_password_mismatch">密码不匹配。</string>
+    <string name="decoy_password_new">新诱饵密码</string>
+    <string name="decoy_password_not_configured">未设置</string>
+    <string name="decoy_password_remove">移除诱饵密码</string>
+    <string name="decoy_password_removed">Decoy vault removed</string>
+    <string name="decoy_password_same_as_primary">诱饵密码必须与您的真实密码不同。</string>
+    <string name="decoy_password_set">设置诱饵密码</string>
+    <string name="decoy_password_set_success">诱饵密码已保存。请添加无害照片到假保险库，使其看起来自然。</string>
+    <string name="decoy_password_summary">当有人询问您的密码时，打开一个包含无害照片的单独假保管库。</string>
+    <string name="decoy_password_title">诱饵密码</string>
+    <string name="delete_are_you_sure">确定要</string>
+    <string name="delete_are_you_sure_this">确定要 </string>
+    <string name="delete_deleting">正在删除…</string>
+    <string name="duplicate_review_delete_confirm">永久删除 %1$d 张重复照片？此操作无法撤销。</string>
+    <string name="duplicate_review_delete_selected">删除选定项 (%1$d)</string>
+    <string name="duplicate_review_select_all">全选重复项</string>
+    <string name="duplicate_scan_delete_success">已删除 %1$d 张%2$s</string>
+    <string name="duplicate_scan_empty">没有找到 %1$s 进行清理</string>
+    <string name="duplicate_scan_exact_empty">完全重复项</string>
+    <string name="duplicate_scan_exact_menu">查找重复照片</string>
+    <string name="duplicate_scan_exact_option">仅完全相同的文件</string>
+    <string name="duplicate_scan_exact_progress">正在搜索重复照片…</string>
+    <string name="duplicate_scan_exact_result">重复照片</string>
+    <string name="duplicate_scan_exact_title">删除重复项</string>
+    <string name="duplicate_scan_search">搜索</string>
+    <string name="duplicate_scan_similar_empty">相似照片</string>
+    <string name="duplicate_scan_similar_menu">查找相似照片</string>
+    <string name="duplicate_scan_similar_option">查找视觉上相似的照片</string>
+    <string name="duplicate_scan_similar_progress">正在搜索相似照片…</string>
+    <string name="duplicate_scan_similar_result">相似照片</string>
+    <string name="duplicate_scan_similar_title">删除相似项</string>
+    <string name="export_and_delete_are_you_sure">确定要把 %1$d 个文件 </string>
+    <string name="export_and_delete_are_you_sure_this">确定要把这个文件 </string>
+    <string name="export_and_delete_finished">已导出并删除</string>
+    <string name="export_are_you_sure">确定要把 %1$d 个文件 </string>
+    <string name="export_are_you_sure_this">确定要把这个文件 </string>
+    <string name="export_complete_title">导出完成</string>
+    <string name="export_delete_from_vault">从保险库删除</string>
+    <string name="export_delete_from_vault_prompt">成功将 %1$d 项导出到相册。\\n\\n从 SecretSnap 保管库中删除这些原件吗？只会保留相册中的副本。</string>
+    <string name="export_delete_from_vault_success">已从保管库中删除 %1$d 个原件</string>
+    <string name="export_exporting">正在导出…</string>
+    <string name="export_failed_retry">导出失败，请重试</string>
+    <string name="export_finished">已导出</string>
+    <string name="export_keep_in_vault">保留在保险库</string>
+    <string name="export_permission_rationale">SecretSnap 需要访问你的存储空间以导出文件。</string>
+    <string name="export_result_title">导出结果</string>
+    <string name="export_success_to_gallery">成功导出到相册</string>
     <string name="gallery_albums_create_placeholder">例如：旅行</string>
-    <string name="gallery_albums_select_title">选择相簿</string>
+    <string name="gallery_albums_create_title">新建相簿</string>
     <string name="gallery_albums_deleted">已删除相簿</string>
+    <string name="gallery_albums_label">相簿</string>
     <string name="gallery_albums_photos_added">已添加 %1$d 项</string>
-    <string name="magic_fab_new_album_label">新建相簿</string>
-
-    <!-- IMPORT MENU -->
-    <string name="import_menu_fab_label">导入</string>
-    <string name="import_menu_new_files_title">导入新文件</string>
-    <string name="import_menu_new_files_description">从系统相册中导入照片和视频。</string>
-    <string name="import_menu_restore_title">恢复备份</string>
-    <string name="import_menu_restore_description">从 鲁班锁 备份恢复，文件会合并到现有相册中。</string>
+    <string name="gallery_albums_placeholder">创建你的第一个相簿</string>
+    <string name="gallery_albums_rename_title">重命名相簿</string>
+    <string name="gallery_albums_select_title">选择相簿</string>
+    <string name="gallery_all_photos_label">全部文件</string>
+    <string name="gallery_filter_all">全部</string>
+    <string name="gallery_filter_no_results">没有符合此筛选条件的项目</string>
+    <string name="gallery_filter_photos">图片</string>
+    <string name="gallery_filter_videos">视频</string>
+    <string name="gallery_placeholder">相册里还没有任何文件</string>
+    <string name="hide_app_app_name_stealth">电话</string>
+    <string name="hide_app_confirm_hide">确定要隐藏 SecretSnap 的图标吗？</string>
+    <string name="hide_app_confirm_show">确定要恢复 SecretSnap 的图标吗？</string>
+    <string name="hide_app_hint">隐藏后，只能通过手机拨号器输入暗号来启动 SecretSnap。</string>
+    <string name="hide_app_hint_current_code">当前启动码：</string>
+    <string name="hide_app_status_hidden">图标已隐藏</string>
+    <string name="hide_app_status_label">当前状态：</string>
+    <string name="hide_app_status_visible">图标可见</string>
+    <string name="hide_app_title_hide">隐藏 SecretSnap</string>
+    <string name="hide_app_title_show">恢复 SecretSnap 图标</string>
+    <string name="import_complete_title">导入完成</string>
+    <string name="import_delete_originals">删除原文件</string>
+    <string name="import_delete_originals_prompt">已导入 %1$d 项。\\n从系统图库中删除 %2$d 个原始文件吗？</string>
+    <string name="import_delete_partial_failed">已删除 %1$d，无法删除 %2$d（权限或文件已移动）</string>
+    <string name="import_delete_success">已从图库中删除 %1$d 个原始文件</string>
+    <string name="import_destination_hint">导入前选择一个相册，以便文件有序，原件可以从图库中删除。</string>
+    <string name="import_destination_title">选择导入目标</string>
+    <string name="import_importing">正在导入文件</string>
+    <string name="import_keep_originals">保留原文件</string>
+    <string name="import_menu_album_tooltip">导入后将归入相簿 &quot;%s&quot;</string>
+    <string name="import_menu_back_to_home_description">不导入任何文件，直接返回&quot;全部文件&quot;列表。</string>
     <string name="import_menu_back_to_home_title">返回全部文件</string>
-    <string name="import_menu_back_to_home_description">不导入任何文件，直接返回"全部文件"列表。</string>
     <string name="import_menu_delete_warning">导入后将删除原文件</string>
-    <string name="import_menu_album_tooltip">导入后将归入相簿 \"%s\"</string>
-
-    <!-- PROCESS -->
-    <string name="process_close">关闭</string>
-    <string name="process_abort">中止</string>
-    <string name="process_finished">已完成</string>
-    <string name="process_initialize">准备中…</string>
-    <string name="process_aborted">已中止</string>
-    <string name="process_failures_occurred">\u26A0 部分项目处理失败</string>
-
-    <!-- VIEW PHOTO -->
-    <string name="view_photo_detail_title">详细信息</string>
-    <string name="view_photo_detail_file_name_label">文件名</string>
-    <string name="view_photo_detail_import_at_label">导入时间</string>
-    <string name="view_photo_detail_file_type_label">文件类型</string>
-    <string name="view_photo_detail_size_label">文件大小</string>
-    <string name="view_photo_detail_last_modified">修改时间</string>
-    <string name="view_photo_loop_video_disabled">已关闭循环播放</string>
-    <string name="view_photo_loop_video_enabled">已开启循环播放</string>
-    <string name="view_photo_video_playback_speed">播放速度</string>
-
-    <!-- MAIN MENU -->
+    <string name="import_menu_fab_label">导入</string>
+    <string name="import_menu_new_files_description">从系统相册中导入照片和视频。</string>
+    <string name="import_menu_new_files_title">导入新文件</string>
+    <string name="import_menu_restore_description">从 SecretSnap 备份恢复，文件会合并到现有相册中。</string>
+    <string name="import_menu_restore_title">恢复备份</string>
+    <string name="import_permission_rationale">SecretSnap 需要访问你的存储空间以导入文件。</string>
+    <string name="import_sharted_question">确定要导入 %1$d 个文件吗？</string>
+    <string name="intrusion_note_password_failed">Password unlock failed</string>
+    <string name="magic_fab_new_album_label">新建相簿</string>
     <string name="menu_main_lock">锁定</string>
     <string name="menu_main_settings">设置</string>
-
-    <!-- MULTI SELECT MENU -->
-    <string name="menu_ms_select_all">全选</string>
+    <string name="menu_ms_add_to_album">添加到相簿</string>
     <string name="menu_ms_delete">删除</string>
     <string name="menu_ms_export">导出</string>
     <string name="menu_ms_info">已选中 %1$d 项</string>
-    <string name="menu_ms_add_to_album">添加到相簿</string>
-    <string name="menu_ms_remove_from_album">从相簿移除</string>
     <string name="menu_ms_pin">置顶</string>
+    <string name="menu_ms_remove_from_album">从相簿移除</string>
+    <string name="menu_ms_select_all">全选</string>
     <string name="menu_ms_unpin">取消置顶</string>
+    <string name="migration_done_progress">所有文件已迁移</string>
+    <string name="migration_done_title">迁移完成</string>
+    <string name="migration_error_button">发送错误报告</string>
+    <string name="migration_error_extract_confirmation_text">确定要将保险库中的所有文件以明文形式打包成 ZIP 吗？</string>
+    <string name="migration_error_extract_data">导出明文数据</string>
+    <string name="migration_error_extracting_title">正在解密为 ZIP…</string>
+    <string name="migration_error_report_body">SecretSnap error migration report.\\n\\nPlease don\'t change the content below.\\n\\n %1$s</string>
+    <string name="migration_error_report_chooser">Send Error Report</string>
+    <string name="migration_error_report_subject">SecretSnap Migration Error Report (App %1$s / Android %2$s)</string>
+    <string name="migration_error_title">迁移出错</string>
+    <string name="migration_initial_button">开始迁移</string>
+    <string name="migration_initial_explaination">本版 SecretSnap 升级了加密方式，需要进行一次数据迁移，之后才能继续访问你的相册。</string>
+    <string name="migration_initial_stage_backup_button">创建备份</string>
+    <string name="migration_initial_stage_backup_checklist">备份数据</string>
+    <string name="migration_initial_stage_backup_explanation">在继续前创建一份数据备份</string>
+    <string name="migration_initial_stage_permission_button">授予权限</string>
+    <string name="migration_initial_stage_permission_checklist">授予通知权限</string>
+    <string name="migration_initial_stage_permission_explanation">请授予通知权限，以便迁移在后台稳定进行。</string>
+    <string name="migration_initial_stage_ready_button">开始迁移</string>
+    <string name="migration_initial_stage_ready_explanation">万事俱备</string>
+    <string name="migration_initial_title_welcome">欢迎使用</string>
+    <string name="migration_running_advice">保持此页面在前台会让迁移更快完成。</string>
+    <string name="migration_running_progress">已处理 %1$d / %2$d 个文件</string>
+    <string name="migration_running_title">正在迁移相册</string>
+    <string name="news_changelog_url">https://luban.meogqy.com/log</string>
+    <string name="news_new_in_title">本版更新</string>
+    <string name="news_view_changelog">查看完整更新日志</string>
+    <string name="notification_channel_background_tasks">后台任务</string>
+    <string name="onboarding_finish">开始迁移</string>
+    <string name="onboarding_next">下一步</string>
+    <string name="onboarding_skip">跳过</string>
+    <string name="onboarding_skip_plain">跳过</string>
+    <string name="onboarding_slide1_bullet1">· 你的私密相册保险箱</string>
+    <string name="onboarding_slide1_bullet2">· 照片、视频与录音本地加密存储</string>
+    <string name="onboarding_slide1_bullet3">· 与系统相册完全隔离</string>
+    <string name="onboarding_slide1_description">为你的私密内容打造一个安全空间。</string>
+    <string name="onboarding_slide1_title">SecretSnap</string>
+    <string name="onboarding_slide2_bullet1">· 密码仅在设备本地使用</string>
+    <string name="onboarding_slide2_bullet2">· 文件加密后存入保险库</string>
+    <string name="onboarding_slide2_bullet3">· 不上传云端，隐私由你掌握</string>
+    <string name="onboarding_slide2_description">设置一个安全的密码。SecretSnap 将使用这个密码在你的设备上为内容加密。</string>
+    <string name="onboarding_slide2_title">本地加密</string>
+    <string name="onboarding_slide3_bullet1">· 支持 Face ID / 指纹快速解锁</string>
+    <string name="onboarding_slide3_bullet2">· 紧急锁：翻转手机立即锁屏</string>
+    <string name="onboarding_slide3_bullet3">· 入侵警报：记录错误密码尝试</string>
+    <string name="onboarding_slide3_description">快速解锁，多重防护守护你的私密保险库。</string>
+    <string name="onboarding_slide3_title">快速解锁</string>
+    <string name="onboarding_slide4_bullet1">· 应用内拍摄的照片、视频与录音可设置有效期</string>
+    <string name="onboarding_slide4_bullet2">· 到期后自动销毁，无需手动清理</string>
+    <string name="onboarding_slide4_bullet3">· 所有副本同步失效——即便第三方通过 iCloud 获得 zip 与密码，到期后内容仍会被销毁</string>
+    <string name="onboarding_slide4_title">有效期保护</string>
+    <string name="onboarding_slide5_bullet1">· 完全禁用分享，原始内容无法直接转发到其他应用</string>
+    <string name="onboarding_slide5_bullet2">· 唯一出口：通过 iCloud 备份为加密 zip（Pro）</string>
+    <string name="onboarding_slide5_bullet3">· 内置防截屏与防录屏保护</string>
+    <string name="onboarding_slide5_title">备份与防泄露</string>
+    <string name="private_transfer_actions">操作</string>
+    <string name="private_transfer_checksum_failed">传输后文件校验失败，请重试</string>
+    <string name="private_transfer_complete">传输完成</string>
+    <string name="private_transfer_connected">已连接，正在发送所选文件…</string>
+    <string name="private_transfer_connecting">正在连接…</string>
+    <string name="private_transfer_connection_timeout">无法在同一 Wi‑Fi 下连接，请靠近后重试</string>
+    <string name="private_transfer_discovering">正在搜索附近设备…</string>
+    <string name="private_transfer_fallback_qr">未找到附近设备，已切换为二维码连接。</string>
+    <string name="private_transfer_how_to_title">使用说明</string>
+    <string name="private_transfer_idle">待命</string>
+    <string name="private_transfer_invalid_qr">无效的传输码，请扫描 SecretSnap 传输二维码</string>
+    <string name="private_transfer_mode_native">模式：附近传输</string>
+    <string name="private_transfer_mode_webrtc">模式：二维码跨平台</string>
+    <string name="private_transfer_native_connected">已通过附近传输连接</string>
+    <string name="private_transfer_no_files_selected">请先选择要发送的文件</string>
+    <string name="private_transfer_pick_file">从保险库选择</string>
+    <string name="private_transfer_preparing">正在准备连接…</string>
+    <string name="private_transfer_qr">二维码</string>
+    <string name="private_transfer_receive">接收文件</string>
+    <string name="private_transfer_receive_scan_hint">暂未发现附近发送方。跨平台传输请点下方「扫描对方邀请二维码」。</string>
+    <string name="private_transfer_receive_step1">1. 点击「接收文件」，扫描对方邀请二维码</string>
+    <string name="private_transfer_receive_step2">2. 让对方扫描你的确认二维码</string>
+    <string name="private_transfer_receive_step3">3. 连接成功后自动接收并保存</string>
+    <string name="private_transfer_receive_waiting_native">正在等待附近设备连接…</string>
+    <string name="private_transfer_received">已保存到保险库</string>
+    <string name="private_transfer_received_count">已将 %lld 个文件保存到保险库</string>
+    <string name="private_transfer_receiving">正在接收…</string>
+    <string name="private_transfer_scan_answer">扫描对方的确认二维码</string>
+    <string name="private_transfer_scan_invite">扫描对方邀请二维码</string>
+    <string name="private_transfer_scan_qr">扫描二维码</string>
+    <string name="private_transfer_select_peer">选择设备</string>
+    <string name="private_transfer_select_vault">从保险库选择</string>
+    <string name="private_transfer_selected_count">已选择 %1$d 个文件</string>
+    <string name="private_transfer_send">发送文件</string>
+    <string name="private_transfer_send_step1">1. 点击「从保险库选择」，勾选要发送的照片或视频</string>
+    <string name="private_transfer_send_step2">2. 点击「发送文件」，让对方扫描邀请二维码</string>
+    <string name="private_transfer_send_step3">3. 扫描对方确认二维码，连接后自动发送</string>
+    <string name="private_transfer_sending">正在发送…</string>
+    <string name="private_transfer_show_answer_qr">请让发送方扫描此确认二维码</string>
+    <string name="private_transfer_show_offer_qr">请让对方扫描此邀请二维码</string>
+    <string name="private_transfer_status">状态</string>
+    <string name="private_transfer_stop">停止传输</string>
+    <string name="private_transfer_summary">通过局域网将保险库中的照片或视频发送到另一台设备，不经云端服务器。</string>
+    <string name="private_transfer_title">私密传输</string>
+    <string name="private_transfer_toolbar">附近传输</string>
+    <string name="process_abort">中止</string>
+    <string name="process_aborted">已中止</string>
+    <string name="process_close">关闭</string>
+    <string name="process_failures_occurred">\\u26A0 部分项目处理失败</string>
+    <string name="process_finished">已完成</string>
+    <string name="process_initialize">准备中…</string>
+    <string name="recording_failed">无法开始录音：%@</string>
+    <string name="recording_too_short">录音时间太短。请再试一次。</string>
+    <string name="recovery_menu_item_open_photok">打开 SecretSnap</string>
+    <string name="recovery_subtitle">恢复菜单</string>
+    <string name="recovery_subtitle_reset_hide_app">重置“隐藏图标”设置</string>
+    <string name="settings_advanced_backup_summary">为你的保险库创建一份加密备份</string>
+    <string name="settings_advanced_backup_title">备份</string>
+    <string name="settings_advanced_delete_exported_summary">导出到系统相册后自动从保险库中删除原件</string>
+    <string name="settings_advanced_delete_exported_title">导出后删除原件</string>
+    <string name="settings_advanced_delete_imported_summary">导入完成后自动删除系统相册中的原文件</string>
+    <string name="settings_advanced_delete_imported_title">导入后删除原文件</string>
+    <string name="settings_advanced_reset_confirmation">确定要重置保险库吗？所有数据将无法恢复！</string>
+    <string name="settings_advanced_reset_summary">清空全部数据并重置密码</string>
+    <string name="settings_advanced_reset_title">重置保险库</string>
+    <string name="settings_advanced_restore_summary">从备份文件恢复您的安全</string>
+    <string name="settings_advanced_restore_title">恢复备份</string>
+    <string name="settings_app_design_system_dark">深色</string>
+    <string name="settings_app_design_system_default">跟随系统</string>
+    <string name="settings_app_design_system_light">浅色</string>
+    <string name="settings_app_design_title">外观主题</string>
+    <string name="settings_app_language_summary">应用显示语言</string>
+    <string name="settings_app_language_title">语言</string>
+    <string name="settings_category_advanced">高级</string>
+    <string name="settings_category_advanced_summary">请谨慎操作</string>
+    <string name="settings_category_app">应用</string>
+    <string name="settings_category_security">安全</string>
+    <string name="settings_gallery_start_page_title">启动页</string>
+    <string name="settings_other_about_summary">应用版本与开发者信息</string>
+    <string name="settings_other_about_title">关于 SecretSnap</string>
+    <string name="settings_other_feedback_mail_body">请在此写下你对 SecretSnap 的建议和想法 :)</string>
+    <string name="settings_other_feedback_mail_emailaddress">contact@luban.meogqy.com</string>
+    <string name="settings_other_feedback_mail_subject">关于 SecretSnap 的反馈</string>
+    <string name="settings_other_feedback_summary">给作者发送反馈邮件</string>
+    <string name="settings_other_feedback_title">意见反馈</string>
+    <string name="settings_other_telemetry_summary">管理匿名使用数据的上报</string>
+    <string name="settings_other_telemetry_title">数据收集</string>
+    <string name="settings_other_title">其他</string>
+    <string name="settings_security_allow_screenshots_summary">允许在近期任务中截屏。修改后需重启应用。</string>
+    <string name="settings_security_allow_screenshots_title">允许截屏</string>
+    <string name="settings_security_biometric_not_available">当前设备不支持生物识别解锁</string>
+    <string name="settings_security_biometric_summary">使用指纹或面部识别解锁 SecretSnap。</string>
+    <string name="settings_security_biometric_title">生物识别解锁</string>
+    <string name="settings_security_change_password_summary">修改你的登录密码</string>
+    <string name="settings_security_change_password_title">修改密码</string>
+    <string name="settings_security_check_password_title">验证当前密码</string>
+    <string name="settings_security_emergency_lock_summary">手机面朝下时立即锁定</string>
+    <string name="settings_security_emergency_lock_title">紧急锁定</string>
+    <string name="settings_security_hide_app_summary">在桌面与应用列表中隐藏应用图标</string>
+    <string name="settings_security_hide_app_title">隐藏应用图标</string>
+    <string name="settings_security_intrusion_clear">清除所有记录</string>
+    <string name="settings_security_intrusion_empty">尚无入侵记录</string>
+    <string name="settings_security_intrusion_no_photo">未捕获照片</string>
+    <string name="settings_security_intrusion_records_summary">查看失败的解锁尝试</string>
+    <string name="settings_security_intrusion_records_title">入侵记录</string>
+    <string name="settings_security_intrusion_summary">记录失败的解锁尝试</string>
+    <string name="settings_security_intrusion_title">入侵警报</string>
+    <string name="settings_security_launch_code_message">在手机拨号器中输入 *#*#[你的代码]#*#* 即可启动 SecretSnap。</string>
+    <string name="settings_security_launch_code_prefix">*#*#</string>
+    <string name="settings_security_launch_code_suffix">#*#*</string>
+    <string name="settings_security_launch_code_summary">通过拨号器输入暗号来启动 SecretSnap。</string>
+    <string name="settings_security_launch_code_title">拨号器启动码</string>
+    <string name="settings_security_timeout_five_minute">5 分钟</string>
+    <string name="settings_security_timeout_immediately">立即</string>
+    <string name="settings_security_timeout_never">从不</string>
+    <string name="settings_security_timeout_one_minute">1 分钟</string>
+    <string name="settings_security_timeout_summary">应用进入后台超过指定时间后自动锁定</string>
+    <string name="settings_security_timeout_ten_minute">10 分钟</string>
+    <string name="settings_security_timeout_title">自动锁定</string>
+    <string name="settings_security_timeout_two_minute">2 分钟</string>
+    <string name="settings_title">设置</string>
+    <string name="setupSetup">设置</string>
+    <string name="setup_button">创建</string>
+    <string name="setup_confirm_password">再次输入密码</string>
+    <string name="setup_create_your_password">设置你的密码</string>
+    <string name="setup_enter_password">请输入密码</string>
+    <string name="setup_password_match_warning">⚠️ 两次输入的密码不一致</string>
+    <string name="setup_password_strength_label">密码强度：</string>
+    <string name="setup_password_strength_moderate">中等</string>
+    <string name="setup_password_strength_strong">强</string>
+    <string name="setup_password_strength_weak">弱</string>
+    <string name="sorting_field_added_to_album_label">加入相簿时间</string>
+    <string name="sorting_field_filename_label">文件名</string>
+    <string name="sorting_field_import_date_label">导入时间</string>
+    <string name="sorting_field_last_modified">修改时间</string>
+    <string name="sorting_field_size_label">文件大小</string>
+    <string name="sorting_order_asc_label">升序</string>
+    <string name="sorting_order_desc_label">降序</string>
+    <string name="sorting_restore_default">恢复默认</string>
+    <string name="sorting_sort">排序</string>
+    <string name="telemetry_choice_no">暂不开启</string>
+    <string name="telemetry_choice_yes">同意分享匿名数据</string>
+    <string name="telemetry_learn_more">了解更多</string>
+    <string name="telemetry_sheet_paragraph_1">SecretSnap 可以选择性地发送匿名的使用统计信息，帮助我们改进应用。</string>
+    <string name="telemetry_sheet_paragraph_2">所收集的数据完全匿名，不会包含任何可识别个人身份的信息。</string>
+    <string name="telemetry_sheet_paragraph_3">匿名使用数据的上传是可选的，你随时可以在设置中关闭。</string>
+    <string name="telemetry_sheet_title">帮助改进 SecretSnap</string>
+    <string name="telemetry_toggle">允许收集使用数据</string>
+    <string name="unlock_button">解锁</string>
+    <string name="unlock_enter_password">请输入密码</string>
+    <string name="unlock_title">解锁你的私密相册</string>
+    <string name="unlock_wrong_password">⚠️ 密码错误</string>
+    <string name="video_player_mute">静音</string>
+    <string name="video_player_pause">暂停</string>
+    <string name="video_player_play">播放</string>
+    <string name="video_player_unmute">取消静音</string>
+    <string name="view_photo_detail_file_name_label">文件名</string>
+    <string name="view_photo_detail_file_type_label">文件类型</string>
+    <string name="view_photo_detail_import_at_label">导入时间</string>
+    <string name="view_photo_detail_last_modified">修改时间</string>
+    <string name="view_photo_detail_size_label">文件大小</string>
+    <string name="view_photo_detail_title">详细信息</string>
+    <string name="view_photo_loop_video_disabled">已关闭循环播放</string>
+    <string name="view_photo_loop_video_enabled">已开启循环播放</string>
+    <string name="view_photo_video_playback_speed">播放速度</string>
     <string name="viewer_pin_confirmation">已置顶</string>
     <string name="viewer_unpin_confirmation">已取消置顶</string>
 
-    <!-- DELETE -->
-    <string name="delete_are_you_sure">确定要 <b>删除</b> %1$d 个文件吗？</string>
-    <string name="delete_are_you_sure_this">确定要 <b>删除</b> 这个文件吗？</string>
-    <string name="delete_deleting">正在删除…</string>
-
-    <!-- EXPORT -->
-    <string name="export_are_you_sure">确定要把 %1$d 个文件 <b>导出</b> 到系统相册吗？</string>
-    <string name="export_are_you_sure_this">确定要把这个文件 <b>导出</b> 到系统相册吗？</string>
-    <string name="export_and_delete_are_you_sure">确定要把 %1$d 个文件 <b>导出到相册</b> 并从保险库中删除吗？</string>
-    <string name="export_and_delete_are_you_sure_this">确定要把这个文件 <b>导出到相册</b> 并从保险库中删除吗？</string>
-    <string name="export_exporting">正在导出…</string>
-    <string name="export_and_delete_finished">已导出并删除</string>
-    <string name="export_permission_rationale">鲁班锁 需要访问你的存储空间以导出文件。</string>
-    <string name="export_finished">已导出</string>
-
-    <!-- ABOUT -->
-    <string name="about_version">版本：</string>
-    <string name="about_brand_tagline">为你的照片和视频打造的私密空间。</string>
-    <string name="about_privacy_policy_url">https://luban.meogqy.com/privacy</string>
-
-    <!-- SETTINGS -->
-    <string name="settings_title">设置</string>
-
-    <string name="settings_category_app">应用</string>
-    <string name="settings_app_design_title">外观主题</string>
-    <string name="settings_app_design_system_default">跟随系统</string>
-    <string name="settings_app_design_system_light">浅色</string>
-    <string name="settings_app_design_system_dark">深色</string>
-    <string name="settings_gallery_start_page_title">启动页</string>
-
-    <string name="settings_category_security">安全</string>
-    <string name="settings_security_allow_screenshots_title">允许截屏</string>
-    <string name="settings_security_allow_screenshots_summary">允许在近期任务中截屏。修改后需重启应用。</string>
-    <string name="settings_security_change_password_title">修改密码</string>
-    <string name="settings_security_change_password_summary">修改你的登录密码</string>
-    <string name="settings_security_biometric_title">生物识别解锁</string>
-    <string name="settings_security_biometric_summary">使用指纹或面部识别解锁 鲁班锁。</string>
-    <string name="settings_security_biometric_not_available">当前设备不支持生物识别解锁</string>
-    <string name="settings_security_timeout_title">自动锁定</string>
-    <string name="settings_security_timeout_summary">应用进入后台超过指定时间后自动锁定</string>
-    <string name="settings_security_timeout_immediately">立即</string>
-    <string name="settings_security_timeout_one_minute">1 分钟</string>
-    <string name="settings_security_timeout_two_minute">2 分钟</string>
-    <string name="settings_security_timeout_five_minute">5 分钟</string>
-    <string name="settings_security_timeout_ten_minute">10 分钟</string>
-    <string name="settings_security_timeout_never">从不</string>
-    <string name="settings_security_launch_code_title">拨号器启动码</string>
-    <string name="settings_security_launch_code_summary">通过拨号器输入暗号来启动 鲁班锁。</string>
-    <string name="settings_security_launch_code_message">在手机拨号器中输入 *#*#[你的代码]#*#* 即可启动 鲁班锁。</string>
-    <string name="settings_security_hide_app_title">隐藏应用图标</string>
-    <string name="settings_security_hide_app_summary">在桌面与应用列表中隐藏应用图标</string>
-
-    <string name="settings_category_advanced">高级</string>
-    <string name="settings_category_advanced_summary">请谨慎操作</string>
-    <string name="settings_advanced_reset_title">重置保险库</string>
-    <string name="settings_advanced_reset_summary">清空全部数据并重置密码</string>
-    <string name="settings_advanced_reset_confirmation">确定要重置保险库吗？所有数据将无法恢复！</string>
-    <string name="settings_advanced_backup_title">备份</string>
-    <string name="settings_advanced_backup_summary">为你的保险库创建一份加密备份</string>
-    <string name="settings_advanced_delete_imported_title">导入后删除原文件</string>
-    <string name="settings_advanced_delete_imported_summary">导入完成后自动删除系统相册中的原文件</string>
-    <string name="settings_advanced_delete_exported_title">导出后删除原件</string>
-    <string name="settings_advanced_delete_exported_summary">导出到系统相册后自动从保险库中删除原件</string>
-
-    <string name="settings_other_title">其他</string>
-    <string name="settings_other_feedback_title">意见反馈</string>
-    <string name="settings_other_feedback_summary">给作者发送反馈邮件</string>
-    <string name="settings_other_feedback_mail_subject">关于 鲁班锁 的反馈</string>
-    <string name="settings_other_feedback_mail_body">请在此写下你对 鲁班锁 的建议和想法 :)</string>
-    <string name="settings_other_feedback_mail_emailaddress">contact@luban.meogqy.com</string>
-    <string name="settings_other_telemetry_title">数据收集</string>
-    <string name="settings_other_telemetry_summary">管理匿名使用数据的上报</string>
-    <string name="settings_other_about_title">关于 鲁班锁</string>
-    <string name="settings_other_about_summary">应用版本与开发者信息</string>
-
-    <!-- CREDITS -->
-    <!-- CHANGE PASSWORD -->
-    <string name="change_password_title">修改密码</string>
-    <string name="change_password_old_password">当前密码</string>
-    <string name="change_password_new_password">新密码</string>
-    <string name="change_password_check">验证</string>
-    <string name="change_password_enter_new_password">请输入新密码</string>
-    <string name="change_password_confirm_new_password">再次输入新密码</string>
-    <string name="change_password_button">修改密码</string>
-    <string name="change_password_confirm_message">建议先备份！<br />修改密码会重新加密保险库中的所有文件，确认继续？</string>
-    <string name="change_password_reencrypting">正在重新加密…</string>
-    <string name="change_password_done">密码修改成功</string>
-
-    <!-- CHECK PASSWORD -->
-    <string name="settings_security_check_password_title">验证当前密码</string>
-
-    <!-- HIDE APP -->
-    <string name="hide_app_title_hide">隐藏 鲁班锁</string>
-    <string name="hide_app_title_show">恢复 鲁班锁 图标</string>
-    <string name="hide_app_status_label">当前状态：</string>
-    <string name="hide_app_status_visible">图标可见</string>
-    <string name="hide_app_status_hidden">图标已隐藏</string>
-    <string name="hide_app_app_name_stealth">电话</string>
-    <string name="hide_app_confirm_hide">确定要隐藏 鲁班锁 的图标吗？</string>
-    <string name="hide_app_confirm_show">确定要恢复 鲁班锁 的图标吗？</string>
-    <string name="hide_app_hint">隐藏后，只能通过手机拨号器输入暗号来启动 鲁班锁。</string>
-    <string name="settings_security_launch_code_prefix">*#*#</string>
-    <string name="settings_security_launch_code_suffix">#*#*</string>
-    <string name="hide_app_hint_current_code">当前启动码：</string>
-
-    <!-- ON BOARDING -->
-    <string name="onboarding_next">下一步</string>
-    <string name="onboarding_finish">完成</string>
-    <string name="onboarding_skip"><u>跳过</u></string>
-
-    <string name="onboarding_slide1_title">欢迎使用</string>
-    <string name="onboarding_slide1_description">为你的照片打造一个安全的私密空间。</string>
-    <string name="onboarding_slide2_title">设置密码</string>
-    <string name="onboarding_slide2_description">设置一个安全的密码。鲁班锁 将使用这个密码在你的设备上为照片加密。</string>
-    <string name="onboarding_slide3_title">开始导入</string>
-    <string name="onboarding_slide3_description">将照片导入 鲁班锁，妥善保管。\n导入后可以从系统相册中删除原文件。</string>
-
-    <!-- BACKUP -->
-    <string name="backup_processing_title">正在创建备份…</string>
-    <string name="backup_restore_title">恢复备份</string>
-    <string name="backup_restore_validating">正在验证备份…</string>
-    <string name="backup_restore_details_created_at">备份时间：</string>
-    <string name="backup_restore_details_photos_contained">包含文件：</string>
-    <string name="backup_restore_details_compatible">兼容性：</string>
-    <string name="backup_restore_details_size">大小：</string>
-    <string name="backup_restore_button">解锁并恢复</string>
-    <string name="backup_restore_invalid_file">\u26A0 文件无效</string>
-    <string name="backup_restore_processing">正在恢复备份…</string>
-    <string name="backup_unlock_title">解锁备份</string>
-    <string name="backup_confirm_password">请输入密码以创建备份</string>
-
-    <!-- NEWS -->
-    <string name="news_new_in_title">本版更新</string>
-    <string name="news_view_changelog">查看完整更新日志</string>
-    <string name="news_changelog_url">https://luban.meogqy.com/log</string>
-
-    <!-- Recovery Menu -->
-    <string name="recovery_subtitle">恢复菜单</string>
-    <string name="recovery_menu_item_open_photok">打开 鲁班锁</string>
-    <string name="recovery_subtitle_reset_hide_app">重置“隐藏图标”设置</string>
-
-
-    <!-- Migration -->
-    <string name="migration_initial_title_welcome">欢迎使用</string>
-    <string name="migration_initial_explaination">本版 鲁班锁 升级了加密方式，需要进行一次数据迁移，之后才能继续访问你的相册。</string>
-    <string name="migration_initial_button">开始迁移</string>
-
-    <string name="migration_initial_stage_backup_checklist">备份数据</string>
-    <string name="migration_initial_stage_backup_explanation">在继续前创建一份数据备份</string>
-    <string name="migration_initial_stage_backup_button">创建备份</string>
-
-    <string name="migration_initial_stage_permission_checklist">授予通知权限</string>
-    <string name="migration_initial_stage_permission_explanation">请授予通知权限，以便迁移在后台稳定进行。</string>
-    <string name="migration_initial_stage_permission_button">授予权限</string>
-
-    <string name="migration_initial_stage_ready_explanation">万事俱备</string>
-    <string name="migration_initial_stage_ready_button">开始迁移</string>
-
-    <string name="migration_running_title">正在迁移相册</string>
-    <string name="migration_running_progress">已处理 %1$d / %2$d 个文件</string>
-    <string name="migration_running_advice">保持此页面在前台会让迁移更快完成。</string>
-
-    <string name="migration_done_title">迁移完成</string>
-    <string name="migration_done_progress">所有文件已迁移</string>
-
-    <string name="migration_error_title">迁移出错</string>
-    <string name="migration_error_button">发送错误报告</string>
-
-    <string name="notification_channel_background_tasks">后台任务</string>
-    <string name="migration_error_extract_data">导出明文数据</string>
-    <string name="migration_error_extract_confirmation_text">确定要将保险库中的所有文件以明文形式打包成 ZIP 吗？</string>
-    <string name="migration_error_extracting_title">正在解密为 ZIP…</string>
-
-
-    <!-- Biometric -->
-    <string name="biometric_unlock_title">解锁 鲁班锁</string>
-    <string name="biometric_unlock_subtitle">请验证身份以解锁</string>
-    <string name="biometric_unlock_cancel">使用密码解锁</string>
-
-    <string name="biometric_unlock_setup_title">启用生物识别解锁</string>
-    <string name="biometric_unlock_setup_subtitle">请验证身份以启用生物识别解锁</string>
-    <string name="biometric_unlock_error">生物识别验证失败，请使用密码解锁。</string>
-    <string name="biometric_unlock_hint_button">使用生物识别解锁</string>
-
-    <!-- Sorting -->
-    <string name="sorting_sort">排序</string>
-
-    <string name="sorting_order_asc_label">升序</string>
-    <string name="sorting_order_desc_label">降序</string>
-
-    <string name="sorting_field_import_date_label">导入时间</string>
-    <string name="sorting_field_filename_label">文件名</string>
-    <string name="sorting_field_size_label">文件大小</string>
-    <string name="sorting_field_added_to_album_label">加入相簿时间</string>
-    <string name="sorting_field_last_modified">修改时间</string>
-
-    <string name="sorting_restore_default">恢复默认</string>
-
-    <!-- Video Player -->
-    <string name="video_player_play">播放</string>
-    <string name="video_player_pause">暂停</string>
-    <string name="video_player_mute">静音</string>
-    <string name="video_player_unmute">取消静音</string>
-
-    <!-- Telemetry -->
-    <string name="telemetry_sheet_title">帮助改进 鲁班锁</string>
-    <string name="telemetry_sheet_paragraph_1">鲁班锁 可以选择性地发送匿名的使用统计信息，帮助我们改进应用。</string>
-    <string name="telemetry_sheet_paragraph_2">所收集的数据完全匿名，不会包含任何可识别个人身份的信息。</string>
-    <string name="telemetry_sheet_paragraph_3">匿名使用数据的上传是可选的，你随时可以在设置中关闭。</string>
-    <string name="telemetry_learn_more">了解更多</string>
-    <string name="telemetry_choice_no">暂不开启</string>
-    <string name="telemetry_choice_yes">同意分享匿名数据</string>
-    <string name="telemetry_toggle">允许收集使用数据</string>
-
-    <string name="app_launcher_name">鲁班锁</string>
 </resources>

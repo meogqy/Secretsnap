@@ -1,6 +1,11 @@
-name: LubanLock
+name: SecretSnap
+packages:
+  RevenueCat:
+    url: https://github.com/RevenueCat/purchases-ios-spm.git
+    from: "5.0.0"
 options:
-  bundleIdPrefix: com.lubanlock
+  bundleIdPrefix: com.secretsnap
+  developmentLanguage: en
   deploymentTarget:
     iOS: "17.0"
   xcodeVersion: "15.0"
@@ -8,43 +13,94 @@ options:
 settings:
   base:
     SWIFT_VERSION: "5.9"
-    DEVELOPMENT_TEAM: ""
+    # Fixed signing team — avoids re-selecting on each xcodegen / archive
+    DEVELOPMENT_TEAM: MCGKA3J844
+    CODE_SIGN_STYLE: Automatic
     MARKETING_VERSION: "1.0.0"
-    CURRENT_PROJECT_VERSION: "1"
+    CURRENT_PROJECT_VERSION: "2"
     INFOPLIST_KEY_LSApplicationCategoryType: "public.app-category.photography"
+    # Shipped app localizations — declared in Localizable.xcstrings (String Catalog).
+    # Shipped app localizations — declared in Localizable.xcstrings (String Catalog).
+    # 41 LTR locales per docs/languages.md. Order: Core → South Asian → European → Other.
+    LOCALIZATIONS: en zh-Hans zh-Hant ja ko de fr es pt it ru vi th hi bn pa mr ml ta te kn gu or pl nl cs hr ro sv sk sl uk el hu da fi nb ca tr ms id
 targets:
-  LubanLock:
+  SecretSnap:
     type: application
     platform: iOS
     sources:
-      - path: LubanLock
+      - path: SecretSnap
         excludes:
           - "**/.DS_Store"
     settings:
       base:
-        PRODUCT_BUNDLE_IDENTIFIER: com.lubanlock.app
-        INFOPLIST_FILE: LubanLock/Resources/Info.plist
-        CODE_SIGN_ENTITLEMENTS: LubanLock/Resources/LubanLock.entitlements
+        PRODUCT_BUNDLE_IDENTIFIER: com.secretsnap.app
+        GENERATE_INFOPLIST_FILE: NO
+        INFOPLIST_FILE: SecretSnap/Resources/Info.plist
+        CODE_SIGN_ENTITLEMENTS: SecretSnap/Resources/SecretSnap.entitlements
         ASSETCATALOG_COMPILER_APPICON_NAME: AppIcon
         ENABLE_PREVIEWS: YES
+        # iPhone-only — iPad not yet validated. App Store Connect requires
+        # iPad screenshots when DEVICE_FAMILY includes 2, which is why we
+        # restrict to 1 (iPhone) until iPad UI is verified.
+        TARGETED_DEVICE_FAMILY: "1"
+    configFiles:
+      Debug: Config/Debug.xcconfig
+      Release: Config/Release.xcconfig
+    preBuildScripts:
+      - name: Verify RevenueCat API Key
+        basedOnDependencyAnalysis: false
+        script: |
+          if [ -z "${REVENUECAT_API_KEY}" ] || [ "${REVENUECAT_API_KEY}" = "\$(REVENUECAT_PRODUCTION_API_KEY)" ] || [ "${REVENUECAT_API_KEY}" = "\$(REVENUECAT_TEST_API_KEY)" ]; then
+            echo "error: REVENUECAT_API_KEY is empty or unexpanded."
+            echo "Edit iOS/Config/Secrets.xcconfig — set REVENUECAT_PRODUCTION_API_KEY (appl_…) for device/App Review,"
+            echo "or swap Debug.xcconfig to REVENUECAT_TEST_API_KEY for Simulator-only test purchases."
+            exit 1
+          fi
     dependencies:
-      - target: LubanLockShareExtension
-        embed: true
-  LubanLockShareExtension:
-    type: app-extension
+      - package: RevenueCat
+        product: RevenueCat
+
+  SecretSnapTests:
+    type: bundle.unit-test
     platform: iOS
     sources:
-      - path: LubanLockShareExtension
+      - path: SecretSnapTests
+        excludes:
+          - "**/.DS_Store"
+    dependencies:
+      - target: SecretSnap
     settings:
       base:
-        PRODUCT_BUNDLE_IDENTIFIER: com.lubanlock.app.share
-        INFOPLIST_FILE: LubanLockShareExtension/Info.plist
-        CODE_SIGN_ENTITLEMENTS: LubanLockShareExtension/LubanLockShareExtension.entitlements
+        PRODUCT_BUNDLE_IDENTIFIER: com.secretsnap.app.tests
+        GENERATE_INFOPLIST_FILE: YES
+        TEST_HOST: "$(BUILT_PRODUCTS_DIR)/SecretSnap.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/SecretSnap"
+        BUNDLE_LOADER: "$(TEST_HOST)"
+
+  SecretSnapUITests:
+    type: bundle.ui-testing
+    platform: iOS
+    sources:
+      - path: SecretSnapUITests
+        excludes:
+          - "**/.DS_Store"
+    dependencies:
+      - target: SecretSnap
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.secretsnap.app.uitests
+        GENERATE_INFOPLIST_FILE: YES
+        TEST_TARGET_NAME: SecretSnap
 
 schemes:
-  LubanLock:
+  SecretSnap:
     build:
       targets:
-        LubanLock: all
+        SecretSnap: all
+        SecretSnapTests: [test]
+        SecretSnapUITests: [test]
     run:
       config: Debug
+    test:
+      targets:
+        - SecretSnapTests
+        - SecretSnapUITests

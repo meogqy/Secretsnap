@@ -1,0 +1,8 @@
+Willkommen bei SecretSnap!
+
+• AES-256 lokale Verschlüsselung für Fotos, Videos & Audio
+• Aufnahme in der App — Kamera, Video & Sprachmemos
+• Täuschungs-Passwort & Fake-Tresor (Pro)
+• Einbruchsalarm & Notfall-Sperre
+• Verschlüsseltes Backup & Wiederherstellung (Pro)
+• SecretSnap Pro Abonnements

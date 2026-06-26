@@ -18,15 +18,15 @@
     xmlns:tools="http://schemas.android.com/tools">
 
     <data>
-        <import type="com.lubanlock.app.databinding.BindingConverters" />
+        <import type="com.secretsnap.app.databinding.BindingConverters" />
 
         <variable
             name="context"
-            type="com.lubanlock.app.uicomponnets.base.processdialogs.BaseProcessBottomSheetDialogFragment" />
+            type="com.secretsnap.app.uicomponnets.base.processdialogs.BaseProcessBottomSheetDialogFragment" />
 
         <variable
             name="viewModel"
-            type="com.lubanlock.app.uicomponnets.base.processdialogs.BaseProcessViewModel" />
+            type="com.secretsnap.app.uicomponnets.base.processdialogs.BaseProcessViewModel" />
 
     </data>
 

@@ -1,0 +1,108 @@
+name: Website Deploy
+
+on:
+  push:
+    branches: [main, master]
+    paths:
+      - "website/secretsnap/**"
+      - ".github/workflows/website-deploy.yml"
+  workflow_dispatch:
+    inputs:
+      base_url:
+        description: "URL for post-deploy i18n verification"
+        required: false
+        default: "https://secretsnap.lubanlock.app"
+      skip_deploy:
+        description: "Skip rsync deploy (verify only)"
+        required: false
+        type: boolean
+        default: false
+
+concurrency:
+  group: website-deploy
+  cancel-in-progress: true
+
+jobs:
+  build-and-deploy:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    env:
+      DEPLOY_PATH: /home/infrastructure/secretsnap.lubanlock.app
+      VERIFY_BASE_URL: ${{ github.event.inputs.base_url || 'https://secretsnap.lubanlock.app' }}
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Pre-deploy build (sync locales + mirror pages)
+        working-directory: website/secretsnap
+        run: bash scripts/build_site.sh
+
+      - name: Deploy via rsync (Caddy host)
+        if: ${{ github.event.inputs.skip_deploy != 'true' }}
+        env:
+          SSH_PRIVATE_KEY: ${{ secrets.WEBSITE_DEPLOY_SSH_KEY }}
+          DEPLOY_HOST: ${{ secrets.WEBSITE_DEPLOY_HOST }}
+        run: |
+          if [ -z "$SSH_PRIVATE_KEY" ] || [ -z "$DEPLOY_HOST" ]; then
+            echo "::warning::WEBSITE_DEPLOY_SSH_KEY or WEBSITE_DEPLOY_HOST not set — skipping rsync"
+            exit 0
+          fi
+          mkdir -p ~/.ssh
+          echo "$SSH_PRIVATE_KEY" > ~/.ssh/deploy_key
+          chmod 600 ~/.ssh/deploy_key
+          ssh-keyscan -H "$DEPLOY_HOST" >> ~/.ssh/known_hosts 2>/dev/null || true
+          rsync -avz --delete \
+            -e "ssh -i ~/.ssh/deploy_key -o StrictHostKeyChecking=accept-new" \
+            website/secretsnap/dist/ \
+            "root@${DEPLOY_HOST}:${DEPLOY_PATH}/"
+          echo "Deployed to root@${DEPLOY_HOST}:${DEPLOY_PATH}"
+
+      - name: Install verify dependencies
+        working-directory: website/secretsnap
+        run: |
+          pip install -r requirements-deploy.txt
+          playwright install chromium --with-deps
+
+      - name: Wait for CDN/cache (post-deploy)
+        if: ${{ github.event.inputs.skip_deploy != 'true' }}
+        run: sleep 10
+
+      - name: Verify multilingual site
+        working-directory: website/secretsnap
+        run: |
+          python3 scripts/verify_deployment.py \
+            --base-url "$VERIFY_BASE_URL" \
+            --mode both
+
+      - name: Upload deploy reports (MCP / debug)
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: website-deploy-reports
+          path: |
+            website/secretsnap/.deploy/status.json
+            website/secretsnap/.deploy/test-report.json
+          if-no-files-found: warn
+
+      - name: Publish job summary
+        if: always()
+        run: |
+          REPORT="website/secretsnap/.deploy/test-report.json"
+          if [ -f "$REPORT" ]; then
+            echo "## Website i18n verification" >> "$GITHUB_STEP_SUMMARY"
+            python3 -c "
+          import json, pathlib
+          r=json.loads(pathlib.Path('$REPORT').read_text())
+          print(f\"**Passed:** {r.get('passed')}\")
+          print(f\"**Mode:** {r.get('mode')}\")
+          print(f\"**URL:** {r.get('base_url')}\")
+          for loc, data in r.get('results',{}).get('locales',{}).items():
+              ok='✅' if data.get('passed') else '❌'
+              print(f\"- {ok} {loc}\")
+          " >> "$GITHUB_STEP_SUMMARY"
+          fi

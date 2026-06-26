@@ -1,0 +1,65 @@
+# languages.yml — canonical 41 LTR locales (single source of truth).
+#
+# All iOS / Web projects must align with this list.
+# Human docs: languages.md | Workflow: docs/l10n_hub.md
+#
+# Machine consumers:
+#   - l10n/spec.py
+#   - scripts/check_l10n.py
+#   - scripts/sync_languages.py
+#   - scripts/xcstrings_translator.py
+#
+# iOS xcodegen (per-project iOS/languages.yml is a synced copy):
+#   all_languages: &all_languages <space-separated list>
+#   settings.base.LOCALIZATIONS: *all_languages   (inline anchor in project.yml)
+#
+# Order: Core (13) → South Asian (10) → European (15) → Other (3).
+
+all_languages: &all_languages en zh-Hans zh-Hant ja ko de fr es pt it ru vi th hi bn pa mr ml ta te kn gu or pl nl cs hr ro sv sk sl uk el hu da fi nb ca tr ms id
+
+languages_by_group:
+  core:
+    - en
+    - zh-Hans
+    - zh-Hant
+    - ja
+    - ko
+    - de
+    - fr
+    - es
+    - pt
+    - it
+    - ru
+    - vi
+    - th
+  south_asian:
+    - hi
+    - bn
+    - pa
+    - mr
+    - ml
+    - ta
+    - te
+    - kn
+    - gu
+    - or
+  european:
+    - pl
+    - nl
+    - cs
+    - hr
+    - ro
+    - sv
+    - sk
+    - sl
+    - uk
+    - el
+    - hu
+    - da
+    - fi
+    - nb
+    - ca
+  other:
+    - tr
+    - ms
+    - id

@@ -1,0 +1,184 @@
+# aso_album_names.yml — seed album display names for ASO screenshot harness.
+#
+# Single source of truth for step 08 (seed-import) and steps 09–10 (albums grid/detail).
+# Must cover every locale in languages.yml (41 LTR). Regenerate consumers:
+#
+#   python3 scripts/sync_aso_album_names.py
+#
+# Consumers:
+#   - LubanLockUITests/UITestHelpers.swift
+#   - LubanLock/Support/UITestLaunchSupport.swift
+#   - ASO-Factory/configs/lubanlock.json  (localized_seed_albums + languages)
+
+albums:
+  # Core (13)
+  en:
+    family: Family
+    travel: Travel
+    video: Video
+  zh-Hans:
+    family: 家人
+    travel: 旅行
+    video: 视频
+  zh-Hant:
+    family: 家人
+    travel: 旅行
+    video: 視頻
+  ja:
+    family: ファミリー
+    travel: 旅行
+    video: ビデオ
+  ko:
+    family: 가족
+    travel: 여행
+    video: 비디오
+  de:
+    family: Familie
+    travel: Reisen
+    video: Video
+  fr:
+    family: Famille
+    travel: Voyage
+    video: Vidéo
+  es:
+    family: Familia
+    travel: Viaje
+    video: Vídeo
+  pt:
+    family: Família
+    travel: Viagem
+    video: Vídeo
+  it:
+    family: Famiglia
+    travel: Viaggio
+    video: Video
+  ru:
+    family: Семья
+    travel: Путешествия
+    video: Видео
+  vi:
+    family: Gia đình
+    travel: Du lịch
+    video: Video
+  th:
+    family: ครอบครัว
+    travel: ท่องเที่ยว
+    video: วิดีโอ
+
+  # South Asian (10)
+  hi:
+    family: परिवार
+    travel: यात्रा
+    video: वीडियो
+  bn:
+    family: পরিবার
+    travel: ভ্রমণ
+    video: ভিডিও
+  pa:
+    family: ਪਰਿਵਾਰ
+    travel: ਯਾਤਰਾ
+    video: ਵੀਡੀਓ
+  mr:
+    family: कुटुंब
+    travel: प्रवास
+    video: व्हिडिओ
+  ml:
+    family: കുടുംബം
+    travel: യാത്ര
+    video: വീഡിയോ
+  ta:
+    family: குடும்பம்
+    travel: பயணம்
+    video: வீடியோ
+  te:
+    family: కుటుంబం
+    travel: ప్రయాణం
+    video: వీడియో
+  kn:
+    family: ಕುಟುಂಬ
+    travel: ಪ್ರವಾಸ
+    video: ವೀಡಿಯೋ
+  gu:
+    family: પરિવાર
+    travel: પ્રવાસ
+    video: વીડિયો
+  or:
+    family: ପରିବାର
+    travel: ଭ୍ରମଣ
+    video: ଭିଡ଼ିଓ
+
+  # European (15)
+  pl:
+    family: Rodzina
+    travel: Podróż
+    video: Wideo
+  nl:
+    family: Familie
+    travel: Reizen
+    video: Video
+  cs:
+    family: Rodina
+    travel: Cestování
+    video: Video
+  hr:
+    family: Obitelj
+    travel: Putovanje
+    video: Video
+  ro:
+    family: Familie
+    travel: Călătorie
+    video: Video
+  sv:
+    family: Familj
+    travel: Resa
+    video: Video
+  sk:
+    family: Rodina
+    travel: Cestovanie
+    video: Video
+  sl:
+    family: Družina
+    travel: Potovanje
+    video: Video
+  uk:
+    family: "Сім'я"
+    travel: Подорож
+    video: Відео
+  el:
+    family: Οικογένεια
+    travel: Ταξίδι
+    video: Βίντεο
+  hu:
+    family: Család
+    travel: Utazás
+    video: Videó
+  da:
+    family: Familie
+    travel: Reise
+    video: Video
+  fi:
+    family: Perhe
+    travel: Matka
+    video: Video
+  nb:
+    family: Familie
+    travel: Reise
+    video: Video
+  ca:
+    family: Família
+    travel: Viatge
+    video: Vídeo
+
+  # Other (3)
+  tr:
+    family: Aile
+    travel: Seyahat
+    video: Video
+  ms:
+    family: Keluarga
+    travel: Perjalanan
+    video: Video
+  id:
+    family: Keluarga
+    travel: Perjalanan
+    video: Video

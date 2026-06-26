@@ -81,7 +81,8 @@
     </style>
 
     <style name="AppNameTitleStyle" parent="android:Widget.TextView">
-        <item name="android:fontFamily">@font/lobster_regular</item>
+        <!-- sans-serif uses the platform font stack (Roboto/Noto) for multilingual brand names -->
+        <item name="android:fontFamily">sans-serif-medium</item>
         <item name="android:text">@string/app_name</item>
         <item name="android:textColor">@color/appTitleColor</item>
         <item name="android:textSize">62sp</item>

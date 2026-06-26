@@ -1,0 +1,689 @@
+{
+  "meta": {
+    "version": 2,
+    "format": "store-metadata",
+    "description": "SecretSnap App Store ASO — capture-first, hand-crafted copy.",
+    "generated_by": "scripts/write_secretsnap_aso_metadata.py",
+    "fields": [
+      "title",
+      "subtitle",
+      "promotional_text",
+      "description",
+      "keywords",
+      "whats_new",
+      "screenshot_captions",
+      "qa_notes"
+    ],
+    "app_store_limits": {
+      "subtitle": 30,
+      "promotional_text": 170,
+      "description": 4000,
+      "keywords": 100
+    }
+  },
+  "locales": {
+    "en": {
+      "display_name": "English",
+      "market_profile": "trust_ui",
+      "title": "SecretSnap",
+      "subtitle": "Private encrypted photo vault",
+      "promotional_text": "Capture photos & videos in a locked vault on your device. AES-256, zero cloud. Try SecretSnap Pro free for 7 days.",
+      "description": "SecretSnap is a private vault for photos, videos, and audio — captured and encrypted locally on your iPhone. Your memories never touch our servers. No account. No cloud sync.\n\n🔒 100% ON-DEVICE PRIVACY\n• AES-256 encryption for every file in your vault\n• Works fully offline — your data stays on this device\n• Face ID / Touch ID for quick unlock\n• Isolated from the system Photos library\n\n📸 CAPTURE IN THE APP\n• Shoot photos, record video, and save voice memos directly into your vault\n• Organize with albums, sorting, and filters\n• Set capture validity — auto-delete sensitive items after a period you choose\n• Export or share decrypted copies only when you decide\n\n🛡 ADVANCED SECURITY\n• Intrusion Alert — log wrong passwords; optional front-camera snapshot\n• Emergency Lock — flip your phone face-down to lock instantly\n• Decoy Password (Pro) — a second password opens a separate harmless vault\n• Password Recovery — security question backup if you forget your password\n• Optional screenshot protection in the app switcher\n\n💾 BACKUP & RESTORE (Pro)\n• Encrypted backup files you control (Files, iCloud Drive, or external storage)\n• Restore on a new device with your backup password\n\nSECRETSNAP PRO\nSubscribe to unlock the full vault:\n• In-app capture, gallery, albums, export & editing\n• Encrypted backup & restore\n• Decoy password, intrusion alerts & emergency lock\n• Duplicate scanner & gallery filters\n\nFree: vault password, biometrics, and optional password recovery setup.\n\nPlans: Weekly · Monthly · Annual (7-day free trial where available) · Lifetime\nPayment charged to your Apple ID. Subscriptions auto-renew unless cancelled at least 24 hours before the end of the current period.\n\nWebsite: https://secretsnap.lubanlock.app\nPrivacy: https://secretsnap.lubanlock.app/privacy\nTerms: https://secretsnap.lubanlock.app/terms\nSupport: https://secretsnap.lubanlock.app/support",
+      "keywords": "private,photo,vault,encrypt,capture,secure,offline,lock,backup,decoy,faceid,privacy,safe",
+      "whats_new": "Welcome to SecretSnap!\n\n• AES-256 local encryption for photos, videos & audio\n• In-app capture — camera, video & voice memos\n• Decoy password & fake vault (Pro)\n• Intrusion alerts & emergency lock\n• Encrypted backup & restore (Pro)\n• SecretSnap Pro subscriptions",
+      "screenshot_captions": [
+        {
+          "headline": "Your Private Vault",
+          "subline": "Encrypted on your device. Never in the cloud."
+        },
+        {
+          "headline": "Capture & Organize",
+          "subline": "Shoot photos, video & voice memos in-app"
+        },
+        {
+          "headline": "Break-In Alerts",
+          "subline": "Wrong password? We log it — and snap a photo."
+        },
+        {
+          "headline": "Disguise Mode",
+          "subline": "Decoy password opens a harmless fake vault"
+        },
+        {
+          "headline": "SecretSnap Pro",
+          "subline": "7-day free trial · Backup · Full security suite"
+        }
+      ],
+      "qa_notes": "This app stores all user media encrypted locally. No login or backend account.\n\n1. Complete onboarding → set a vault password.\n2. Gallery → tap capture (+) → Photo, Video, or Audio (requires SecretSnap Pro; use Sandbox Apple ID).\n3. Settings → Security: Intrusion Alert, Decoy Password, Password Recovery.\n4. Subscription paywall: test Weekly / Monthly / Annual / Lifetime with Sandbox.\n\nIntrusion Alert may capture a front-camera photo after repeated wrong passwords when enabled.\nDecoy password opens a separate vault scope; Face ID / Touch ID unlocks the primary vault.\nMedia is captured in-app only — the app does not bulk-import from the system Photos library.",
+      "limits": {
+        "subtitle": {
+          "max": 30,
+          "current": 29
+        },
+        "promotional_text": {
+          "max": 170,
+          "current": 114
+        },
+        "description": {
+          "max": 4000,
+          "current": 1837
+        },
+        "keywords": {
+          "max": 100,
+          "current": 88
+        }
+      }
+    },
+    "zh-Hans": {
+      "display_name": "Simplified Chinese (zh-rCN)",
+      "market_profile": "trust_ui",
+      "title": "SecretSnap",
+      "subtitle": "私密加密拍摄保险箱",
+      "promotional_text": "在应用内拍摄照片与视频，本地 AES-256 加密，零云端、零账户。SecretSnap Pro 免费试用 7 天。",
+      "description": "SecretSnap 是 iPhone 上的私密保险库 —— 在应用内拍摄的照片、视频和音频均本地加密保存。内容从不上传至我们的服务器。无需账户，无云端同步。\n\n🔒 100% 本地隐私\n• 保险库内文件 AES-256 加密\n• 完全离线可用，数据只留在本机\n• 支持面容 ID / 指纹 ID 快速解锁\n• 与系统「照片」应用完全隔离\n\n📸 应用内拍摄\n• 使用内置相机拍照、录像、录制语音备忘录，直接存入保险库\n• 相册、排序与筛选整理内容\n• 设置拍摄有效期 —— 到期自动删除敏感内容\n• 仅在您需要时解密导出或分享\n\n🛡 高级安全\n• 入侵警报 —— 记录错误密码，可选前置摄像头抓拍\n• 紧急锁定 —— 翻转手机立即锁屏\n• 诱饵密码（Pro）—— 第二密码打开独立的假保险库\n• 密码恢复 —— 安全问题找回密码\n• 可选的应用切换器截图防护\n\n💾 加密备份（Pro）\n• 导出您自行保管的加密备份文件\n• 在新设备上用备份密码恢复\n\nSECRETSNAP PRO\n订阅解锁完整保险库：\n• 应用内拍摄、图库、相册、导出与编辑\n• 加密备份与恢复\n• 诱饵密码、入侵警报与紧急锁定\n• 重复照片扫描与媒体筛选\n\n免费版：设置保险库密码、生物识别与可选密码恢复。\n\n订阅：周 / 月 / 年（部分地区年付含 7 天免费试用）/ 终身\n费用从 Apple ID 扣款；除非在当前周期结束前至少 24 小时取消，否则自动续订。\n\nWebsite: https://secretsnap.lubanlock.app\nPrivacy: https://secretsnap.lubanlock.app/privacy\nTerms: https://secretsnap.lubanlock.app/terms\nSupport: https://secretsnap.lubanlock.app/support",
+      "keywords": "私密,加密,保险箱,照片,视频,拍摄,离线,备份,隐藏,安全,诱饵,入侵",
+      "whats_new": "欢迎使用 SecretSnap！\n\n• 照片与视频本地 AES-256 加密\n• 应用内拍摄 — 相机、录像、语音\n• 诱饵密码与假保险库（Pro）\n• 入侵警报与紧急锁定\n• 加密备份与恢复（Pro）\n• SecretSnap Pro 订阅",
+      "screenshot_captions": [
+        {
+          "headline": "你的私密保险库",
+          "subline": "本地加密，永不上云"
+        },
+        {
+          "headline": "拍摄与整理",
+          "subline": "应用内拍照、录像与语音"
+        },
+        {
+          "headline": "入侵警报",
+          "subline": "输错密码？记录并抓拍"
+        },
+        {
+          "headline": "伪装模式",
+          "subline": "诱饵密码打开假保险库"
+        },
+        {
+          "headline": "SecretSnap Pro",
+          "subline": "7 天免费试用 · 备份 · 全套安全"
+        }
+      ],
+      "qa_notes": null,
+      "limits": {
+        "subtitle": {
+          "max": 30,
+          "current": 9
+        },
+        "promotional_text": {
+          "max": 170,
+          "current": 58
+        },
+        "description": {
+          "max": 4000,
+          "current": 766
+        },
+        "keywords": {
+          "max": 100,
+          "current": 36
+        }
+      }
+    },
+    "zh-Hant": {
+      "display_name": "Traditional Chinese (zh-rTW)",
+      "market_profile": "trust_ui",
+      "title": "SecretSnap",
+      "subtitle": "私密加密拍攝保險箱",
+      "promotional_text": "在 App 內拍攝照片與影片，本地 AES-256 加密，零雲端、零帳戶。SecretSnap Pro 免費試用 7 天。",
+      "description": "SecretSnap 是 iPhone 上的私密保險庫 —— 在 App 內拍攝的照片、影片和音訊均本地加密保存。內容從不上傳至我們的伺服器。無需帳戶，無雲端同步。\n\n🔒 100% 本地隱私\n• 保險庫內檔案 AES-256 加密\n• 完全離線可用，資料只留在本機\n• 支援 Face ID / Touch ID 快速解鎖\n• 與系統「照片」App 完全隔離\n\n📸 App 內拍攝\n• 使用內建相機拍照、錄影、錄製語音備忘錄，直接存入保險庫\n• 相簿、排序與篩選整理內容\n• 設定拍攝有效期 —— 到期自動刪除敏感內容\n• 僅在您需要時解密匯出或分享\n\n🛡 進階安全\n• 入侵警報 —— 記錄錯誤密碼，可選前置鏡頭抓拍\n• 緊急鎖定 —— 翻轉手機立即鎖屏\n• 誘餌密碼（Pro）—— 第二密碼開啟獨立的假保險庫\n• 密碼恢復 —— 安全問題找回密碼\n• 可選的 App 切換器截圖防護\n\n💾 加密備份（Pro）\n• 匯出您自行保管的加密備份檔\n• 在新裝置上用備份密碼還原\n\nSECRETSNAP PRO\n訂閱解鎖完整保險庫：\n• App 內拍攝、圖庫、相簿、匯出與編輯\n• 加密備份與還原\n• 誘餌密碼、入侵警報與緊急鎖定\n• 重複照片掃描與媒體篩選\n\n免費版：設定保險庫密碼、生物辨識與可選密碼恢復。\n\n訂閱：週 / 月 / 年（部分地區年付含 7 天免費試用）/ 終身\n費用從 Apple ID 扣款；除非在當前週期結束前至少 24 小時取消，否則自動續訂。\n\nWebsite: https://secretsnap.lubanlock.app\nPrivacy: https://secretsnap.lubanlock.app/privacy\nTerms: https://secretsnap.lubanlock.app/terms\nSupport: https://secretsnap.lubanlock.app/support",
+      "keywords": "私密,加密,保險箱,照片,影片,拍攝,離線,備份,隱藏,安全,誘餌,入侵",
+      "whats_new": "歡迎使用 SecretSnap！\n\n• 照片與影片本地 AES-256 加密\n• App 內拍攝 — 相機、錄影、語音\n• 誘餌密碼與假保險庫（Pro）\n• 入侵警報與緊急鎖定\n• 加密備份與還原（Pro）\n• SecretSnap Pro 訂閱",
+      "screenshot_captions": [
+        {
+          "headline": "你的私密保險庫",
+          "subline": "本地加密，永不上雲"
+        },
+        {
+          "headline": "拍攝與整理",
+          "subline": "App 內拍照、錄影與語音"
+        },
+        {
+          "headline": "入侵警報",
+          "subline": "密碼錯誤？記錄並抓拍"
+        },
+        {
+          "headline": "偽裝模式",
+          "subline": "誘餌密碼開啟假保險庫"
+        },
+        {
+          "headline": "SecretSnap Pro",
+          "subline": "7 天免費試用 · 備份 · 全套安全"
+        }
+      ],
+      "qa_notes": null,
+      "limits": {
+        "subtitle": {
+          "max": 30,
+          "current": 9
+        },
+        "promotional_text": {
+          "max": 170,
+          "current": 61
+        },
+        "description": {
+          "max": 4000,
+          "current": 782
+        },
+        "keywords": {
+          "max": 100,
+          "current": 36
+        }
+      }
+    },
+    "ja": {
+      "display_name": "Japanese",
+      "market_profile": "trust_ui",
+      "title": "SecretSnap",
+      "subtitle": "プライベート暗号化フォト金庫",
+      "promotional_text": "端末内で撮影した写真・動画をAES-256で暗号化。クラウド不要。SecretSnap Proを7日間無料でお試しください。",
+      "description": "SecretSnapは、iPhone上で撮影した写真・動画・音声をローカルに暗号化して保管するプライベート金庫です。データは当社サーバーに送信されません。アカウント不要、クラウド同期なし。\n\n🔒 100% オンデバイス・プライバシー\n• 金庫内のファイルをAES-256で暗号化\n• 完全オフライン — データはこの端末のみ\n• Face ID / Touch IDで素早く解除\n• システムの「写真」ライブラリと完全分離\n\n📸 アプリ内撮影\n• 内蔵カメラで写真・動画・ボイスメモを直接金庫へ\n• アルバム、並べ替え、フィルターで整理\n• 撮影有効期限 — 期限後に自動削除\n• 必要なときだけ復号して書き出し・共有\n\n🛡 高度なセキュリティ\n• 侵入警告 — 誤パスワードを記録、前面カメラ撮影（任意）\n• 緊急ロック — 端末を裏返して即ロック\n• 偽パスワード（Pro）— 別の無害な金庫を開く\n• パスワード回復 — 秘密の質問で復旧\n• App Switcherのスクリーンショット保護（任意）\n\n💾 バックアップ（Pro）\n• 自分で管理する暗号化バックアップ\n• 新しい端末でバックアップパスワードから復元\n\nSecretSnap Pro\n• アプリ内撮影、ギャラリー、アルバム、書き出し\n• 暗号化バックアップと復元\n• 偽パスワード、侵入警告、緊急ロック\n• 重複スキャナーとメディアフィルター\n\n無料：金庫パスワード、生体認証、パスワード回復の設定。\n\n週・月・年（年間は7日無料体験の地域あり）・永久\nApple IDに請求。24時間前までに解約しない限り自動更新。\n\nWebsite: https://secretsnap.lubanlock.app\nPrivacy: https://secretsnap.lubanlock.app/privacy\nTerms: https://secretsnap.lubanlock.app/terms\nSupport: https://secretsnap.lubanlock.app/support",
+      "keywords": "プライベート,写真,暗号化,金庫,撮影,オフライン,バックアップ,セキュリティ,隠す,ロック,偽装",
+      "whats_new": "Welcome to SecretSnap!\n\n• AES-256 local encryption for photos, videos & audio\n• In-app capture — camera, video & voice memos\n• Decoy password & fake vault (Pro)\n• Intrusion alerts & emergency lock\n• Encrypted backup & restore (Pro)\n• SecretSnap Pro subscriptions",
+      "screenshot_captions": [
+        {
+          "headline": "プライベート金庫",
+          "subline": "端末内暗号化・クラウドなし"
+        },
+        {
+          "headline": "撮影と整理",
+          "subline": "アプリ内で写真・動画・音声"
+        },
+        {
+          "headline": "侵入者キャプチャ",
+          "subline": "誤パスワードを記録・撮影"
+        },
+        {
+          "headline": "偽装モード",
+          "subline": "偽パスワードで別金庫"
+        },
+        {
+          "headline": "SecretSnap Pro",
+          "subline": "7日無料 · バックアップ · セキュリティ"
+        }
+      ],
+      "qa_notes": null,
+      "limits": {
+        "subtitle": {
+          "max": 30,
+          "current": 14
+        },
+        "promotional_text": {
+          "max": 170,
+          "current": 62
+        },
+        "description": {
+          "max": 4000,
+          "current": 844
+        },
+        "keywords": {
+          "max": 100,
+          "current": 49
+        }
+      }
+    },
+    "ko": {
+      "display_name": "Korean",
+      "market_profile": "trust_ui",
+      "title": "SecretSnap",
+      "subtitle": "프라이빗 암호화 사진 금고",
+      "promotional_text": "앱에서 촬영한 사진·동영상을 AES-256으로 암호화. 클라우드 없음. SecretSnap Pro 7일 무료 체험.",
+      "description": "SecretSnap은 iPhone에서 촬영한 사진, 동영상, 오디오를 로컬에 암호화해 보관하는 프라이빗 금고입니다. 서버로 전송되지 않습니다. 계정 불필요, 클라우드 동기화 없음.\n\n🔒 100% 기기 내 프라이버시\n• AES-256 암호화\n• 완전 오프라인 — 데이터는 이 기기에만\n• Face ID / Touch ID 빠른 잠금 해제\n• 시스템 사진 보관함과 분리\n\n📸 앱 내 촬영\n• 내장 카메라·동영상·음성 메모를 금고에 직접 저장\n• 앨범, 정렬, 필터\n• 촬영 유효 기간 — 만료 후 자동 삭제\n• 필요할 때만 복호화 내보내기·공유\n\n🛡 고급 보안\n• 침입 경고 — 잘못된 비밀번호 기록, 전면 카메라(선택)\n• 긴급 잠금 — 기기 뒤집기\n• 미끼 비밀번호(Pro) — 별도 가짜 금고\n• 비밀번호 복구 — 보안 질문\n• 앱 전환기 스크린샷 보호(선택)\n\n💾 백업(Pro) — 암호화 백업 파일 직접 관리·복원\n\nSecretSnap Pro: 촬영, 갤러리, 백업, 미끼 금고, 침입 경고 등\n\n무료: 금고 비밀번호, 생체 인증, 비밀번호 복구 설정\n\n주·월·년(7일 무료 체험)·평생 · Apple ID 결제 · 24시간 전 취소\n\nWebsite: https://secretsnap.lubanlock.app\nPrivacy: https://secretsnap.lubanlock.app/privacy\nTerms: https://secretsnap.lubanlock.app/terms\nSupport: https://secretsnap.lubanlock.app/support",
+      "keywords": "프라이빗,사진,암호화,금고,촬영,오프라인,백업,보안,숨김,잠금,미끼,침입",
+      "whats_new": "Welcome to SecretSnap!\n\n• AES-256 local encryption for photos, videos & audio\n• In-app capture — camera, video & voice memos\n• Decoy password & fake vault (Pro)\n• Intrusion alerts & emergency lock\n• Encrypted backup & restore (Pro)\n• SecretSnap Pro subscriptions",
+      "screenshot_captions": [
+        {
+          "headline": "프라이빗 금고",
+          "subline": "기기 내 암호화 · 클라우드 없음"
+        },
+        {
+          "headline": "촬영과 정리",
+          "subline": "앱에서 사진·동영상·음성"
+        },
+        {
+          "headline": "침입자 캡처",
+          "subline": "잘못된 비밀번호 기록·촬영"
+        },
+        {
+          "headline": "위장 모드",
+          "subline": "미끼 비밀번호로 가짜 금고"
+        },
+        {
+          "headline": "SecretSnap Pro",
+          "subline": "7일 무료 · 백업 · 보안"
+        }
+      ],
+      "qa_notes": null,
+      "limits": {
+        "subtitle": {
+          "max": 30,
+          "current": 14
+        },
+        "promotional_text": {
+          "max": 170,
+          "current": 64
+        },
+        "description": {
+          "max": 4000,
+          "current": 730
+        },
+        "keywords": {
+          "max": 100,
+          "current": 40
+        }
+      }
+    },
+    "de": {
+      "display_name": "German",
+      "market_profile": "compliance_crypto",
+      "title": "SecretSnap",
+      "subtitle": "Verschlüsselter Foto-Tresor",
+      "promotional_text": "Fotos & Videos in der App aufnehmen — AES-256 lokal, keine Cloud. SecretSnap Pro 7 Tage kostenlos testen.",
+      "description": "SecretSnap ist ein privater Tresor für Fotos, Videos und Audio — aufgenommen und lokal auf dem iPhone verschlüsselt. Keine Server, kein Konto, keine Cloud.\n\n🔒 DATENSCHUTZ AUF DEM GERÄT\n• AES-256-Verschlüsselung\n• Vollständig offline\n• Face ID / Touch ID\n• Getrennt von der systemeigenen Fotos-App\n\n📸 AUFNAHME IN DER APP\n• Fotos, Video und Sprachmemos direkt in den Tresor\n• Alben, Sortierung, Filter\n• Aufnahme-Gültigkeit mit Auto-Löschung\n• Export nur wenn Sie es wünschen\n\n🛡 SICHERHEIT\n• Einbruchsalarm mit optionalem Frontkamera-Foto\n• Notfall-Sperre (Handy umdrehen)\n• Täuschungs-Passwort (Pro)\n• Passwort-Wiederherstellung per Sicherheitsfrage\n\n💾 Verschlüsseltes Backup (Pro)\n\nSecretSnap Pro: voller Tresor, Backup, Täuschung, Einbruchsalarm\n\nKostenlos: Tresor-Passwort, Biometrie, Wiederherstellung\n\nWöchentlich · Monatlich · Jährlich (7 Tage gratis) · Lifetime\n\nWebsite: https://secretsnap.lubanlock.app\nPrivacy: https://secretsnap.lubanlock.app/privacy\nTerms: https://secretsnap.lubanlock.app/terms\nSupport: https://secretsnap.lubanlock.app/support",
+      "keywords": "privat,foto,tresor,verschlüsselung,aufnahme,offline,sicher,backup,täuschung,faceid",
+      "whats_new": "Welcome to SecretSnap!\n\n• AES-256 local encryption for photos, videos & audio\n• In-app capture — camera, video & voice memos\n• Decoy password & fake vault (Pro)\n• Intrusion alerts & emergency lock\n• Encrypted backup & restore (Pro)\n• SecretSnap Pro subscriptions",
+      "screenshot_captions": [
+        {
+          "headline": "Your Private Vault",
+          "subline": "Encrypted on your device. Never in the cloud."
+        },
+        {
+          "headline": "Capture & Organize",
+          "subline": "Shoot photos, video & voice memos in-app"
+        },
+        {
+          "headline": "Break-In Alerts",
+          "subline": "Wrong password? We log it — and snap a photo."
+        },
+        {
+          "headline": "Disguise Mode",
+          "subline": "Decoy password opens a harmless fake vault"
+        },
+        {
+          "headline": "SecretSnap Pro",
+          "subline": "7-day free trial · Backup · Full security suite"
+        }
+      ],
+      "qa_notes": null,
+      "limits": {
+        "subtitle": {
+          "max": 30,
+          "current": 27
+        },
+        "promotional_text": {
+          "max": 170,
+          "current": 105
+        },
+        "description": {
+          "max": 4000,
+          "current": 1016
+        },
+        "keywords": {
+          "max": 100,
+          "current": 82
+        }
+      }
+    },
+    "fr": {
+      "display_name": "French",
+      "market_profile": "compliance_crypto",
+      "title": "SecretSnap",
+      "subtitle": "Coffre photo chiffré privé",
+      "promotional_text": "Capturez photos et vidéos dans un coffre chiffré sur l'appareil. AES-256, zéro cloud. Essai Pro 7 jours.",
+      "description": "SecretSnap est un coffre privé pour photos, vidéos et audio — capturés et chiffrés localement sur votre iPhone. Aucun compte, aucun cloud.\n\n🔒 100% LOCAL\n• Chiffrement AES-256\n• Hors ligne\n• Face ID / Touch ID\n• Isolé de l'app Photos système\n\n📸 CAPTURE IN-APP\n• Appareil photo, vidéo et mémos vocaux intégrés\n• Albums et filtres\n• Validité de capture avec suppression auto\n• Export à la demande\n\n🛡 SÉCURITÉ\n• Alerte d'intrusion + photo frontale (option)\n• Verrouillage d'urgence\n• Mot de passe leurre (Pro)\n• Récupération par question secrète\n\n💾 Sauvegarde chiffrée (Pro)\n\nSecretSnap Pro : capture, backup, leurre, alertes\n\nEssai 7 jours · Hebdo · Mensuel · Annuel · À vie\n\nWebsite: https://secretsnap.lubanlock.app\nPrivacy: https://secretsnap.lubanlock.app/privacy\nTerms: https://secretsnap.lubanlock.app/terms\nSupport: https://secretsnap.lubanlock.app/support",
+      "keywords": "privé,photo,coffre,chiffrer,capture,horsligne,sécurisé,backup,leurre,faceid",
+      "whats_new": "Welcome to SecretSnap!\n\n• AES-256 local encryption for photos, videos & audio\n• In-app capture — camera, video & voice memos\n• Decoy password & fake vault (Pro)\n• Intrusion alerts & emergency lock\n• Encrypted backup & restore (Pro)\n• SecretSnap Pro subscriptions",
+      "screenshot_captions": [
+        {
+          "headline": "Your Private Vault",
+          "subline": "Encrypted on your device. Never in the cloud."
+        },
+        {
+          "headline": "Capture & Organize",
+          "subline": "Shoot photos, video & voice memos in-app"
+        },
+        {
+          "headline": "Break-In Alerts",
+          "subline": "Wrong password? We log it — and snap a photo."
+        },
+        {
+          "headline": "Disguise Mode",
+          "subline": "Decoy password opens a harmless fake vault"
+        },
+        {
+          "headline": "SecretSnap Pro",
+          "subline": "7-day free trial · Backup · Full security suite"
+        }
+      ],
+      "qa_notes": null,
+      "limits": {
+        "subtitle": {
+          "max": 30,
+          "current": 26
+        },
+        "promotional_text": {
+          "max": 170,
+          "current": 104
+        },
+        "description": {
+          "max": 4000,
+          "current": 820
+        },
+        "keywords": {
+          "max": 100,
+          "current": 75
+        }
+      }
+    },
+    "es": {
+      "display_name": "Spanish",
+      "market_profile": "easy_social",
+      "title": "SecretSnap",
+      "subtitle": "Álbum privado cifrado local",
+      "promotional_text": "Captura fotos y vídeos en una bóveda cifrada en tu iPhone. AES-256, sin nube. Prueba Pro 7 días gratis.",
+      "description": "SecretSnap es una bóveda privada para fotos, vídeos y audio — capturados y cifrados localmente en tu iPhone. Sin cuenta ni nube.\n\n🔒 PRIVACIDAD LOCAL\n• Cifrado AES-256 · Offline · Face ID / Touch ID\n• Aislado de Fotos del sistema\n\n📸 CAPTURA EN LA APP\n• Cámara, vídeo y notas de voz integradas\n• Álbumes y filtros · Validez de captura con auto-borrado\n\n🛡 SEGURIDAD\n• Alerta de intrusión · Bloqueo de emergencia\n• Contraseña señuelo (Pro) · Recuperación de contraseña\n\n💾 Copia cifrada (Pro)\n\nSecretSnap Pro: captura, backup, señuelo, alertas\n\nSemanal · Mensual · Anual (7 días gratis) · De por vida\n\nWebsite: https://secretsnap.lubanlock.app\nPrivacy: https://secretsnap.lubanlock.app/privacy\nTerms: https://secretsnap.lubanlock.app/terms\nSupport: https://secretsnap.lubanlock.app/support",
+      "keywords": "privado,foto,bóveda,cifrar,captura,offline,seguro,backup,señuelo,faceid",
+      "whats_new": "Welcome to SecretSnap!\n\n• AES-256 local encryption for photos, videos & audio\n• In-app capture — camera, video & voice memos\n• Decoy password & fake vault (Pro)\n• Intrusion alerts & emergency lock\n• Encrypted backup & restore (Pro)\n• SecretSnap Pro subscriptions",
+      "screenshot_captions": [
+        {
+          "headline": "Your Private Vault",
+          "subline": "Encrypted on your device. Never in the cloud."
+        },
+        {
+          "headline": "Capture & Organize",
+          "subline": "Shoot photos, video & voice memos in-app"
+        },
+        {
+          "headline": "Break-In Alerts",
+          "subline": "Wrong password? We log it — and snap a photo."
+        },
+        {
+          "headline": "Disguise Mode",
+          "subline": "Decoy password opens a harmless fake vault"
+        },
+        {
+          "headline": "SecretSnap Pro",
+          "subline": "7-day free trial · Backup · Full security suite"
+        }
+      ],
+      "qa_notes": null,
+      "limits": {
+        "subtitle": {
+          "max": 30,
+          "current": 27
+        },
+        "promotional_text": {
+          "max": 170,
+          "current": 103
+        },
+        "description": {
+          "max": 4000,
+          "current": 744
+        },
+        "keywords": {
+          "max": 100,
+          "current": 71
+        }
+      }
+    },
+    "pt": {
+      "display_name": "Portuguese",
+      "market_profile": "easy_social",
+      "title": "SecretSnap",
+      "subtitle": "Cofre privado criptografado",
+      "promotional_text": "Capture fotos e vídeos em um cofre criptografado no iPhone. AES-256, sem nuvem. Teste Pro 7 dias grátis.",
+      "description": "SecretSnap é um cofre privado para fotos, vídeos e áudio — capturados e criptografados localmente no iPhone. Sem conta, sem nuvem.\n\n🔒 PRIVACIDADE LOCAL\n• AES-256 · Offline · Face ID / Touch ID\n• Isolado do app Fotos do sistema\n\n📸 CAPTURA NO APP\n• Câmera, vídeo e notas de voz integrados\n• Álbuns · Validade de captura com exclusão automática\n\n🛡 SEGURANÇA\n• Alerta de intrusão · Bloqueio de emergência\n• Senha de isca (Pro) · Recuperação de senha\n\n💾 Backup criptografado (Pro)\n\nSecretSnap Pro: captura, backup, isca, alertas\n\nSemanal · Mensal · Anual (7 dias grátis) · Vitalício\n\nWebsite: https://secretsnap.lubanlock.app\nPrivacy: https://secretsnap.lubanlock.app/privacy\nTerms: https://secretsnap.lubanlock.app/terms\nSupport: https://secretsnap.lubanlock.app/support",
+      "keywords": "privado,foto,cofre,criptografar,captura,offline,seguro,backup,isca,faceid",
+      "whats_new": "Welcome to SecretSnap!\n\n• AES-256 local encryption for photos, videos & audio\n• In-app capture — camera, video & voice memos\n• Decoy password & fake vault (Pro)\n• Intrusion alerts & emergency lock\n• Encrypted backup & restore (Pro)\n• SecretSnap Pro subscriptions",
+      "screenshot_captions": [
+        {
+          "headline": "Your Private Vault",
+          "subline": "Encrypted on your device. Never in the cloud."
+        },
+        {
+          "headline": "Capture & Organize",
+          "subline": "Shoot photos, video & voice memos in-app"
+        },
+        {
+          "headline": "Break-In Alerts",
+          "subline": "Wrong password? We log it — and snap a photo."
+        },
+        {
+          "headline": "Disguise Mode",
+          "subline": "Decoy password opens a harmless fake vault"
+        },
+        {
+          "headline": "SecretSnap Pro",
+          "subline": "7-day free trial · Backup · Full security suite"
+        }
+      ],
+      "qa_notes": null,
+      "limits": {
+        "subtitle": {
+          "max": 30,
+          "current": 27
+        },
+        "promotional_text": {
+          "max": 170,
+          "current": 104
+        },
+        "description": {
+          "max": 4000,
+          "current": 726
+        },
+        "keywords": {
+          "max": 100,
+          "current": 73
+        }
+      }
+    },
+    "it": {
+      "display_name": "Italian",
+      "market_profile": "easy_social",
+      "title": "SecretSnap",
+      "subtitle": "Vault privato crittografato",
+      "promotional_text": "Scatta foto e video in un vault crittografato sul dispositivo. AES-256, zero cloud. Prova Pro 7 giorni gratis.",
+      "description": "SecretSnap è un vault privato per foto, video e audio — catturati e crittografati localmente su iPhone. Nessun account, nessun cloud.\n\n🔒 PRIVACY LOCALE\n• AES-256 · Offline · Face ID / Touch ID\n• Isolato dall'app Foto di sistema\n\n📸 CATTURA IN-APP\n• Fotocamera, video e memo vocali integrati\n• Album · Validità cattura con eliminazione automatica\n\n🛡 SICUREZZA\n• Avviso intrusione · Blocco emergenza\n• Password decoy (Pro) · Recupero password\n\n💾 Backup crittografato (Pro)\n\nSecretSnap Pro: cattura, backup, decoy, alert\n\nSettimanale · Mensile · Annuale (7 giorni gratis) · A vita\n\nWebsite: https://secretsnap.lubanlock.app\nPrivacy: https://secretsnap.lubanlock.app/privacy\nTerms: https://secretsnap.lubanlock.app/terms\nSupport: https://secretsnap.lubanlock.app/support",
+      "keywords": "privato,foto,vault,crittografia,cattura,offline,sicuro,backup,decoy,faceid",
+      "whats_new": "Welcome to SecretSnap!\n\n• AES-256 local encryption for photos, videos & audio\n• In-app capture — camera, video & voice memos\n• Decoy password & fake vault (Pro)\n• Intrusion alerts & emergency lock\n• Encrypted backup & restore (Pro)\n• SecretSnap Pro subscriptions",
+      "screenshot_captions": [
+        {
+          "headline": "Your Private Vault",
+          "subline": "Encrypted on your device. Never in the cloud."
+        },
+        {
+          "headline": "Capture & Organize",
+          "subline": "Shoot photos, video & voice memos in-app"
+        },
+        {
+          "headline": "Break-In Alerts",
+          "subline": "Wrong password? We log it — and snap a photo."
+        },
+        {
+          "headline": "Disguise Mode",
+          "subline": "Decoy password opens a harmless fake vault"
+        },
+        {
+          "headline": "SecretSnap Pro",
+          "subline": "7-day free trial · Backup · Full security suite"
+        }
+      ],
+      "qa_notes": null,
+      "limits": {
+        "subtitle": {
+          "max": 30,
+          "current": 27
+        },
+        "promotional_text": {
+          "max": 170,
+          "current": 110
+        },
+        "description": {
+          "max": 4000,
+          "current": 725
+        },
+        "keywords": {
+          "max": 100,
+          "current": 74
+        }
+      }
+    },
+    "ru": {
+      "display_name": "Russian",
+      "market_profile": "trust_ui",
+      "title": "SecretSnap",
+      "subtitle": "Офлайн-сейф для фото",
+      "promotional_text": "Снимайте фото и видео в зашифрованное хранилище на устройстве. AES-256, без облака. Pro — 7 дней бесплатно.",
+      "description": "SecretSnap — локальное зашифрованное хранилище для фото, видео и аудио, снятых в приложении. Без аккаунта и облака.\n\n🔒 ТОЛЬКО НА УСТРОЙСТВЕ\n• AES-256 · Офлайн · Face ID / Touch ID\n• Отдельно от системного «Фото»\n\n📸 СЪЁМКА В ПРИЛОЖЕНИИ\n• Камера, видео и голосовые заметки\n• Альбомы · Срок хранения съёмки с автоудалением\n\n🛡 БЕЗОПАСНОСТЬ\n• Оповещение о вторжении · Аварийная блокировка\n• Ложный пароль (Pro) · Восстановление пароля\n\n💾 Зашифрованная резервная копия (Pro)\n\nSecretSnap Pro: съёмка, backup, ложный пароль, оповещения\n\nWebsite: https://secretsnap.lubanlock.app\nPrivacy: https://secretsnap.lubanlock.app/privacy\nTerms: https://secretsnap.lubanlock.app/terms\nSupport: https://secretsnap.lubanlock.app/support",
+      "keywords": "приват,фото,хранилище,шифр,съёмка,офлайн,безопасность,backup,скрыть,faceid",
+      "whats_new": "Welcome to SecretSnap!\n\n• AES-256 local encryption for photos, videos & audio\n• In-app capture — camera, video & voice memos\n• Decoy password & fake vault (Pro)\n• Intrusion alerts & emergency lock\n• Encrypted backup & restore (Pro)\n• SecretSnap Pro subscriptions",
+      "screenshot_captions": [
+        {
+          "headline": "Your Private Vault",
+          "subline": "Encrypted on your device. Never in the cloud."
+        },
+        {
+          "headline": "Capture & Organize",
+          "subline": "Shoot photos, video & voice memos in-app"
+        },
+        {
+          "headline": "Break-In Alerts",
+          "subline": "Wrong password? We log it — and snap a photo."
+        },
+        {
+          "headline": "Disguise Mode",
+          "subline": "Decoy password opens a harmless fake vault"
+        },
+        {
+          "headline": "SecretSnap Pro",
+          "subline": "7-day free trial · Backup · Full security suite"
+        }
+      ],
+      "qa_notes": null,
+      "limits": {
+        "subtitle": {
+          "max": 30,
+          "current": 20
+        },
+        "promotional_text": {
+          "max": 170,
+          "current": 107
+        },
+        "description": {
+          "max": 4000,
+          "current": 676
+        },
+        "keywords": {
+          "max": 100,
+          "current": 74
+        }
+      }
+    },
+    "vi": {
+      "display_name": "Vietnamese",
+      "market_profile": "easy_social",
+      "title": "SecretSnap",
+      "subtitle": "Kho ảnh riêng mã hóa",
+      "promotional_text": "Chụp ảnh & video trong kho mã hóa trên thiết bị. AES-256, không đám mây. Dùng thử Pro 7 ngày miễn phí.",
+      "description": "SecretSnap là kho riêng cho ảnh, video và âm thanh — chụp và mã hóa cục bộ trên iPhone. Không tài khoản, không đám mây.\n\n🔒 RIÊNG TƯ TRÊN THIẾT BỊ\n• AES-256 · Ngoại tuyến · Face ID / Touch ID\n• Tách khỏi thư viện Ảnh hệ thống\n\n📸 CHỤP TRONG APP\n• Camera, quay video, ghi âm tích hợp\n• Album · Thời hạn lưu bản chụp, tự xóa\n\n🛡 BẢO MẬT\n• Cảnh báo xâm nhập · Khóa khẩn cấp\n• Mật khẩu giả (Pro) · Khôi phục mật khẩu\n\n💾 Sao lưu mã hóa (Pro)\n\nSecretSnap Pro: chụp, backup, mật khẩu giả, cảnh báo\n\nWebsite: https://secretsnap.lubanlock.app\nPrivacy: https://secretsnap.lubanlock.app/privacy\nTerms: https://secretsnap.lubanlock.app/terms\nSupport: https://secretsnap.lubanlock.app/support",
+      "keywords": "riêngtư,ảnh,kho,mãhóa,chụp,ngoạituyến,bảomật,saolưu,ẩn,faceid",
+      "whats_new": "Welcome to SecretSnap!\n\n• AES-256 local encryption for photos, videos & audio\n• In-app capture — camera, video & voice memos\n• Decoy password & fake vault (Pro)\n• Intrusion alerts & emergency lock\n• Encrypted backup & restore (Pro)\n• SecretSnap Pro subscriptions",
+      "screenshot_captions": [
+        {
+          "headline": "Your Private Vault",
+          "subline": "Encrypted on your device. Never in the cloud."
+        },
+        {
+          "headline": "Capture & Organize",
+          "subline": "Shoot photos, video & voice memos in-app"
+        },
+        {
+          "headline": "Break-In Alerts",
+          "subline": "Wrong password? We log it — and snap a photo."
+        },
+        {
+          "headline": "Disguise Mode",
+          "subline": "Decoy password opens a harmless fake vault"
+        },
+        {
+          "headline": "SecretSnap Pro",
+          "subline": "7-day free trial · Backup · Full security suite"
+        }
+      ],
+      "qa_notes": null,
+      "limits": {
+        "subtitle": {
+          "max": 30,
+          "current": 20
+        },
+        "promotional_text": {
+          "max": 170,
+          "current": 102
+        },
+        "description": {
+          "max": 4000,
+          "current": 636
+        },
+        "keywords": {
+          "max": 100,
+          "current": 61
+        }
+      }
+    },
+    "th": {
+      "display_name": "Thai",
+      "market_profile": "trust_ui",
+      "title": "SecretSnap",
+      "subtitle": "ตู้เซฟถ่ายภาพเข้ารหัส",
+      "promotional_text": "ถ่ายรูปและวิดีโอในตู้เซฟเข้ารหัสบนเครื่อง AES-256 ไม่มีคลาวด์ ทดลอง Pro 7 วันฟรี",
+      "description": "SecretSnap คือตู้เซฟส่วนตัวสำหรับรูป วิดีโอ และเสียง — ถ่ายและเข้ารหัสในเครื่องบน iPhone ไม่ต้องมีบัญชี ไม่มีคลาวด์\n\n🔒 ความเป็นส่วนตัวบนอุปกรณ์\n• เข้ารหัส AES-256 · ออฟไลน์ · Face ID / Touch ID\n• แยกจากแอปรูปภาพของระบบ\n\n📸 ถ่ายในแอป\n• กล้อง วิดีโอ และบันทึกเสียงในตู้เซฟ\n• อัลบั้ม · กำหนดอายุการเก็บแล้วลบอัตโนมัติ\n\n🛡 ความปลอดภัย\n• แจ้งเตือนการบุกรุก · ล็อกฉุกเฉิน\n• รหัสผ่านหลอก (Pro) · กู้คืนรหัสผ่าน\n\n💾 สำรองข้อมูลเข้ารหัส (Pro)\n\nSecretSnap Pro: ถ่าย สำรอง รหัสหลอก แจ้งเตือน\n\nWebsite: https://secretsnap.lubanlock.app\nPrivacy: https://secretsnap.lubanlock.app/privacy\nTerms: https://secretsnap.lubanlock.app/terms\nSupport: https://secretsnap.lubanlock.app/support",
+      "keywords": "ส่วนตัว,รูป,ตู้เซฟ,เข้ารหัส,ถ่าย,ออฟไลน์,สำรอง,ความปลอดภัย,ซ่อน,faceid",
+      "whats_new": "Welcome to SecretSnap!\n\n• AES-256 local encryption for photos, videos & audio\n• In-app capture — camera, video & voice memos\n• Decoy password & fake vault (Pro)\n• Intrusion alerts & emergency lock\n• Encrypted backup & restore (Pro)\n• SecretSnap Pro subscriptions",
+      "screenshot_captions": [
+        {
+          "headline": "Your Private Vault",
+          "subline": "Encrypted on your device. Never in the cloud."
+        },
+        {
+          "headline": "Capture & Organize",
+          "subline": "Shoot photos, video & voice memos in-app"
+        },
+        {
+          "headline": "Break-In Alerts",
+          "subline": "Wrong password? We log it — and snap a photo."
+        },
+        {
+          "headline": "Disguise Mode",
+          "subline": "Decoy password opens a harmless fake vault"
+        },
+        {
+          "headline": "SecretSnap Pro",
+          "subline": "7-day free trial · Backup · Full security suite"
+        }
+      ],
+      "qa_notes": null,
+      "limits": {
+        "subtitle": {
+          "max": 30,
+          "current": 21
+        },
+        "promotional_text": {
+          "max": 170,
+          "current": 80
+        },
+        "description": {
+          "max": 4000,
+          "current": 626
+        },
+        "keywords": {
+          "max": 100,
+          "current": 70
+        }
+      }
+    }
+  }
+}

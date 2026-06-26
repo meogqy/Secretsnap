@@ -22,7 +22,7 @@
 
         <variable
             name="context"
-            type="com.lubanlock.app.onboarding.ui.OnBoardingFragment" />
+            type="com.secretsnap.app.onboarding.ui.OnBoardingFragment" />
     </data>
 
     <androidx.constraintlayout.widget.ConstraintLayout
@@ -78,6 +78,18 @@
 
                 <ImageView
                     android:id="@+id/onBoardingDotSelector3"
+                    android:layout_width="40dp"
+                    android:layout_height="20dp"
+                    android:src="@drawable/slider_dot_selector" />
+
+                <ImageView
+                    android:id="@+id/onBoardingDotSelector4"
+                    android:layout_width="40dp"
+                    android:layout_height="20dp"
+                    android:src="@drawable/slider_dot_selector" />
+
+                <ImageView
+                    android:id="@+id/onBoardingDotSelector5"
                     android:layout_width="40dp"
                     android:layout_height="20dp"
                     android:src="@drawable/slider_dot_selector" />

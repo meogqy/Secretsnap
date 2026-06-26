@@ -1,4 +1,7 @@
 import com.android.sdklib.AndroidVersion.VersionCodes
+import java.time.LocalDateTime
+import java.time.format.DateTimeFormatter
+import java.util.Properties
 
 plugins {
     id("com.android.application")
@@ -13,21 +16,34 @@ val isReleaseBuildInvocation: Boolean = gradle.startParameter.taskNames.any { it
 val appVersionName: String by project
 val appVersionCode: String by project
 
+/** APK filename stamp, e.g. 20260617-223700 — one value per Gradle invocation. */
+val apkBuildStamp: String =
+    LocalDateTime.now().format(DateTimeFormatter.ofPattern("yyyyMMdd-HHmmss"))
+
 apply(plugin = "androidx.navigation.safeargs.kotlin")
 apply(plugin = "dagger.hilt.android.plugin")
+
+val keystorePropertiesFile = rootProject.file("keystore.properties")
+val keystoreProperties = Properties()
+if (keystorePropertiesFile.exists()) {
+    keystoreProperties.load(keystorePropertiesFile.inputStream())
+}
 
 android {
     compileSdk = VersionCodes.BAKLAVA
 
     defaultConfig {
-        applicationId = "com.lubanlock.app"
+        applicationId = "com.secretsnap.app"
         minSdk = VersionCodes.P
         targetSdk = VersionCodes.BAKLAVA
 
         versionCode = appVersionCode.toInt()
         versionName = appVersionName
 
-        testInstrumentationRunner = "androidx.test.runner.AndroidJUnitRunner"
+        val logLevel = (project.findProperty("SECRETSNAP_LOG_LEVEL") as String?) ?: "debug"
+        buildConfigField("String", "LOG_LEVEL", "\"$logLevel\"")
+
+        testInstrumentationRunner = "com.secretsnap.app.HiltTestRunner"
 
         javaCompileOptions {
             annotationProcessorOptions {
@@ -37,7 +53,7 @@ android {
         }
 
         base {
-            archivesName = "LubanLock-$versionName"
+            archivesName = "SecretSnap-$apkBuildStamp"
         }
     }
 
@@ -62,6 +78,17 @@ android {
         }
     }
 
+    signingConfigs {
+        if (keystorePropertiesFile.exists()) {
+            create("release") {
+                keyAlias = keystoreProperties["keyAlias"] as String
+                keyPassword = keystoreProperties["keyPassword"] as String
+                storeFile = file(keystoreProperties["storeFile"] as String)
+                storePassword = keystoreProperties["storePassword"] as String
+            }
+        }
+    }
+
     buildTypes {
         getByName("debug") {
             isDebuggable = true
@@ -70,6 +97,10 @@ android {
         getByName("release") {
             isMinifyEnabled = true
             isShrinkResources = true
+
+            if (keystorePropertiesFile.exists()) {
+                signingConfig = signingConfigs.getByName("release")
+            }
 
             proguardFiles(
                 getDefaultProguardFile("proguard-android-optimize.txt"),
@@ -96,7 +127,14 @@ android {
         lintConfig = file("$rootDir/gradle/lint.xml")
         baseline = file("$rootDir/gradle/lint-baseline.xml")
     }
-    namespace = "com.lubanlock.app"
+
+    testOptions {
+        unitTests {
+            isIncludeAndroidResources = true
+        }
+    }
+
+    namespace = "com.secretsnap.app"
 }
 
 licenseReport {
@@ -167,6 +205,7 @@ dependencies {
     // Compose
     implementation(platform("androidx.compose:compose-bom:2026.02.00"))
     implementation("androidx.compose.material3:material3:1.4.0")
+    implementation("androidx.compose.material:material-icons-extended")
     implementation("androidx.compose.ui:ui-tooling")
     implementation("androidx.activity:activity-compose")
 
@@ -205,6 +244,17 @@ dependencies {
     // Biometric
     implementation("androidx.biometric:biometric:1.1.0")
 
+    // Camera (intrusion alert front-camera capture)
+    val cameraVersion = "1.4.2"
+    implementation("androidx.camera:camera-core:$cameraVersion")
+    implementation("androidx.camera:camera-camera2:$cameraVersion")
+    implementation("androidx.camera:camera-lifecycle:$cameraVersion")
+    implementation("androidx.camera:camera-view:$cameraVersion")
+
+    implementation("io.getstream:stream-webrtc-android:1.3.8")
+    implementation("com.google.mlkit:barcode-scanning:17.3.0")
+    implementation("com.google.zxing:core:3.5.3")
+
     testImplementation("junit:junit:4.13.2")
     testImplementation("org.robolectric:robolectric:4.14.1")
     testImplementation("io.mockk:mockk:1.14.2")
@@ -213,7 +263,13 @@ dependencies {
     kaptTest("com.google.dagger:hilt-android-compiler:2.57.2")
     androidTestImplementation("androidx.test.ext:junit:1.3.0")
     androidTestImplementation("androidx.test.espresso:espresso-core:3.7.0")
+    androidTestImplementation("androidx.test:runner:1.7.0")
+    androidTestImplementation("androidx.test:rules:1.7.0")
+    androidTestImplementation("com.google.dagger:hilt-android-testing:2.57.2")
+    kaptAndroidTest("com.google.dagger:hilt-android-compiler:2.57.2")
 
     // Telemetry
     implementation("com.telemetrydeck:kotlin-sdk:6.3.0")
+
+    playImplementation("com.google.android.gms:play-services-nearby:19.3.0")
 }

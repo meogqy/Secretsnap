@@ -1,0 +1,8 @@
+Chào mừng đến với SecretSnap!
+
+• Mã hóa AES-256 cục bộ cho ảnh, video và âm thanh
+• Chụp trong app — camera, quay video và ghi âm
+• Mật khẩu giả và kho giả (Pro)
+• Cảnh báo xâm nhập và khóa khẩn cấp
+• Sao lưu mã hóa và khôi phục (Pro)
+• Gói đăng ký SecretSnap Pro

@@ -1,0 +1,175 @@
+{
+  "project": "SecretSnap",
+  "defaultModel": "gpt-image-2",
+  "stylePrefix": "Flat vector mobile app illustration for a private photo vault iOS app. Brand colors: teal #50C9C3, deep teal #006A66, accent #4EDAD4, soft white background #F8FDFE. Clean rounded shapes, premium privacy/security aesthetic. No text, no watermark, no letters, no UI chrome.",
+  "words": [
+    {
+      "fileSlug": "AppIcon",
+      "category": "icon",
+      "prompt": "iOS app icon, rounded square format. Centered shield with padlock symbol, teal gradient (#50C9C3 to #006A66), minimalist premium security app, subtle glow, single focal object.",
+      "apiSize": "1024x1024",
+      "outputSize": [1024, 1024],
+      "install": [
+        {
+          "platform": "ios",
+          "type": "appicon",
+          "imageset": "AppIcon.appiconset",
+          "filename": "icon-1024.png"
+        }
+      ]
+    },
+    {
+      "fileSlug": "AppLogo",
+      "category": "icon",
+      "deriveFrom": "AppIcon",
+      "outputSize": [120, 120],
+      "install": [
+        {
+          "platform": "ios",
+          "type": "imageset",
+          "imageset": "AppLogo.imageset",
+          "filename": "AppLogo.png"
+        },
+        {
+          "platform": "android",
+          "type": "file",
+          "path": "Android/app/src/main/res/drawable-xxhdpi/app_logo.png"
+        }
+      ]
+    },
+    {
+      "fileSlug": "AppLogoLarge",
+      "category": "icon",
+      "deriveFrom": "AppIcon",
+      "outputSize": [200, 200],
+      "install": [
+        {
+          "platform": "ios",
+          "type": "imageset",
+          "imageset": "AppLogoLarge.imageset",
+          "filename": "AppLogoLarge.png"
+        }
+      ]
+    },
+    {
+      "fileSlug": "AuthLockHero",
+      "category": "hero",
+      "prompt": "Unlock screen hero graphic: large glowing teal padlock with soft circular aura on pale mint gradient background, centered, inviting but secure, single hero object.",
+      "apiSize": "1024x1024",
+      "outputSize": [400, 400],
+      "install": [
+        {
+          "platform": "ios",
+          "type": "imageset",
+          "imageset": "AuthLockHero.imageset",
+          "filename": "AuthLockHero.png"
+        },
+        {
+          "platform": "android",
+          "type": "file",
+          "path": "Android/app/src/main/res/drawable-xxhdpi/auth_lock_hero.png"
+        }
+      ]
+    },
+    {
+      "fileSlug": "onboarding_hero_1",
+      "category": "onboarding",
+      "prompt": "Onboarding slide: smartphone with shield and padlock, symbolizing 100% offline privacy and local-only encrypted storage. White rounded card on soft teal gradient. Calm trustworthy mood.",
+      "apiSize": "1024x1024",
+      "outputSize": [600, 600],
+      "install": [
+        {
+          "platform": "ios",
+          "type": "imageset",
+          "imageset": "onboarding_hero_1.imageset",
+          "filename": "onboarding_hero_1.png"
+        },
+        {
+          "platform": "android",
+          "type": "file",
+          "path": "Android/app/src/main/res/drawable-xxhdpi/onboarding_hero_1.png"
+        }
+      ]
+    },
+    {
+      "fileSlug": "onboarding_hero_2",
+      "category": "onboarding",
+      "prompt": "Onboarding slide: front-facing phone camera catching an intruder snooping, subtle alert motif, break-in detection security feature. White rounded card on soft teal gradient.",
+      "apiSize": "1024x1024",
+      "outputSize": [600, 600],
+      "install": [
+        {
+          "platform": "ios",
+          "type": "imageset",
+          "imageset": "onboarding_hero_2.imageset",
+          "filename": "onboarding_hero_2.png"
+        },
+        {
+          "platform": "android",
+          "type": "file",
+          "path": "Android/app/src/main/res/drawable-xxhdpi/onboarding_hero_2.png"
+        }
+      ]
+    },
+    {
+      "fileSlug": "onboarding_hero_3",
+      "category": "onboarding",
+      "prompt": "Onboarding slide: disguise mode — theatrical masks beside two vault doors, one serious locked vault and one innocent everyday photo album facade, decoy password fake vault concept. White rounded card on soft teal gradient.",
+      "apiSize": "1024x1024",
+      "outputSize": [600, 600],
+      "install": [
+        {
+          "platform": "ios",
+          "type": "imageset",
+          "imageset": "onboarding_hero_3.imageset",
+          "filename": "onboarding_hero_3.png"
+        },
+        {
+          "platform": "android",
+          "type": "file",
+          "path": "Android/app/src/main/res/drawable-xxhdpi/onboarding_hero_3.png"
+        }
+      ]
+    },
+    {
+      "fileSlug": "onboarding_hero_4",
+      "category": "onboarding",
+      "prompt": "Onboarding slide: organized grid of photo album folders in teal tones, albums feature, tidy gallery management. White rounded card on soft teal gradient.",
+      "apiSize": "1024x1024",
+      "outputSize": [600, 600],
+      "install": [
+        {
+          "platform": "ios",
+          "type": "imageset",
+          "imageset": "onboarding_hero_4.imageset",
+          "filename": "onboarding_hero_4.png"
+        },
+        {
+          "platform": "android",
+          "type": "file",
+          "path": "Android/app/src/main/res/drawable-xxhdpi/onboarding_hero_4.png"
+        }
+      ]
+    },
+    {
+      "fileSlug": "onboarding_hero_5",
+      "category": "onboarding",
+      "prompt": "Onboarding slide: secure import and backup — arrow flowing from photos into encrypted vault, local backup safety. White rounded card on soft teal gradient.",
+      "apiSize": "1024x1024",
+      "outputSize": [600, 600],
+      "install": [
+        {
+          "platform": "ios",
+          "type": "imageset",
+          "imageset": "onboarding_hero_5.imageset",
+          "filename": "onboarding_hero_5.png"
+        },
+        {
+          "platform": "android",
+          "type": "file",
+          "path": "Android/app/src/main/res/drawable-xxhdpi/onboarding_hero_5.png"
+        }
+      ]
+    }
+  ]
+}

@@ -1,5 +1,5 @@
 # ============================================
-# Luban Lock / Photok ProGuard / R8 rules
+# SecretSnap / Photok ProGuard / R8 rules
 # Goal: shrink resources + obfuscate, with keep rules for reflection.
 # Compatible with both R8 standard and fullMode.
 # ============================================
@@ -71,9 +71,9 @@
 -keep class org.mindrot.jbcrypt.** { *; }
 
 # ──────── Our own model & database (Gson + Room) ────────
--keep class com.lubanlock.app.model.** { *; }
--keep class com.lubanlock.app.model.database.** { *; }
--keepclassmembers class com.lubanlock.app.model.** {
+-keep class com.secretsnap.app.model.** { *; }
+-keep class com.secretsnap.app.model.database.** { *; }
+-keepclassmembers class com.secretsnap.app.model.** {
     <fields>;
 }
 

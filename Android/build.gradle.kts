@@ -22,3 +22,4 @@ allprojects {
 
 apply("./gradle/updateVersion.gradle.kts")
 apply("./gradle/updateTranslations.gradle.kts")
+apply("./gradle/i18n.gradle.kts")

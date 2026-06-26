@@ -1,0 +1,8 @@
+Welcome to SecretSnap!
+
+• AES-256 local encryption for photos, videos & audio
+• In-app capture — camera, video & voice memos
+• Decoy password & fake vault (Pro)
+• Intrusion alerts & emergency lock
+• Encrypted backup & restore (Pro)
+• SecretSnap Pro subscriptions

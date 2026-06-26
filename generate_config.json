@@ -1,0 +1,203 @@
+{
+  "project": "SecretSnap",
+  "designSystem": "Silent Archive",
+  "defaultModel": "gpt-image-2",
+  "stylePrefix": "Minimal geometric vector illustration for a private media archive app. Palette: indigo #4F5DFF, deep indigo #2A3380, warm paper #F4F2EE, amber accent #C47A1A. Style: flat, thin 1.75pt strokes, rounded 12px corners, no locks, no shields, no teal, no text, no watermark.",
+  "assets": [
+    {
+      "id": "AppIcon",
+      "fileSlug": "AppIcon",
+      "category": "icon",
+      "prompt": "iOS app icon, rounded square. Centered abstract archive seal: concentric indigo rings with a small folded-corner square document motif in the middle. Flat indigo #4F5DFF on warm off-white #F4F2EE background. Minimal, no padlock, no shield, no gradient glow.",
+      "apiSize": "1024x1024",
+      "outputSize": [1024, 1024],
+      "filename": "icon-1024.png",
+      "install": [
+        {
+          "platform": "ios",
+          "type": "appicon",
+          "imageset": "AppIcon.appiconset",
+          "filename": "icon-1024.png",
+          "path": "iOS/SecretSnap/Resources/Assets.xcassets/AppIcon.appiconset/icon-1024.png"
+        }
+      ]
+    },
+    {
+      "id": "BrandMark",
+      "fileSlug": "BrandMark",
+      "category": "icon",
+      "deriveFrom": "AppIcon",
+      "outputSize": [120, 120],
+      "filename": "BrandMark.png",
+      "install": [
+        {
+          "platform": "ios",
+          "type": "imageset",
+          "imageset": "BrandMark.imageset",
+          "filename": "BrandMark.png",
+          "path": "iOS/SecretSnap/Resources/Assets.xcassets/BrandMark.imageset/BrandMark.png"
+        },
+        {
+          "platform": "android",
+          "type": "file",
+          "path": "Android/app/src/main/res/drawable-xxhdpi/app_logo.png"
+        }
+      ]
+    },
+    {
+      "id": "BrandMarkLarge",
+      "fileSlug": "BrandMarkLarge",
+      "category": "icon",
+      "deriveFrom": "AppIcon",
+      "outputSize": [200, 200],
+      "filename": "BrandMarkLarge.png",
+      "install": [
+        {
+          "platform": "ios",
+          "type": "imageset",
+          "imageset": "BrandMarkLarge.imageset",
+          "filename": "BrandMarkLarge.png",
+          "path": "iOS/SecretSnap/Resources/Assets.xcassets/BrandMarkLarge.imageset/BrandMarkLarge.png"
+        }
+      ]
+    },
+    {
+      "id": "UnlockSealHero",
+      "fileSlug": "UnlockSealHero",
+      "category": "hero",
+      "prompt": "Unlock screen hero: abstract archive seal with soft indigo ring, floating above warm paper gradient. Geometric, calm, archival mood. No padlock, no keyhole, no teal.",
+      "apiSize": "1024x1024",
+      "outputSize": [400, 400],
+      "filename": "UnlockSealHero.png",
+      "install": [
+        {
+          "platform": "ios",
+          "type": "imageset",
+          "imageset": "UnlockSealHero.imageset",
+          "filename": "UnlockSealHero.png",
+          "path": "iOS/SecretSnap/Resources/Assets.xcassets/UnlockSealHero.imageset/UnlockSealHero.png"
+        },
+        {
+          "platform": "android",
+          "type": "file",
+          "path": "Android/app/src/main/res/drawable-xxhdpi/auth_lock_hero.png"
+        }
+      ]
+    },
+    {
+      "id": "intro_panel_1",
+      "fileSlug": "intro_panel_1",
+      "category": "onboarding",
+      "prompt": "Onboarding panel: stacked photo tiles behind frosted indigo veil, warm paper background, geometric flat style.",
+      "apiSize": "1024x1024",
+      "outputSize": [320, 320],
+      "filename": "intro_panel_1.png",
+      "install": [
+        {
+          "platform": "ios",
+          "type": "imageset",
+          "imageset": "intro_panel_1.imageset",
+          "filename": "intro_panel_1.png",
+          "path": "iOS/SecretSnap/Resources/Assets.xcassets/intro_panel_1.imageset/intro_panel_1.png"
+        },
+        {
+          "platform": "android",
+          "type": "file",
+          "path": "Android/app/src/main/res/drawable-xxhdpi/intro_panel_1.png"
+        }
+      ]
+    },
+    {
+      "id": "intro_panel_2",
+      "fileSlug": "intro_panel_2",
+      "category": "onboarding",
+      "prompt": "Onboarding panel: folder grid with indigo tab labels, archive organization motif, warm paper background.",
+      "apiSize": "1024x1024",
+      "outputSize": [320, 320],
+      "filename": "intro_panel_2.png",
+      "install": [
+        {
+          "platform": "ios",
+          "type": "imageset",
+          "imageset": "intro_panel_2.imageset",
+          "filename": "intro_panel_2.png",
+          "path": "iOS/SecretSnap/Resources/Assets.xcassets/intro_panel_2.imageset/intro_panel_2.png"
+        },
+        {
+          "platform": "android",
+          "type": "file",
+          "path": "Android/app/src/main/res/drawable-xxhdpi/intro_panel_2.png"
+        }
+      ]
+    },
+    {
+      "id": "intro_panel_3",
+      "fileSlug": "intro_panel_3",
+      "category": "onboarding",
+      "prompt": "Onboarding panel: camera and waveform icons as geometric outlines, indigo on paper, capture motif.",
+      "apiSize": "1024x1024",
+      "outputSize": [320, 320],
+      "filename": "intro_panel_3.png",
+      "install": [
+        {
+          "platform": "ios",
+          "type": "imageset",
+          "imageset": "intro_panel_3.imageset",
+          "filename": "intro_panel_3.png",
+          "path": "iOS/SecretSnap/Resources/Assets.xcassets/intro_panel_3.imageset/intro_panel_3.png"
+        },
+        {
+          "platform": "android",
+          "type": "file",
+          "path": "Android/app/src/main/res/drawable-xxhdpi/intro_panel_3.png"
+        }
+      ]
+    },
+    {
+      "id": "intro_panel_4",
+      "fileSlug": "intro_panel_4",
+      "category": "onboarding",
+      "prompt": "Onboarding panel: minimal toggle switches as indigo pills, privacy control motif, warm paper background.",
+      "apiSize": "1024x1024",
+      "outputSize": [320, 320],
+      "filename": "intro_panel_4.png",
+      "install": [
+        {
+          "platform": "ios",
+          "type": "imageset",
+          "imageset": "intro_panel_4.imageset",
+          "filename": "intro_panel_4.png",
+          "path": "iOS/SecretSnap/Resources/Assets.xcassets/intro_panel_4.imageset/intro_panel_4.png"
+        },
+        {
+          "platform": "android",
+          "type": "file",
+          "path": "Android/app/src/main/res/drawable-xxhdpi/intro_panel_4.png"
+        }
+      ]
+    },
+    {
+      "id": "intro_panel_5",
+      "fileSlug": "intro_panel_5",
+      "category": "onboarding",
+      "prompt": "Onboarding panel: open archive box with soft light beam, ready-to-use motif, indigo accents on paper.",
+      "apiSize": "1024x1024",
+      "outputSize": [320, 320],
+      "filename": "intro_panel_5.png",
+      "install": [
+        {
+          "platform": "ios",
+          "type": "imageset",
+          "imageset": "intro_panel_5.imageset",
+          "filename": "intro_panel_5.png",
+          "path": "iOS/SecretSnap/Resources/Assets.xcassets/intro_panel_5.imageset/intro_panel_5.png"
+        },
+        {
+          "platform": "android",
+          "type": "file",
+          "path": "Android/app/src/main/res/drawable-xxhdpi/intro_panel_5.png"
+        }
+      ]
+    }
+  ]
+}

@@ -22,7 +22,7 @@
 
         <variable
             name="context"
-            type="com.lubanlock.app.main.ui.MainActivity" />
+            type="com.secretsnap.app.main.ui.MainActivity" />
     </data>
 
     <androidx.constraintlayout.widget.ConstraintLayout

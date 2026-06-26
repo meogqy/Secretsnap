@@ -1,0 +1,5 @@
+// Release builds (TestFlight, App Store archive): Production key only.
+// Never maps REVENUECAT_TEST_API_KEY — missing production key disables subscriptions.
+#include? "Secrets.xcconfig"
+
+REVENUECAT_API_KEY = $(REVENUECAT_PRODUCTION_API_KEY)

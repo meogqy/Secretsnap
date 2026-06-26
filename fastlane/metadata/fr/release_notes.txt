@@ -1,0 +1,8 @@
+Bienvenue sur SecretSnap !
+
+• Chiffrement AES-256 local pour photos, vidéos et audio
+• Capture in-app — appareil photo, vidéo et mémos vocaux
+• Mot de passe leurre et faux coffre (Pro)
+• Alertes d'intrusion et verrouillage d'urgence
+• Sauvegarde chiffrée et restauration (Pro)
+• Abonnements SecretSnap Pro

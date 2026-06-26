@@ -21,7 +21,7 @@
     app:startDestination="@id/initialFragment">
     <fragment
         android:id="@+id/settingsFragment"
-        android:name="com.lubanlock.app.settings.ui.SettingsFragment"
+        android:name="com.secretsnap.app.settings.ui.SettingsFragment"
         android:label="SettingsFragment">
         <action
             android:id="@+id/action_settingsFragment_to_aboutFragment"
@@ -30,14 +30,25 @@
             app:exitAnim="@anim/slide_out_to_left"
             app:popEnterAnim="@anim/slide_in_from_left"
             app:popExitAnim="@anim/slide_out_to_right" />
+        <action
+            android:id="@+id/action_settingsFragment_to_privateTransferFragment"
+            app:destination="@id/privateTransferFragment"
+            app:enterAnim="@anim/slide_in_from_right"
+            app:exitAnim="@anim/slide_out_to_left"
+            app:popEnterAnim="@anim/slide_in_from_left"
+            app:popExitAnim="@anim/slide_out_to_right" />
     </fragment>
     <fragment
+        android:id="@+id/privateTransferFragment"
+        android:name="com.secretsnap.app.transfer.PrivateTransferFragment"
+        android:label="PrivateTransferFragment" />
+    <fragment
         android:id="@+id/aboutFragment"
-        android:name="com.lubanlock.app.settings.ui.AboutFragment"
+        android:name="com.secretsnap.app.settings.ui.AboutFragment"
         android:label="AboutFragment" />
     <fragment
         android:id="@+id/setupFragment"
-        android:name="com.lubanlock.app.setup.ui.SetupFragment"
+        android:name="com.secretsnap.app.setup.ui.SetupFragment"
         android:label="fragment_setup"
         tools:layout="@layout/fragment_setup">
         <action
@@ -55,7 +66,7 @@
     </fragment>
     <fragment
         android:id="@+id/unlockFragment"
-        android:name="com.lubanlock.app.unlock.ui.UnlockFragment"
+        android:name="com.secretsnap.app.unlock.ui.UnlockFragment"
         android:label="fragment_unlock"
         tools:layout="@layout/fragment_unlock">
         <action
@@ -84,7 +95,7 @@
     </fragment>
     <fragment
         android:id="@+id/onBoardingFragment"
-        android:name="com.lubanlock.app.onboarding.ui.OnBoardingFragment"
+        android:name="com.secretsnap.app.onboarding.ui.OnBoardingFragment"
         android:label="fragment_intro"
         tools:layout="@layout/fragment_onboarding">
         <action
@@ -99,7 +110,7 @@
     </fragment>
     <fragment
         android:id="@+id/initialFragment"
-        android:name="com.lubanlock.app.appstart.ui.InitialFragment"
+        android:name="com.secretsnap.app.appstart.ui.InitialFragment"
         android:label="InitialFragment">
         <action
             android:id="@+id/action_initialFragment_to_unlockFragment"
@@ -119,7 +130,7 @@
     </fragment>
     <fragment
         android:id="@+id/imageViewerFragment"
-        android:name="com.lubanlock.app.imageviewer.ui.ImageViewerFragment"
+        android:name="com.secretsnap.app.imageviewer.ui.ImageViewerFragment"
         android:label="ImageViewerFragment">
         <argument
             android:name="photo_uuid"
@@ -132,16 +143,20 @@
     </fragment>
     <fragment
         android:id="@+id/galleryFragment"
-        android:name="com.lubanlock.app.gallery.ui.GalleryFragment"
-        android:label="GalleryFragment" />
+        android:name="com.secretsnap.app.gallery.ui.GalleryFragment"
+        android:label="GalleryFragment">
+        <action
+            android:id="@+id/action_galleryFragment_to_privateTransferFragment"
+            app:destination="@id/privateTransferFragment" />
+    </fragment>
     <fragment
         android:id="@+id/albumsFragment"
-        android:name="com.lubanlock.app.gallery.albums.ui.AlbumsFragment"
+        android:name="com.secretsnap.app.gallery.albums.ui.AlbumsFragment"
         android:label="GalleryFragment">
     </fragment>
     <fragment
         android:id="@+id/albumDetailFragment"
-        android:name="com.lubanlock.app.gallery.albums.detail.ui.AlbumDetailFragment"
+        android:name="com.secretsnap.app.gallery.albums.detail.ui.AlbumDetailFragment"
         android:label="AlbumDetailFragment">
         <argument
             android:name="album_uuid"
@@ -166,7 +181,7 @@
         />
     <fragment
         android:id="@+id/encryptionMigrationFragment"
-        android:name="com.lubanlock.app.encryption.migration.ui.EncryptionMigrationFragment"
+        android:name="com.secretsnap.app.encryption.migration.ui.EncryptionMigrationFragment"
         android:label="EncryptionMigrationFragment" >
         <action
             android:id="@+id/action_encryptionMigrationFragment_to_galleryFragment"

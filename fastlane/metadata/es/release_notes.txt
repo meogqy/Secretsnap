@@ -1,0 +1,8 @@
+¡Bienvenido a SecretSnap!
+
+• Cifrado AES-256 local para fotos, vídeos y audio
+• Captura in-app — cámara, vídeo y notas de voz
+• Contraseña señuelo y bóveda falsa (Pro)
+• Alertas de intrusión y bloqueo de emergencia
+• Copia cifrada y restauración (Pro)
+• Suscripciones SecretSnap Pro

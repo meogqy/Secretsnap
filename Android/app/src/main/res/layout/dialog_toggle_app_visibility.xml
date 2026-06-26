@@ -20,13 +20,13 @@
 
         <variable
             name="context"
-            type="com.lubanlock.app.settings.ui.hideapp.ToggleAppVisibilityDialog" />
+            type="com.secretsnap.app.settings.ui.hideapp.ToggleAppVisibilityDialog" />
 
         <variable
             name="viewModel"
-            type="com.lubanlock.app.settings.ui.hideapp.ToggleAppVisibilityViewModel" />
+            type="com.secretsnap.app.settings.ui.hideapp.ToggleAppVisibilityViewModel" />
 
-        <import type="com.lubanlock.app.databinding.BindingConverters" />
+        <import type="com.secretsnap.app.databinding.BindingConverters" />
     </data>
 
     <LinearLayout

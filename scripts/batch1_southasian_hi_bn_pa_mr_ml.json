@@ -1,0 +1,15 @@
+{
+  "_comment": "Batch 1 - South Asian locales (hi, bn, pa, mr, ml). Built from Localizable.xcstrings sourceLanguage=en. Every placeholder (%@, %lld, %d, %1$@, etc.) is preserved verbatim by the apply script's validator.",
+  "_locales": {
+    "hi": "Hindi (Devanagari)",
+    "bn": "Bengali (Bangla)",
+    "pa": "Punjabi (Gurmukhi)",
+    "mr": "Marathi (Devanagari)",
+    "ml": "Malayalam"
+  },
+  "hi": {},
+  "bn": {},
+  "pa": {},
+  "mr": {},
+  "ml": {}
+}

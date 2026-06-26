@@ -1,0 +1,2936 @@
+meta:
+  version: 2
+  format: store-metadata
+  description: SecretSnap App Store ASO — capture-first, hand-crafted copy.
+  generated_by: scripts/write_secretsnap_aso_metadata.py
+  fields:
+  - title
+  - subtitle
+  - promotional_text
+  - description
+  - keywords
+  - whats_new
+  - screenshot_captions
+  - qa_notes
+  app_store_limits:
+    subtitle: 30
+    promotional_text: 170
+    description: 4000
+    keywords: 100
+locales:
+  en:
+    display_name: English
+    market_profile: trust_ui
+    title: SecretSnap
+    subtitle: Private encrypted photo vault
+    promotional_text: Capture photos & videos in a locked vault on your device. AES-256, zero cloud. Try
+      SecretSnap Pro free for 7 days.
+    description: |-
+      SecretSnap is a private vault for photos, videos, and audio — captured and encrypted locally on your iPhone. Your memories never touch our servers. No account. No cloud sync.
+
+      🔒 100% ON-DEVICE PRIVACY
+      • AES-256 encryption for every file in your vault
+      • Works fully offline — your data stays on this device
+      • Face ID / Touch ID for quick unlock
+      • Isolated from the system Photos library
+
+      📸 CAPTURE IN THE APP
+      • Shoot photos, record video, and save voice memos directly into your vault
+      • Organize with albums, sorting, and filters
+      • Set capture validity — auto-delete sensitive items after a period you choose
+      • Export or share decrypted copies only when you decide
+
+      🛡 ADVANCED SECURITY
+      • Intrusion Alert — log wrong passwords; optional front-camera snapshot
+      • Emergency Lock — flip your phone face-down to lock instantly
+      • Decoy Password (Pro) — a second password opens a separate harmless vault
+      • Password Recovery — security question backup if you forget your password
+      • Optional screenshot protection in the app switcher
+
+      💾 BACKUP & RESTORE (Pro)
+      • Encrypted backup files you control (Files, iCloud Drive, or external storage)
+      • Restore on a new device with your backup password
+
+      SECRETSNAP PRO
+      Subscribe to unlock the full vault:
+      • In-app capture, gallery, albums, export & editing
+      • Encrypted backup & restore
+      • Decoy password, intrusion alerts & emergency lock
+      • Duplicate scanner & gallery filters
+
+      Free: vault password, biometrics, and optional password recovery setup.
+
+      Plans: Weekly · Monthly · Annual (7-day free trial where available) · Lifetime
+      Payment charged to your Apple ID. Subscriptions auto-renew unless cancelled at least 24 hours before the end of the current period.
+
+      Website: https://secretsnap.lubanlock.app
+      Privacy: https://secretsnap.lubanlock.app/privacy
+      Terms: https://secretsnap.lubanlock.app/terms
+      Support: https://secretsnap.lubanlock.app/support
+    keywords: private,photo,vault,encrypt,capture,secure,offline,lock,backup,decoy,faceid,privacy,safe
+    whats_new: |-
+      Welcome to SecretSnap!
+
+      • AES-256 local encryption for photos, videos & audio
+      • In-app capture — camera, video & voice memos
+      • Decoy password & fake vault (Pro)
+      • Intrusion alerts & emergency lock
+      • Encrypted backup & restore (Pro)
+      • SecretSnap Pro subscriptions
+    screenshot_captions: &id001
+    - headline: Your Private Vault
+      subline: Encrypted on your device. Never in the cloud.
+    - headline: Capture & Organize
+      subline: Shoot photos, video & voice memos in-app
+    - headline: Break-In Alerts
+      subline: Wrong password? We log it — and snap a photo.
+    - headline: Disguise Mode
+      subline: Decoy password opens a harmless fake vault
+    - headline: SecretSnap Pro
+      subline: 7-day free trial · Backup · Full security suite
+    qa_notes: |-
+      This app stores all user media encrypted locally. No login or backend account.
+
+      1. Complete onboarding → set a vault password.
+      2. Gallery → tap capture (+) → Photo, Video, or Audio (requires SecretSnap Pro; use Sandbox Apple ID).
+      3. Settings → Security: Intrusion Alert, Decoy Password, Password Recovery.
+      4. Subscription paywall: test Weekly / Monthly / Annual / Lifetime with Sandbox.
+
+      Intrusion Alert may capture a front-camera photo after repeated wrong passwords when enabled.
+      Decoy password opens a separate vault scope; Face ID / Touch ID unlocks the primary vault.
+      Media is captured in-app only — the app does not bulk-import from the system Photos library.
+    limits:
+      subtitle:
+        max: 30
+        current: 29
+      promotional_text:
+        max: 170
+        current: 114
+      description:
+        max: 4000
+        current: 1877
+      keywords:
+        max: 100
+        current: 88
+  zh-Hans:
+    display_name: Simplified Chinese
+    market_profile: trust_ui
+    title: SecretSnap
+    subtitle: 私密加密拍摄保险箱
+    promotional_text: 在应用内拍摄照片与视频，本地 AES-256 加密，零云端、零账户。SecretSnap Pro 免费试用 7 天。
+    description: |-
+      SecretSnap 是 iPhone 上的私密保险库 —— 在应用内拍摄的照片、视频和音频均本地加密保存。内容从不上传至我们的服务器。无需账户，无云端同步。
+
+      🔒 100% 本地隐私
+      • 保险库内文件 AES-256 加密
+      • 完全离线可用，数据只留在本机
+      • 支持面容 ID / 指纹 ID 快速解锁
+      • 与系统「照片」应用完全隔离
+
+      📸 应用内拍摄
+      • 使用内置相机拍照、录像、录制语音备忘录，直接存入保险库
+      • 相册、排序与筛选整理内容
+      • 设置拍摄有效期 —— 到期自动删除敏感内容
+      • 仅在您需要时解密导出或分享
+
+      🛡 高级安全
+      • 入侵警报 —— 记录错误密码，可选前置摄像头抓拍
+      • 紧急锁定 —— 翻转手机立即锁屏
+      • 诱饵密码（Pro）—— 第二密码打开独立的假保险库
+      • 密码恢复 —— 安全问题找回密码
+      • 可选的应用切换器截图防护
+
+      💾 加密备份（Pro）
+      • 导出您自行保管的加密备份文件
+      • 在新设备上用备份密码恢复
+
+      SECRETSNAP PRO
+      订阅解锁完整保险库：
+      • 应用内拍摄、图库、相册、导出与编辑
+      • 加密备份与恢复
+      • 诱饵密码、入侵警报与紧急锁定
+      • 重复照片扫描与媒体筛选
+
+      免费版：设置保险库密码、生物识别与可选密码恢复。
+
+      订阅：周 / 月 / 年（部分地区年付含 7 天免费试用）/ 终身
+      费用从 Apple ID 扣款；除非在当前周期结束前至少 24 小时取消，否则自动续订。
+
+      Website: https://secretsnap.lubanlock.app
+      Privacy: https://secretsnap.lubanlock.app/privacy
+      Terms: https://secretsnap.lubanlock.app/terms
+      Support: https://secretsnap.lubanlock.app/support
+    keywords: 私密,加密,保险箱,照片,视频,拍摄,离线,备份,隐藏,安全,诱饵,入侵
+    whats_new: |-
+      欢迎使用 SecretSnap！
+
+      • 照片与视频本地 AES-256 加密
+      • 应用内拍摄 — 相机、录像、语音
+      • 诱饵密码与假保险库（Pro）
+      • 入侵警报与紧急锁定
+      • 加密备份与恢复（Pro）
+      • SecretSnap Pro 订阅
+    screenshot_captions:
+    - headline: 你的私密保险库
+      subline: 本地加密，永不上云
+    - headline: 拍摄与整理
+      subline: 应用内拍照、录像与语音
+    - headline: 入侵警报
+      subline: 输错密码？记录并抓拍
+    - headline: 伪装模式
+      subline: 诱饵密码打开假保险库
+    - headline: SecretSnap Pro
+      subline: 7 天免费试用 · 备份 · 全套安全
+    qa_notes: null
+    limits:
+      subtitle:
+        max: 30
+        current: 9
+      promotional_text:
+        max: 170
+        current: 58
+      description:
+        max: 4000
+        current: 806
+      keywords:
+        max: 100
+        current: 36
+  zh-Hant:
+    display_name: Traditional Chinese
+    market_profile: trust_ui
+    title: SecretSnap
+    subtitle: 私密加密拍攝保險箱
+    promotional_text: 在 App 內拍攝照片與影片，本地 AES-256 加密，零雲端、零帳戶。SecretSnap Pro 免費試用 7 天。
+    description: |-
+      SecretSnap 是 iPhone 上的私密保險庫 —— 在 App 內拍攝的照片、影片和音訊均本地加密保存。內容從不上傳至我們的伺服器。無需帳戶，無雲端同步。
+
+      🔒 100% 本地隱私
+      • 保險庫內檔案 AES-256 加密
+      • 完全離線可用，資料只留在本機
+      • 支援 Face ID / Touch ID 快速解鎖
+      • 與系統「照片」App 完全隔離
+
+      📸 App 內拍攝
+      • 使用內建相機拍照、錄影、錄製語音備忘錄，直接存入保險庫
+      • 相簿、排序與篩選整理內容
+      • 設定拍攝有效期 —— 到期自動刪除敏感內容
+      • 僅在您需要時解密匯出或分享
+
+      🛡 進階安全
+      • 入侵警報 —— 記錄錯誤密碼，可選前置鏡頭抓拍
+      • 緊急鎖定 —— 翻轉手機立即鎖屏
+      • 誘餌密碼（Pro）—— 第二密碼開啟獨立的假保險庫
+      • 密碼恢復 —— 安全問題找回密碼
+      • 可選的 App 切換器截圖防護
+
+      💾 加密備份（Pro）
+      • 匯出您自行保管的加密備份檔
+      • 在新裝置上用備份密碼還原
+
+      SECRETSNAP PRO
+      訂閱解鎖完整保險庫：
+      • App 內拍攝、圖庫、相簿、匯出與編輯
+      • 加密備份與還原
+      • 誘餌密碼、入侵警報與緊急鎖定
+      • 重複照片掃描與媒體篩選
+
+      免費版：設定保險庫密碼、生物辨識與可選密碼恢復。
+
+      訂閱：週 / 月 / 年（部分地區年付含 7 天免費試用）/ 終身
+      費用從 Apple ID 扣款；除非在當前週期結束前至少 24 小時取消，否則自動續訂。
+
+      Website: https://secretsnap.lubanlock.app
+      Privacy: https://secretsnap.lubanlock.app/privacy
+      Terms: https://secretsnap.lubanlock.app/terms
+      Support: https://secretsnap.lubanlock.app/support
+    keywords: 私密,加密,保險箱,照片,影片,拍攝,離線,備份,隱藏,安全,誘餌,入侵
+    whats_new: |-
+      歡迎使用 SecretSnap！
+
+      • 照片與影片本地 AES-256 加密
+      • App 內拍攝 — 相機、錄影、語音
+      • 誘餌密碼與假保險庫（Pro）
+      • 入侵警報與緊急鎖定
+      • 加密備份與還原（Pro）
+      • SecretSnap Pro 訂閱
+    screenshot_captions:
+    - headline: 你的私密保險庫
+      subline: 本地加密，永不上雲
+    - headline: 拍攝與整理
+      subline: App 內拍照、錄影與語音
+    - headline: 入侵警報
+      subline: 密碼錯誤？記錄並抓拍
+    - headline: 偽裝模式
+      subline: 誘餌密碼開啟假保險庫
+    - headline: SecretSnap Pro
+      subline: 7 天免費試用 · 備份 · 全套安全
+    qa_notes: null
+    limits:
+      subtitle:
+        max: 30
+        current: 9
+      promotional_text:
+        max: 170
+        current: 61
+      description:
+        max: 4000
+        current: 822
+      keywords:
+        max: 100
+        current: 36
+  ja:
+    display_name: Japanese
+    market_profile: trust_ui
+    title: SecretSnap
+    subtitle: プライベート暗号化フォト金庫
+    promotional_text: 端末内で撮影した写真・動画をAES-256で暗号化。クラウド不要。SecretSnap Proを7日間無料でお試しください。
+    description: |-
+      SecretSnapは、iPhone上で撮影した写真・動画・音声をローカルに暗号化して保管するプライベート金庫です。データは当社サーバーに送信されません。アカウント不要、クラウド同期なし。
+
+      🔒 100% オンデバイス・プライバシー
+      • 金庫内のファイルをAES-256で暗号化
+      • 完全オフライン — データはこの端末のみ
+      • Face ID / Touch IDで素早く解除
+      • システムの「写真」ライブラリと完全分離
+
+      📸 アプリ内撮影
+      • 内蔵カメラで写真・動画・ボイスメモを直接金庫へ
+      • アルバム、並べ替え、フィルターで整理
+      • 撮影有効期限 — 期限後に自動削除
+      • 必要なときだけ復号して書き出し・共有
+
+      🛡 高度なセキュリティ
+      • 侵入警告 — 誤パスワードを記録、前面カメラ撮影（任意）
+      • 緊急ロック — 端末を裏返して即ロック
+      • 偽パスワード（Pro）— 別の無害な金庫を開く
+      • パスワード回復 — 秘密の質問で復旧
+      • App Switcherのスクリーンショット保護（任意）
+
+      💾 バックアップ（Pro）
+      • 自分で管理する暗号化バックアップ
+      • 新しい端末でバックアップパスワードから復元
+
+      SecretSnap Pro
+      • アプリ内撮影、ギャラリー、アルバム、書き出し
+      • 暗号化バックアップと復元
+      • 偽パスワード、侵入警告、緊急ロック
+      • 重複スキャナーとメディアフィルター
+
+      無料：金庫パスワード、生体認証、パスワード回復の設定。
+
+      週・月・年（年間は7日無料体験の地域あり）・永久
+      Apple IDに請求。24時間前までに解約しない限り自動更新。
+
+      Website: https://secretsnap.lubanlock.app
+      Privacy: https://secretsnap.lubanlock.app/privacy
+      Terms: https://secretsnap.lubanlock.app/terms
+      Support: https://secretsnap.lubanlock.app/support
+    keywords: プライベート,写真,暗号化,金庫,撮影,オフライン,バックアップ,セキュリティ,隠す,ロック,偽装
+    whats_new: |-
+      SecretSnapへようこそ！
+
+      • 写真・動画・音声のAES-256ローカル暗号化
+      • アプリ内撮影 — カメラ・動画・ボイスメモ
+      • 偽パスワードと別金庫（Pro）
+      • 侵入警告と緊急ロック
+      • 暗号化バックアップと復元（Pro）
+      • SecretSnap Pro サブスクリプション
+    screenshot_captions:
+    - headline: プライベート金庫
+      subline: 端末内暗号化・クラウドなし
+    - headline: 撮影と整理
+      subline: アプリ内で写真・動画・音声
+    - headline: 侵入者キャプチャ
+      subline: 誤パスワードを記録・撮影
+    - headline: 偽装モード
+      subline: 偽パスワードで別金庫
+    - headline: SecretSnap Pro
+      subline: 7日無料 · バックアップ · セキュリティ
+    qa_notes: null
+    limits:
+      subtitle:
+        max: 30
+        current: 14
+      promotional_text:
+        max: 170
+        current: 62
+      description:
+        max: 4000
+        current: 884
+      keywords:
+        max: 100
+        current: 49
+  ko:
+    display_name: Korean
+    market_profile: trust_ui
+    title: SecretSnap
+    subtitle: 프라이빗 암호화 사진 금고
+    promotional_text: 앱에서 촬영한 사진·동영상을 AES-256으로 암호화. 클라우드 없음. SecretSnap Pro 7일 무료 체험.
+    description: |-
+      SecretSnap은 iPhone에서 촬영한 사진, 동영상, 오디오를 로컬에 암호화해 보관하는 프라이빗 금고입니다. 서버로 전송되지 않습니다. 계정 불필요, 클라우드 동기화 없음.
+
+      🔒 100% 기기 내 프라이버시
+      • AES-256 암호화
+      • 완전 오프라인 — 데이터는 이 기기에만
+      • Face ID / Touch ID 빠른 잠금 해제
+      • 시스템 사진 보관함과 분리
+
+      📸 앱 내 촬영
+      • 내장 카메라·동영상·음성 메모를 금고에 직접 저장
+      • 앨범, 정렬, 필터
+      • 촬영 유효 기간 — 만료 후 자동 삭제
+      • 필요할 때만 복호화 내보내기·공유
+
+      🛡 고급 보안
+      • 침입 경고 — 잘못된 비밀번호 기록, 전면 카메라(선택)
+      • 긴급 잠금 — 기기 뒤집기
+      • 미끼 비밀번호(Pro) — 별도 가짜 금고
+      • 비밀번호 복구 — 보안 질문
+      • 앱 전환기 스크린샷 보호(선택)
+
+      💾 백업(Pro) — 암호화 백업 파일 직접 관리·복원
+
+      SecretSnap Pro: 촬영, 갤러리, 백업, 미끼 금고, 침입 경고 등
+
+      무료: 금고 비밀번호, 생체 인증, 비밀번호 복구 설정
+
+      주·월·년(7일 무료 체험)·평생 · Apple ID 결제 · 24시간 전 취소
+
+      Website: https://secretsnap.lubanlock.app
+      Privacy: https://secretsnap.lubanlock.app/privacy
+      Terms: https://secretsnap.lubanlock.app/terms
+      Support: https://secretsnap.lubanlock.app/support
+    keywords: 프라이빗,사진,암호화,금고,촬영,오프라인,백업,보안,숨김,잠금,미끼,침입
+    whats_new: |-
+      SecretSnap에 오신 것을 환영합니다!
+
+      • 사진·동영상·오디오 AES-256 로컬 암호화
+      • 앱 내 촬영 — 카메라·동영상·음성 메모
+      • 미끼 비밀번호와 가짜 금고(Pro)
+      • 침입 경고와 긴급 잠금
+      • 암호화 백업 및 복원(Pro)
+      • SecretSnap Pro 구독
+    screenshot_captions:
+    - headline: 프라이빗 금고
+      subline: 기기 내 암호화 · 클라우드 없음
+    - headline: 촬영과 정리
+      subline: 앱에서 사진·동영상·음성
+    - headline: 침입자 캡처
+      subline: 잘못된 비밀번호 기록·촬영
+    - headline: 위장 모드
+      subline: 미끼 비밀번호로 가짜 금고
+    - headline: SecretSnap Pro
+      subline: 7일 무료 · 백업 · 보안
+    qa_notes: null
+    limits:
+      subtitle:
+        max: 30
+        current: 14
+      promotional_text:
+        max: 170
+        current: 64
+      description:
+        max: 4000
+        current: 770
+      keywords:
+        max: 100
+        current: 40
+  de:
+    display_name: German
+    market_profile: compliance_crypto
+    title: SecretSnap
+    subtitle: Verschlüsselter Foto-Tresor
+    promotional_text: Fotos & Videos in der App aufnehmen — AES-256 lokal, keine Cloud. SecretSnap Pro
+      7 Tage kostenlos testen.
+    description: |-
+      SecretSnap ist ein privater Tresor für Fotos, Videos und Audio — aufgenommen und lokal auf dem iPhone verschlüsselt. Keine Server, kein Konto, keine Cloud.
+
+      🔒 DATENSCHUTZ AUF DEM GERÄT
+      • AES-256-Verschlüsselung
+      • Vollständig offline
+      • Face ID / Touch ID
+      • Getrennt von der systemeigenen Fotos-App
+
+      📸 AUFNAHME IN DER APP
+      • Fotos, Video und Sprachmemos direkt in den Tresor
+      • Alben, Sortierung, Filter
+      • Aufnahme-Gültigkeit mit Auto-Löschung
+      • Export nur wenn Sie es wünschen
+
+      🛡 SICHERHEIT
+      • Einbruchsalarm mit optionalem Frontkamera-Foto
+      • Notfall-Sperre (Handy umdrehen)
+      • Täuschungs-Passwort (Pro)
+      • Passwort-Wiederherstellung per Sicherheitsfrage
+
+      💾 Verschlüsseltes Backup (Pro)
+
+      SecretSnap Pro: voller Tresor, Backup, Täuschung, Einbruchsalarm
+
+      Kostenlos: Tresor-Passwort, Biometrie, Wiederherstellung
+
+      Wöchentlich · Monatlich · Jährlich (7 Tage gratis) · Lifetime
+
+      Website: https://secretsnap.lubanlock.app
+      Privacy: https://secretsnap.lubanlock.app/privacy
+      Terms: https://secretsnap.lubanlock.app/terms
+      Support: https://secretsnap.lubanlock.app/support
+    keywords: privat,foto,tresor,verschlüsselung,aufnahme,offline,sicher,backup,täuschung,faceid
+    whats_new: |-
+      Willkommen bei SecretSnap!
+
+      • AES-256 lokale Verschlüsselung für Fotos, Videos & Audio
+      • Aufnahme in der App — Kamera, Video & Sprachmemos
+      • Täuschungs-Passwort & Fake-Tresor (Pro)
+      • Einbruchsalarm & Notfall-Sperre
+      • Verschlüsseltes Backup & Wiederherstellung (Pro)
+      • SecretSnap Pro Abonnements
+    screenshot_captions: *id001
+    qa_notes: null
+    limits:
+      subtitle:
+        max: 30
+        current: 27
+      promotional_text:
+        max: 170
+        current: 105
+      description:
+        max: 4000
+        current: 1056
+      keywords:
+        max: 100
+        current: 82
+  fr:
+    display_name: French
+    market_profile: compliance_crypto
+    title: SecretSnap
+    subtitle: Coffre photo chiffré privé
+    promotional_text: Capturez photos et vidéos dans un coffre chiffré sur l'appareil. AES-256, zéro cloud.
+      Essai Pro 7 jours.
+    description: |-
+      SecretSnap est un coffre privé pour photos, vidéos et audio — capturés et chiffrés localement sur votre iPhone. Aucun compte, aucun cloud.
+
+      🔒 100% LOCAL
+      • Chiffrement AES-256
+      • Hors ligne
+      • Face ID / Touch ID
+      • Isolé de l'app Photos système
+
+      📸 CAPTURE IN-APP
+      • Appareil photo, vidéo et mémos vocaux intégrés
+      • Albums et filtres
+      • Validité de capture avec suppression auto
+      • Export à la demande
+
+      🛡 SÉCURITÉ
+      • Alerte d'intrusion + photo frontale (option)
+      • Verrouillage d'urgence
+      • Mot de passe leurre (Pro)
+      • Récupération par question secrète
+
+      💾 Sauvegarde chiffrée (Pro)
+
+      SecretSnap Pro : capture, backup, leurre, alertes
+
+      Essai 7 jours · Hebdo · Mensuel · Annuel · À vie
+
+      Website: https://secretsnap.lubanlock.app
+      Privacy: https://secretsnap.lubanlock.app/privacy
+      Terms: https://secretsnap.lubanlock.app/terms
+      Support: https://secretsnap.lubanlock.app/support
+    keywords: privé,photo,coffre,chiffrer,capture,horsligne,sécurisé,backup,leurre,faceid
+    whats_new: |-
+      Bienvenue sur SecretSnap !
+
+      • Chiffrement AES-256 local pour photos, vidéos et audio
+      • Capture in-app — appareil photo, vidéo et mémos vocaux
+      • Mot de passe leurre et faux coffre (Pro)
+      • Alertes d'intrusion et verrouillage d'urgence
+      • Sauvegarde chiffrée et restauration (Pro)
+      • Abonnements SecretSnap Pro
+    screenshot_captions: *id001
+    qa_notes: null
+    limits:
+      subtitle:
+        max: 30
+        current: 26
+      promotional_text:
+        max: 170
+        current: 104
+      description:
+        max: 4000
+        current: 860
+      keywords:
+        max: 100
+        current: 75
+  es:
+    display_name: Spanish
+    market_profile: easy_social
+    title: SecretSnap
+    subtitle: Álbum privado cifrado local
+    promotional_text: Captura fotos y vídeos en una bóveda cifrada en tu iPhone. AES-256, sin nube. Prueba
+      Pro 7 días gratis.
+    description: |-
+      SecretSnap es una bóveda privada para fotos, vídeos y audio — capturados y cifrados localmente en tu iPhone. Sin cuenta ni nube.
+
+      🔒 PRIVACIDAD LOCAL
+      • Cifrado AES-256 · Offline · Face ID / Touch ID
+      • Aislado de Fotos del sistema
+
+      📸 CAPTURA EN LA APP
+      • Cámara, vídeo y notas de voz integradas
+      • Álbumes y filtros · Validez de captura con auto-borrado
+
+      🛡 SEGURIDAD
+      • Alerta de intrusión · Bloqueo de emergencia
+      • Contraseña señuelo (Pro) · Recuperación de contraseña
+
+      💾 Copia cifrada (Pro)
+
+      SecretSnap Pro: captura, backup, señuelo, alertas
+
+      Semanal · Mensual · Anual (7 días gratis) · De por vida
+
+      Website: https://secretsnap.lubanlock.app
+      Privacy: https://secretsnap.lubanlock.app/privacy
+      Terms: https://secretsnap.lubanlock.app/terms
+      Support: https://secretsnap.lubanlock.app/support
+    keywords: privado,foto,bóveda,cifrar,captura,offline,seguro,backup,señuelo,faceid
+    whats_new: |-
+      ¡Bienvenido a SecretSnap!
+
+      • Cifrado AES-256 local para fotos, vídeos y audio
+      • Captura in-app — cámara, vídeo y notas de voz
+      • Contraseña señuelo y bóveda falsa (Pro)
+      • Alertas de intrusión y bloqueo de emergencia
+      • Copia cifrada y restauración (Pro)
+      • Suscripciones SecretSnap Pro
+    screenshot_captions: *id001
+    qa_notes: null
+    limits:
+      subtitle:
+        max: 30
+        current: 27
+      promotional_text:
+        max: 170
+        current: 103
+      description:
+        max: 4000
+        current: 784
+      keywords:
+        max: 100
+        current: 71
+  pt:
+    display_name: Portuguese
+    market_profile: easy_social
+    title: SecretSnap
+    subtitle: Cofre privado criptografado
+    promotional_text: Capture fotos e vídeos em um cofre criptografado no iPhone. AES-256, sem nuvem.
+      Teste Pro 7 dias grátis.
+    description: |-
+      SecretSnap é um cofre privado para fotos, vídeos e áudio — capturados e criptografados localmente no iPhone. Sem conta, sem nuvem.
+
+      🔒 PRIVACIDADE LOCAL
+      • AES-256 · Offline · Face ID / Touch ID
+      • Isolado do app Fotos do sistema
+
+      📸 CAPTURA NO APP
+      • Câmera, vídeo e notas de voz integrados
+      • Álbuns · Validade de captura com exclusão automática
+
+      🛡 SEGURANÇA
+      • Alerta de intrusão · Bloqueio de emergência
+      • Senha de isca (Pro) · Recuperação de senha
+
+      💾 Backup criptografado (Pro)
+
+      SecretSnap Pro: captura, backup, isca, alertas
+
+      Semanal · Mensal · Anual (7 dias grátis) · Vitalício
+
+      Website: https://secretsnap.lubanlock.app
+      Privacy: https://secretsnap.lubanlock.app/privacy
+      Terms: https://secretsnap.lubanlock.app/terms
+      Support: https://secretsnap.lubanlock.app/support
+    keywords: privado,foto,cofre,criptografar,captura,offline,seguro,backup,isca,faceid
+    whats_new: |-
+      Bem-vindo ao SecretSnap!
+
+      • Criptografia AES-256 local para fotos, vídeos e áudio
+      • Captura no app — câmera, vídeo e notas de voz
+      • Senha de isca e cofre falso (Pro)
+      • Alertas de intrusão e bloqueio de emergência
+      • Backup criptografado e restauração (Pro)
+      • Assinaturas SecretSnap Pro
+    screenshot_captions: *id001
+    qa_notes: null
+    limits:
+      subtitle:
+        max: 30
+        current: 27
+      promotional_text:
+        max: 170
+        current: 104
+      description:
+        max: 4000
+        current: 766
+      keywords:
+        max: 100
+        current: 73
+  it:
+    display_name: Italian
+    market_profile: easy_social
+    title: SecretSnap
+    subtitle: Vault privato crittografato
+    promotional_text: Scatta foto e video in un vault crittografato sul dispositivo. AES-256, zero cloud.
+      Prova Pro 7 giorni gratis.
+    description: |-
+      SecretSnap è un vault privato per foto, video e audio — catturati e crittografati localmente su iPhone. Nessun account, nessun cloud.
+
+      🔒 PRIVACY LOCALE
+      • AES-256 · Offline · Face ID / Touch ID
+      • Isolato dall'app Foto di sistema
+
+      📸 CATTURA IN-APP
+      • Fotocamera, video e memo vocali integrati
+      • Album · Validità cattura con eliminazione automatica
+
+      🛡 SICUREZZA
+      • Avviso intrusione · Blocco emergenza
+      • Password decoy (Pro) · Recupero password
+
+      💾 Backup crittografato (Pro)
+
+      SecretSnap Pro: cattura, backup, decoy, alert
+
+      Settimanale · Mensile · Annuale (7 giorni gratis) · A vita
+
+      Website: https://secretsnap.lubanlock.app
+      Privacy: https://secretsnap.lubanlock.app/privacy
+      Terms: https://secretsnap.lubanlock.app/terms
+      Support: https://secretsnap.lubanlock.app/support
+    keywords: privato,foto,vault,crittografia,cattura,offline,sicuro,backup,decoy,faceid
+    whats_new: |-
+      Benvenuto in SecretSnap!
+
+      • Crittografia AES-256 locale per foto, video e audio
+      • Cattura in-app — fotocamera, video e memo vocali
+      • Password decoy e vault falso (Pro)
+      • Avvisi di intrusione e blocco di emergenza
+      • Backup crittografato e ripristino (Pro)
+      • Abbonamenti SecretSnap Pro
+    screenshot_captions: *id001
+    qa_notes: null
+    limits:
+      subtitle:
+        max: 30
+        current: 27
+      promotional_text:
+        max: 170
+        current: 110
+      description:
+        max: 4000
+        current: 765
+      keywords:
+        max: 100
+        current: 74
+  ru:
+    display_name: Russian
+    market_profile: trust_ui
+    title: SecretSnap
+    subtitle: Офлайн-сейф для фото
+    promotional_text: Снимайте фото и видео в зашифрованное хранилище на устройстве. AES-256, без облака.
+      Pro — 7 дней бесплатно.
+    description: |-
+      SecretSnap — локальное зашифрованное хранилище для фото, видео и аудио, снятых в приложении. Без аккаунта и облака.
+
+      🔒 ТОЛЬКО НА УСТРОЙСТВЕ
+      • AES-256 · Офлайн · Face ID / Touch ID
+      • Отдельно от системного «Фото»
+
+      📸 СЪЁМКА В ПРИЛОЖЕНИИ
+      • Камера, видео и голосовые заметки
+      • Альбомы · Срок хранения съёмки с автоудалением
+
+      🛡 БЕЗОПАСНОСТЬ
+      • Оповещение о вторжении · Аварийная блокировка
+      • Ложный пароль (Pro) · Восстановление пароля
+
+      💾 Зашифрованная резервная копия (Pro)
+
+      SecretSnap Pro: съёмка, backup, ложный пароль, оповещения
+
+      Website: https://secretsnap.lubanlock.app
+      Privacy: https://secretsnap.lubanlock.app/privacy
+      Terms: https://secretsnap.lubanlock.app/terms
+      Support: https://secretsnap.lubanlock.app/support
+    keywords: приват,фото,хранилище,шифр,съёмка,офлайн,безопасность,backup,скрыть,faceid
+    whats_new: |-
+      Добро пожаловать в SecretSnap!
+
+      • Локальное шифрование AES-256 для фото, видео и аудио
+      • Съёмка в приложении — камера, видео и голосовые заметки
+      • Ложный пароль и фальшивое хранилище (Pro)
+      • Оповещения о вторжении и аварийная блокировка
+      • Зашифрованное резервное копирование (Pro)
+      • Подписки SecretSnap Pro
+    screenshot_captions: *id001
+    qa_notes: null
+    limits:
+      subtitle:
+        max: 30
+        current: 20
+      promotional_text:
+        max: 170
+        current: 107
+      description:
+        max: 4000
+        current: 716
+      keywords:
+        max: 100
+        current: 74
+  vi:
+    display_name: Vietnamese
+    market_profile: easy_social
+    title: SecretSnap
+    subtitle: Kho ảnh riêng mã hóa
+    promotional_text: Chụp ảnh & video trong kho mã hóa trên thiết bị. AES-256, không đám mây. Dùng thử
+      Pro 7 ngày miễn phí.
+    description: |-
+      SecretSnap là kho riêng cho ảnh, video và âm thanh — chụp và mã hóa cục bộ trên iPhone. Không tài khoản, không đám mây.
+
+      🔒 RIÊNG TƯ TRÊN THIẾT BỊ
+      • AES-256 · Ngoại tuyến · Face ID / Touch ID
+      • Tách khỏi thư viện Ảnh hệ thống
+
+      📸 CHỤP TRONG APP
+      • Camera, quay video, ghi âm tích hợp
+      • Album · Thời hạn lưu bản chụp, tự xóa
+
+      🛡 BẢO MẬT
+      • Cảnh báo xâm nhập · Khóa khẩn cấp
+      • Mật khẩu giả (Pro) · Khôi phục mật khẩu
+
+      💾 Sao lưu mã hóa (Pro)
+
+      SecretSnap Pro: chụp, backup, mật khẩu giả, cảnh báo
+
+      Website: https://secretsnap.lubanlock.app
+      Privacy: https://secretsnap.lubanlock.app/privacy
+      Terms: https://secretsnap.lubanlock.app/terms
+      Support: https://secretsnap.lubanlock.app/support
+    keywords: riêngtư,ảnh,kho,mãhóa,chụp,ngoạituyến,bảomật,saolưu,ẩn,faceid
+    whats_new: |-
+      Chào mừng đến với SecretSnap!
+
+      • Mã hóa AES-256 cục bộ cho ảnh, video và âm thanh
+      • Chụp trong app — camera, quay video và ghi âm
+      • Mật khẩu giả và kho giả (Pro)
+      • Cảnh báo xâm nhập và khóa khẩn cấp
+      • Sao lưu mã hóa và khôi phục (Pro)
+      • Gói đăng ký SecretSnap Pro
+    screenshot_captions: *id001
+    qa_notes: null
+    limits:
+      subtitle:
+        max: 30
+        current: 20
+      promotional_text:
+        max: 170
+        current: 102
+      description:
+        max: 4000
+        current: 676
+      keywords:
+        max: 100
+        current: 61
+  th:
+    display_name: Thai
+    market_profile: trust_ui
+    title: SecretSnap
+    subtitle: ตู้เซฟถ่ายภาพเข้ารหัส
+    promotional_text: ถ่ายรูปและวิดีโอในตู้เซฟเข้ารหัสบนเครื่อง AES-256 ไม่มีคลาวด์ ทดลอง Pro 7 วันฟรี
+    description: |-
+      SecretSnap คือตู้เซฟส่วนตัวสำหรับรูป วิดีโอ และเสียง — ถ่ายและเข้ารหัสในเครื่องบน iPhone ไม่ต้องมีบัญชี ไม่มีคลาวด์
+
+      🔒 ความเป็นส่วนตัวบนอุปกรณ์
+      • เข้ารหัส AES-256 · ออฟไลน์ · Face ID / Touch ID
+      • แยกจากแอปรูปภาพของระบบ
+
+      📸 ถ่ายในแอป
+      • กล้อง วิดีโอ และบันทึกเสียงในตู้เซฟ
+      • อัลบั้ม · กำหนดอายุการเก็บแล้วลบอัตโนมัติ
+
+      🛡 ความปลอดภัย
+      • แจ้งเตือนการบุกรุก · ล็อกฉุกเฉิน
+      • รหัสผ่านหลอก (Pro) · กู้คืนรหัสผ่าน
+
+      💾 สำรองข้อมูลเข้ารหัส (Pro)
+
+      SecretSnap Pro: ถ่าย สำรอง รหัสหลอก แจ้งเตือน
+
+      Website: https://secretsnap.lubanlock.app
+      Privacy: https://secretsnap.lubanlock.app/privacy
+      Terms: https://secretsnap.lubanlock.app/terms
+      Support: https://secretsnap.lubanlock.app/support
+    keywords: ส่วนตัว,รูป,ตู้เซฟ,เข้ารหัส,ถ่าย,ออฟไลน์,สำรอง,ความปลอดภัย,ซ่อน,faceid
+    whats_new: |-
+      ยินดีต้อนรับสู่ SecretSnap!
+
+      • เข้ารหัส AES-256 ในเครื่องสำหรับรูป วิดีโอ และเสียง
+      • ถ่ายในแอป — กล้อง วิดีโอ และบันทึกเสียง
+      • รหัสผ่านหลอกและตู้เซฟปลอม (Pro)
+      • แจ้งเตือนการบุกรุกและล็อกฉุกเฉิน
+      • สำรองข้อมูลเข้ารหัสและกู้คืน (Pro)
+      • การสมัคร SecretSnap Pro
+    screenshot_captions: *id001
+    qa_notes: null
+    limits:
+      subtitle:
+        max: 30
+        current: 21
+      promotional_text:
+        max: 170
+        current: 80
+      description:
+        max: 4000
+        current: 666
+      keywords:
+        max: 100
+        current: 70
+  hi:
+    display_name: Hindi
+    market_profile: trust_ui
+    title: SecretSnap
+    subtitle: निजी एन्क्रिप्ट फोटो वॉल्ट
+    promotional_text: ऐप में फोटो और वीडियो कैप्चर करें — AES-256 स्थानीय एन्क्रिप्शन, बिना क्लाउड। SecretSnap
+      Pro 7 दिन मुफ्त।
+    description: |-
+      SecretSnap iPhone पर फोटो, वीडियो और ऑडियो के लिए निजी वॉल्ट है — ऐप में कैप्चर करके स्थानीय रूप से एन्क्रिप्ट। कोई खाता नहीं, कोई क्लाउड नहीं।
+
+      🔒 डिवाइस पर 100% गोपनीयता
+      • AES-256 एन्क्रिप्शन
+      • पूर्ण ऑफलाइन · Face ID / Touch ID
+      • सिस्टम Photos ऐप से अलग
+
+      📸 ऐप में कैप्चर
+      • कैमरा, वीडियो और वॉइस मेमो सीधे वॉल्ट में
+      • एल्बम, सॉर्टिंग, फ़िल्टर
+      • कैप्चर वैधता — समय पर ऑटो-डिलीट
+      • जरूरत पर ही एक्सपोर्ट
+
+      🛡 उन्नत सुरक्षा
+      • घुसपैठ अलर्ट — गलत पासवर्ड लॉग, फ्रंट कैमरा (वैकल्पिक)
+      • आपातकालीन लॉक — फोन उलटाकर तुरंत लॉक
+      • भ्रामक पासवर्ड (Pro) — दूसरा पासवर्ड, नकली वॉल्ट
+      • पासवर्ड पुनर्प्राप्ति — सुरक्षा प्रश्न
+
+      💾 एन्क्रिप्टेड बैकअप (Pro)
+
+      SecretSnap Pro: कैप्चर, बैकअप, भ्रामक पासवर्ड, अलर्ट
+
+      मुफ्त: वॉल्ट पासवर्ड, बायोमेट्रिक, पासवर्ड पुनर्प्राप्ति
+
+      साप्ताहिक · मासिक · वार्षिक (7 दिन मुफ्त) · आजीवन
+
+      Website: https://secretsnap.lubanlock.app
+      Privacy: https://secretsnap.lubanlock.app/privacy
+      Terms: https://secretsnap.lubanlock.app/terms
+      Support: https://secretsnap.lubanlock.app/support
+    keywords: निजी,फोटो,वॉल्ट,एन्क्रिप्ट,कैप्चर,ऑफलाइन,सुरक्षित,बैकअप,डिकॉय,faceid,गोपनीय
+    whats_new: |-
+      SecretSnap में आपका स्वागत है!
+
+      • फोटो, वीडियो और ऑडियो के लिए AES-256 स्थानीय एन्क्रिप्शन
+      • ऐप में कैप्चर — कैमरा, वीडियो और वॉइस मेमो
+      • Decoy Password और नकली वॉल्ट (Pro)
+      • Intrusion alerts और emergency lock
+      • एन्क्रिप्टेड बैकअप और रिस्टोर (Pro)
+      • SecretSnap Pro सब्सक्रिप्शन
+    screenshot_captions:
+    - headline: आपका निजी वॉल्ट
+      subline: डिवाइस पर एन्क्रिप्ट। क्लाउड में कभी नहीं।
+    - headline: कैप्चर और व्यवस्थित करें
+      subline: ऐप में फोटो, वीडियो और वॉइस मेमो
+    - headline: घुसपैठ अलर्ट
+      subline: गलत पासवर्ड? लॉग करें — और फोटो लें।
+    - headline: भ्रामक मोड
+      subline: भ्रामक पासवर्ड नकली वॉल्ट खोलता है
+    - headline: SecretSnap Pro
+      subline: 7 दिन मुफ्त · बैकअप · पूर्ण सुरक्षा
+    qa_notes: null
+    limits:
+      subtitle:
+        max: 30
+        current: 26
+      promotional_text:
+        max: 170
+        current: 105
+      description:
+        max: 4000
+        current: 985
+      keywords:
+        max: 100
+        current: 75
+  bn:
+    display_name: Bengali
+    market_profile: trust_ui
+    title: SecretSnap
+    subtitle: ব্যক্তিগত এনক্রিপ্ট ভল্ট
+    promotional_text: অ্যাপে ছবি ও ভিডিও ক্যাপচার — AES-256 স্থানীয় এনক্রিপশন, ক্লাউড নেই। SecretSnap
+      Pro ৭ দিন বিনামূল্যে।
+    description: |-
+      SecretSnap iPhone-এ ছবি, ভিডিও ও অডিওর ব্যক্তিগত ভল্ট — অ্যাপে ক্যাপচার করে স্থানীয়ভাবে এনক্রিপ্ট। কোনো অ্যাকাউন্ট নেই, কোনো ক্লাউড নেই।
+
+      🔒 ডিভাইসে ১০০% গোপনীয়তা
+      • AES-256 এনক্রিপশন
+      • সম্পূর্ণ অফলাইন · Face ID / Touch ID
+      • সিস্টেম Photos থেকে আলাদা
+
+      📸 অ্যাপে ক্যাপচার
+      • ক্যামেরা, ভিডিও ও ভয়েস মেমো সরাসরি ভল্টে
+      • অ্যালবাম, সাজানো, ফিল্টার
+      • ক্যাপচার মেয়াদ — স্বয়ং মুছে ফেলা
+      • প্রয়োজনে এক্সপোর্ট
+
+      🛡 উন্নত নিরাপত্তা
+      • অনুপ্রবেশ সতর্কতা — ভুল পাসওয়ার্ড লগ, সামনের ক্যামেরা (ঐচ্ছিক)
+      • জরুরি লক — ফোন উল্টে তৎক্ষণাৎ লক
+      • প্রতারণা পাসওয়ার্ড (Pro) — আলাদা নকল ভল্ট
+      • পাসওয়ার্ড পুনরুদ্ধার — নিরাপত্তা প্রশ্ন
+
+      💾 এনক্রিপ্টেড ব্যাকআপ (Pro)
+
+      SecretSnap Pro: ক্যাপচার, ব্যাকআপ, প্রতারণা পাসওয়ার্ড, সতর্কতা
+
+      বিনামূল্যে: ভল্ট পাসওয়ার্ড, বায়োমেট্রিক, পাসওয়ার্ড পুনরুদ্ধার
+
+      সাপ্তাহিক · মাসিক · বার্ষিক (৭ দিন বিনামূল্যে) · আজীবন
+
+      Website: https://secretsnap.lubanlock.app
+      Privacy: https://secretsnap.lubanlock.app/privacy
+      Terms: https://secretsnap.lubanlock.app/terms
+      Support: https://secretsnap.lubanlock.app/support
+    keywords: ব্যক্তিগত,ছবি,ভল্ট,এনক্রিপ্ট,ক্যাপচার,অফলাইন,নিরাপদ,ব্যাকআপ,প্রতারণা,faceid
+    whats_new: |-
+      SecretSnap-এ স্বাগতম!
+
+      • ছবি, ভিডিও ও অডিওর জন্য AES-256 স্থানীয় এনক্রিপশন
+      • অ্যাপে ক্যাপচার — ক্যামেরা, ভিডিও ও ভয়েস মেমো
+      • Decoy Password ও নকল ভল্ট (Pro)
+      • Intrusion alerts ও emergency lock
+      • এনক্রিপ্টেড ব্যাকআপ ও পুনরুদ্ধার (Pro)
+      • SecretSnap Pro সাবস্ক্রিপশন
+    screenshot_captions:
+    - headline: আপনার ব্যক্তিগত ভল্ট
+      subline: ডিভাইসে এনক্রিপ্ট। ক্লাউডে কখনো নয়।
+    - headline: ক্যাপচার ও সাজান
+      subline: অ্যাপে ছবি, ভিডিও ও ভয়েস মেমো
+    - headline: অনুপ্রবেশ সতর্কতা
+      subline: ভুল পাসওয়ার্ড? লগ করুন — ছবি তুলুন।
+    - headline: ছদ্মবেশ মোড
+      subline: প্রতারণা পাসওয়ার্ড নকল ভল্ট খোলে
+    - headline: SecretSnap Pro
+      subline: ৭ দিন বিনামূল্যে · ব্যাকআপ · সম্পূর্ণ নিরাপত্তা
+    qa_notes: null
+    limits:
+      subtitle:
+        max: 30
+        current: 24
+      promotional_text:
+        max: 170
+        current: 102
+      description:
+        max: 4000
+        current: 1013
+      keywords:
+        max: 100
+        current: 75
+  pa:
+    display_name: Punjabi
+    market_profile: trust_ui
+    title: SecretSnap
+    subtitle: ਨਿੱਜੀ ਐਨਕ੍ਰਿਪਟ ਫੋਟੋ ਵਾਲਟ
+    promotional_text: ਐਪ ਵਿੱਚ ਫੋਟੋ ਤੇ ਵੀਡੀਓ ਕੈਪਚਰ — AES-256 ਲੋਕਲ ਐਨਕ੍ਰਿਪਸ਼ਨ, ਕਲਾਊਡ ਨਹੀਂ। SecretSnap Pro
+      7 ਦਿਨ ਮੁਫ਼ਤ।
+    description: |-
+      SecretSnap iPhone ਲਈ ਨਿੱਜੀ ਵਾਲਟ ਹੈ — ਫੋਟੋ, ਵੀਡੀਓ ਅਤੇ ਆਡੀਓ ਐਪ ਵਿੱਚ ਕੈਪਚਰ ਕਰਕੇ ਲੋਕਲ ਐਨਕ੍ਰਿਪਟ। ਕੋਈ ਖਾਤਾ ਨਹੀਂ, ਕੋਈ ਕਲਾਊਡ ਨਹੀਂ।
+
+      🔒 ਡਿਵਾਈਸ 'ਤੇ 100% ਪਰਦੇਦਾਰੀ
+      • AES-256 ਐਨਕ੍ਰਿਪਸ਼ਨ
+      • ਪੂਰੀ ਤਰ੍ਹਾਂ ਔਫਲਾਈਨ · Face ID / Touch ID
+      • ਸਿਸਟਮ Photos ਤੋਂ ਅਲੱਗ
+
+      📸 ਐਪ ਵਿੱਚ ਕੈਪਚਰ
+      • ਕੈਮਰਾ, ਵੀਡੀਓ ਅਤੇ ਵੌਇਸ ਮੇਮੋ ਸਿੱਧੇ ਵਾਲਟ ਵਿੱਚ
+      • ਐਲਬਮ, ਸੌਰਟਿੰਗ, ਫਿਲਟਰ
+      • ਕੈਪਚਰ ਵੈਧਤਾ — ਆਟੋ-ਮਿਟਾਓ
+      • ਲੋੜ ਪੈਣ 'ਤੇ ਐਕਸਪੋਰਟ
+
+      🛡 ਉੱਨਤ ਸੁਰੱਖਿਆ
+      • ਘੁਸਪੈਠ ਅਲਰਟ — ਗਲਤ ਪਾਸਵਰਡ ਲਾਗ, ਫਰੰਟ ਕੈਮਰਾ (ਵਿਕਲਪਿਕ)
+      • ਐਮਰਜੈਂਸੀ ਲਾਕ — ਫੋਨ ਉਲਟਾ ਕੇ ਤੁਰੰਤ ਲਾਕ
+      • ਧੋਖਾ ਪਾਸਵਰਡ (Pro) — ਵੱਖਰਾ ਨਕਲੀ ਵਾਲਟ
+      • ਪਾਸਵਰਡ ਰਿਕਵਰੀ — ਸੁਰੱਖਿਆ ਸਵਾਲ
+
+      💾 ਐਨਕ੍ਰਿਪਟ ਬੈਕਅੱਪ (Pro)
+
+      SecretSnap Pro: ਕੈਪਚਰ, ਬੈਕਅੱਪ, ਧੋਖਾ ਪਾਸਵਰਡ, ਅਲਰਟ
+
+      ਮੁਫ਼ਤ: ਵਾਲਟ ਪਾਸਵਰਡ, ਬਾਇਓਮੈਟ੍ਰਿਕ, ਪਾਸਵਰਡ ਰਿਕਵਰੀ
+
+      ਹਫ਼ਤਾਵਾਰ · ਮਹੀਨਾਵਾਰ · ਸਾਲਾਨਾ (7 ਦਿਨ ਮੁਫ਼ਤ) · ਜੀਵਨ ਭਰ
+
+      Website: https://secretsnap.lubanlock.app
+      Privacy: https://secretsnap.lubanlock.app/privacy
+      Terms: https://secretsnap.lubanlock.app/terms
+      Support: https://secretsnap.lubanlock.app/support
+    keywords: ਨਿੱਜੀ,ਫੋਟੋ,ਵਾਲਟ,ਐਨਕ੍ਰਿਪਟ,ਕੈਪਚਰ,ਔਫਲਾਈਨ,ਸੁਰੱਖਿਅਤ,ਬੈਕਅੱਪ,ਧੋਖਾ,faceid
+    whats_new: |-
+      SecretSnap ਵਿੱਚ ਤੁਹਾਡਾ ਸਵਾਗਤ ਹੈ!
+
+      • ਫੋਟੋ, ਵੀਡੀਓ ਅਤੇ ਆਡੀਓ ਲਈ AES-256 ਲੋਕਲ ਐਨਕ੍ਰਿਪਸ਼ਨ
+      • ਐਪ ਵਿੱਚ ਕੈਪਚਰ — ਕੈਮਰਾ, ਵੀਡੀਓ ਅਤੇ ਵੌਇਸ ਮੇਮੋ
+      • Decoy Password ਅਤੇ ਨਕਲੀ ਵਾਲਟ (Pro)
+      • Intrusion alerts ਅਤੇ emergency lock
+      • ਐਨਕ੍ਰਿਪਟ ਬੈਕਅੱਪ ਅਤੇ ਰੀਸਟੋਰ (Pro)
+      • SecretSnap Pro ਸਬਸਕ੍ਰਿਪਸ਼ਨ
+    screenshot_captions:
+    - headline: ਤੁਹਾਡਾ ਨਿੱਜੀ ਵਾਲਟ
+      subline: ਡਿਵਾਈਸ 'ਤੇ ਐਨਕ੍ਰਿਪਟ। ਕਲਾਊਡ ਵਿੱਚ ਕਦੇ ਨਹੀਂ।
+    - headline: ਕੈਪਚਰ ਅਤੇ ਵਿਵਸਥਿਤ
+      subline: ਐਪ ਵਿੱਚ ਫੋਟੋ, ਵੀਡੀਓ ਅਤੇ ਵੌਇਸ ਮੇਮੋ
+    - headline: ਘੁਸਪੈਠ ਅਲਰਟ
+      subline: ਗਲਤ ਪਾਸਵਰਡ? ਲਾਗ ਕਰੋ — ਫੋਟੋ ਲਵੋ।
+    - headline: ਛਦਮ ਰੂਪ ਮੋਡ
+      subline: ਧੋਖਾ ਪਾਸਵਰਡ ਨਕਲੀ ਵਾਲਟ ਖੋਲ੍ਹਦਾ ਹੈ
+    - headline: SecretSnap Pro
+      subline: 7 ਦਿਨ ਮੁਫ਼ਤ · ਬੈਕਅੱਪ · ਪੂਰੀ ਸੁਰੱਖਿਆ
+    qa_notes: null
+    limits:
+      subtitle:
+        max: 30
+        current: 24
+      promotional_text:
+        max: 170
+        current: 94
+      description:
+        max: 4000
+        current: 913
+      keywords:
+        max: 100
+        current: 65
+  mr:
+    display_name: Marathi
+    market_profile: trust_ui
+    title: SecretSnap
+    subtitle: खाजगी एन्क्रिप्ट फोटो व्हॉल्ट
+    promotional_text: अॅपमध्ये फोटो आणि व्हिडिओ कॅप्चर — AES-256 स्थानिक एन्क्रिप्शन, क्लाउड नाही. SecretSnap
+      Pro 7 दिवस मोफत.
+    description: |-
+      SecretSnap iPhone वर फोटो, व्हिडिओ आणि ऑडिओसाठी खाजगी व्हॉल्ट — अॅपमध्ये कॅप्चर करून स्थानिक एन्क्रिप्ट. खाते नाही, क्लाउड नाही.
+
+      🔒 डिव्हाइसवर 100% गोपनीयता
+      • AES-256 एन्क्रिप्शन
+      • पूर्ण ऑफलाइन · Face ID / Touch ID
+      • सिस्टम Photos पासून वेगळे
+
+      📸 अॅपमध्ये कॅप्चर
+      • कॅमेरा, व्हिडिओ आणि व्हॉइस मेमो थेट व्हॉल्टमध्ये
+      • अल्बम, सॉर्टिंग, फिल्टर
+      • कॅप्चर वैधता — ऑटो-डिलीट
+      • गरज असल्यास एक्सपोर्ट
+
+      🛡 प्रगत सुरक्षा
+      • घुसकाव अलर्ट — चुकीचा पासवर्ड लॉग, समोरी कॅमेरा (पर्यायी)
+      • आणीबंदी लॉक — फोन उलटून त्वरित लॉक
+      • फसवणूक पासवर्ड (Pro) — वेगळा नकली व्हॉल्ट
+      • पासवर्ड पुनर्प्राप्ती — सुरक्षा प्रश्न
+
+      💾 एन्क्रिप्टेड बॅकअप (Pro)
+
+      SecretSnap Pro: कॅप्चर, बॅकअप, फसवणूक पासवर्ड, अलर्ट
+
+      मोफत: व्हॉल्ट पासवर्ड, बायोमेट्रिक, पासवर्ड पुनर्प्राप्ती
+
+      साप्ताहिक · मासिक · वार्षिक (7 दिवस मोफत) · आजीवन
+
+      Website: https://secretsnap.lubanlock.app
+      Privacy: https://secretsnap.lubanlock.app/privacy
+      Terms: https://secretsnap.lubanlock.app/terms
+      Support: https://secretsnap.lubanlock.app/support
+    keywords: खाजगी,फोटो,व्हॉल्ट,एन्क्रिप्ट,कॅप्चर,ऑफलाइन,सुरक्षित,बॅकअप,फसवणूक,faceid
+    whats_new: |-
+      SecretSnap मध्ये आपले स्वागत आहे!
+
+      • फोटो, व्हिडिओ आणि ऑडिओसाठी AES-256 स्थानिक एन्क्रिप्शन
+      • अॅपमध्ये कॅप्चर — कॅमेरा, व्हिडिओ आणि व्हॉइस मेमो
+      • Decoy Password आणि नकली व्हॉल्ट (Pro)
+      • Intrusion alerts आणि emergency lock
+      • एन्क्रिप्टेड बॅकअप आणि पुनर्स्थापना (Pro)
+      • SecretSnap Pro सबस्क्रिप्शन
+    screenshot_captions:
+    - headline: तुमचा खाजगी व्हॉल्ट
+      subline: डिव्हाइसवर एन्क्रिप्ट. क्लाउडमध्ये कधीच नाही.
+    - headline: कॅप्चर आणि व्यवस्थित
+      subline: अॅपमध्ये फोटो, व्हिडिओ आणि व्हॉइस मेमो
+    - headline: घुसकाव अलर्ट
+      subline: चुकीचा पासवर्ड? लॉग करा — फोटो काढा.
+    - headline: वेष बदल मोड
+      subline: फसवणूक पासवर्ड नकली व्हॉल्ट उघडते
+    - headline: SecretSnap Pro
+      subline: 7 दिवस मोफत · बॅकअप · संपूर्ण सुरक्षा
+    qa_notes: null
+    limits:
+      subtitle:
+        max: 30
+        current: 29
+      promotional_text:
+        max: 170
+        current: 104
+      description:
+        max: 4000
+        current: 969
+      keywords:
+        max: 100
+        current: 72
+  ml:
+    display_name: Malayalam
+    market_profile: trust_ui
+    title: SecretSnap
+    subtitle: സ്വകാര്യ എൻക്രിപ്റ്റ് വോൾട്ട്
+    promotional_text: ആപ്പിൽ ഫോട്ടോ & വീഡിയോ കാപ്ചർ — AES-256 ലോക്കൽ എൻക്രിപ്ഷൻ, ക്ലൗഡ് ഇല്ല. SecretSnap
+      Pro 7 ദിവസം സൗജന്യം.
+    description: |-
+      SecretSnap iPhone-ൽ ഫോട്ടോ, വീഡിയോ, ഓഡിയോയ്‌ക്കുള്ള സ്വകാര്യ വോൾട്ട് — ആപ്പിൽ കാപ്ചർ ചെയ്ത് പ്രാദേശികമായി എൻക്രിപ്റ്റ്. അക്കൗണ്ട് ഇല്ല, ക്ലൗഡ് ഇല്ല.
+
+      🔒 100% ഡിവൈസ് പ്രൈവസി
+      • AES-256 എൻക്രിപ്ഷൻ
+      • പൂർണ്ണ ഓഫ്‌ലൈൻ · Face ID / Touch ID
+      • സിസ്റ്റം Photos-ൽ നിന്ന് വേർതിരിച്ച്
+
+      📸 ആപ്പിൽ കാപ്ചർ
+      • ക്യാമറ, വീഡിയോ, വോയിസ് മെമോ നേരിട്ട് വോൾട്ടിൽ
+      • ആൽബം, സോർട്ടിംഗ്, ഫിൽട്ടർ
+      • കാപ്ചർ കാലാവധി — ഓട്ടോ-ഡിലീറ്റ്
+      • ആവശ്യമുള്ളപ്പോൾ എക്സ്‌പോർട്ട്
+
+      🛡 വിപുലമായ സുരക്ഷ
+      • കടന്നുകയറ്റ അലർട്ട് — തെറ്റായ പാസ്‌വേഡ് ലോഗ്, ഫ്രണ്ട് കാമറ (ഓപ്ഷണൽ)
+      • അടിയന്തര ലോക്ക് — ഫോൺ തിരിച്ച് ഉടൻ ലോക്ക്
+      • വഞ്ചന പാസ്‌വേഡ് (Pro) — വേറിട്ട നകലി വോൾട്ട്
+      • പാസ്‌വേഡ് വീണ്ടെടുക്കൽ — സുരക്ഷാ ചോദ്യം
+
+      💾 എൻക്രിപ്റ്റ് ബാക്കപ്പ് (Pro)
+
+      SecretSnap Pro: കാപ്ചർ, ബാക്കപ്പ്, വഞ്ചന പാസ്‌വേഡ്, അലർട്ടുകൾ
+
+      സൗജന്യം: വോൾട്ട് പാസ്‌വേഡ്, ബയോമെട്രിക്, പാസ്‌വേഡ് വീണ്ടെടുക്കൽ
+
+      പ്രതിവാര · പ്രതിമാസ · വാർഷിക (7 ദിവസം സൗജന്യം) · ആജീവനാന്തം
+
+      Website: https://secretsnap.lubanlock.app
+      Privacy: https://secretsnap.lubanlock.app/privacy
+      Terms: https://secretsnap.lubanlock.app/terms
+      Support: https://secretsnap.lubanlock.app/support
+    keywords: സ്വകാര്യ,ഫോട്ടോ,വോൾട്ട്,എൻക്രിപ്റ്റ്,കാപ്ചർ,ഓഫ്‌ലൈൻ,സുരക്ഷിത,ബാക്കപ്പ്,വഞ്ചന,faceid
+    whats_new: |-
+      SecretSnap-ലേക്ക് സ്വാഗതം!
+
+      • ഫോട്ടോ, വീഡിയോ, ഓഡിയോയ്‌ക്ക് AES-256 ലോക്കൽ എൻക്രിപ്ഷൻ
+      • ആപ്പിൽ കാപ്ചർ — ക്യാമറ, വീഡിയോ, വോയിസ് മെമോ
+      • Decoy Password & നകലി വോൾട്ട് (Pro)
+      • Intrusion alerts & emergency lock
+      • എൻക്രിപ്റ്റ് ബാക്കപ്പ് & റിസ്റ്റോർ (Pro)
+      • SecretSnap Pro സബ്‌സ്‌ക്രിപ്ഷനുകൾ
+    screenshot_captions:
+    - headline: നിങ്ങളുടെ സ്വകാര്യ വോൾട്ട്
+      subline: ഡിവൈസിൽ എൻക്രിപ്റ്റ്. ക്ലൗഡിൽ ഒരിക്കലും.
+    - headline: കാപ്ചർ & ക്രമീകരണം
+      subline: ആപ്പിൽ ഫോട്ടോ, വീഡിയോ, വോയിസ് മെമോ
+    - headline: കടന്നുകയറ്റ അലർട്ട്
+      subline: തെറ്റായ പാസ്‌വേഡ്? ലോഗ് — ഫോട്ടോ എടുക്കൂ.
+    - headline: മറയ്ക്കൽ മോഡ്
+      subline: വഞ്ചന പാസ്‌വേഡ് നകലി വോൾട്ട് തുറക്കുന്നു
+    - headline: SecretSnap Pro
+      subline: 7 ദിവസം സൗജന്യം · ബാക്കപ്പ് · പൂർണ സുരക്ഷ
+    qa_notes: null
+    limits:
+      subtitle:
+        max: 30
+        current: 29
+      promotional_text:
+        max: 170
+        current: 103
+      description:
+        max: 4000
+        current: 1060
+      keywords:
+        max: 100
+        current: 83
+  ta:
+    display_name: Tamil
+    market_profile: trust_ui
+    title: SecretSnap
+    subtitle: தனியார் குறியாக்க பெட்டகம்
+    promotional_text: ஆப்பில் புகைப்படம் & வீடியோ பிடிக்கவும் — AES-256 உள்ளூர் குறியாக்கம், க்ளவுட் இல்லை.
+      SecretSnap Pro 7 நாள் இலவசம்.
+    description: |-
+      SecretSnap iPhone-ல் புகைப்படம், வீடியோ, ஆடியோவுக்கான தனியார் பெட்டகம் — ஆப்பில் பிடித்து உள்ளூரில் குறியாக்கம். கணக்கு இல்லை, க்ளவுட் இல்லை.
+
+      🔒 100% சாதனத்தில் தனியுரிமை
+      • AES-256 குறியாக்கம்
+      • முழு ஆஃப்லைன் · Face ID / Touch ID
+      • சிஸ்டம் Photos-லிருந்து தனி
+
+      📸 ஆப்பில் பிடிப்பு
+      • கேமரா, வீடியோ, குரல் மெமோ நேரடி பெட்டகம்
+      • ஆல்பம், வரிசை, வடிகட்டி
+      • பிடிப்பு காலாவதி — தானாக நீக்கம்
+      • தேவையானபோது ஏற்றுமதி
+
+      🛡 மேம்பட்ட பாதுகாப்பு
+      • ஊடுருவல் எச்சரிக்கை — தவறான கடவுச்சொல் பதிவு, முன் கேமரா (விருப்பம்)
+      • அவசர பூட்டு — தொலைபேசி தலைகீழாக பூட்டு
+      • மயக்க கடவுச்சொல் (Pro) — தனி போலி பெட்டகம்
+      • கடவுச்சொல் மீட்பு — பாதுகாப்பு கேள்வி
+
+      💾 குறியாக்க பேக்அப் (Pro)
+
+      SecretSnap Pro: பிடிப்பு, பேக்அப், மயக்க கடவுச்சொல், எச்சரிக்கைகள்
+
+      இலவசம்: பெட்டக கடவுச்சொல், Face ID / Touch ID, கடவுச்சொல் மீட்பு
+
+      வார · மாத · ஆண்டு (7 நாள் இலவசம்) · வாழ்நாள்
+
+      Website: https://secretsnap.lubanlock.app
+      Privacy: https://secretsnap.lubanlock.app/privacy
+      Terms: https://secretsnap.lubanlock.app/terms
+      Support: https://secretsnap.lubanlock.app/support
+    keywords: தனியார்,புகைப்படம்,பெட்டகம்,குறியாக்கம்,பிடிப்பு,ஆஃப்லைன்,பாதுகாப்பு,பேக்அப்,மயக்கம்,faceid
+    whats_new: |-
+      SecretSnap-க்கு வரவேற்கிறோம்!
+
+      • புகைப்படம், வீடியோ & ஆடியோவுக்கு AES-256 உள்ளூர் குறியாக்கம்
+      • ஆப்பில் பிடிப்பு — கேமரா, வீடியோ & குரல் மெமோ
+      • Decoy Password & போலி பெட்டகம் (Pro)
+      • Intrusion alerts & emergency lock
+      • குறியாக்க பேக்அப் & மீட்டமைப்பு (Pro)
+      • SecretSnap Pro சந்தாக்கள்
+    screenshot_captions:
+    - headline: உங்கள் தனியார் பெட்டகம்
+      subline: சாதனத்தில் குறியாக்கம். க்ளவுடில் இல்லை.
+    - headline: பிடித்து ஒழுங்குபடுத்துங்கள்
+      subline: ஆப்பில் புகைப்படம், வீடியோ & குரல் மெமோ
+    - headline: ஊடுருவல் எச்சரிக்கை
+      subline: தவறான கடவுச்சொல்? பதிவு — புகைப்படம்.
+    - headline: மறைவு முறை
+      subline: மயக்க கடவுச்சொல் போலி பெட்டகம் திறக்கும்
+    - headline: SecretSnap Pro
+      subline: 7 நாள் இலவசம் · பேக்அப் · முழு பாதுகாப்பு
+    qa_notes: null
+    limits:
+      subtitle:
+        max: 30
+        current: 26
+      promotional_text:
+        max: 170
+        current: 115
+      description:
+        max: 4000
+        current: 1022
+      keywords:
+        max: 100
+        current: 91
+  te:
+    display_name: Telugu
+    market_profile: trust_ui
+    title: SecretSnap
+    subtitle: ప్రైవేట్ ఎన్‌క్రిప్ట్ వాల్ట్
+    promotional_text: యాప్‌లో ఫోటో & వీడియో క్యాప్చర్ — AES-256 లోకల్ ఎన్‌క్రిప్షన్, క్లౌడ్ లేదు. SecretSnap
+      Pro 7 రోజులు ఉచితం.
+    description: |-
+      SecretSnap iPhone కోసం ప్రైవేట్ వాల్ట్ — ఫోటో, వీడియో, ఆడియో యాప్‌లో క్యాప్చర్ చేసి లోకల్‌గా ఎన్‌క్రిప్ట్. అకౌంట్ లేదు, క్లౌడ్ లేదు.
+
+      🔒 100% డివైస్‌లో గోప్యత
+      • AES-256 ఎన్‌క్రిప్షన్
+      • పూర్తి ఆఫ్‌లైన్ · Face ID / Touch ID
+      • సిస్టమ్ Photos నుండి వేరు
+
+      📸 యాప్‌లో క్యాప్చర్
+      • కెమెరా, వీడియో, వాయిస్ మెమో నేరుగా వాల్ట్‌లో
+      • ఆల్బమ్, సార్టింగ్, ఫిల్టర్
+      • క్యాప్చర్ వ్యవధి — ఆటో-డిలీట్
+      • అవసరమైనప్పుడు ఎగుమతి
+
+      🛡 అధునాతన భద్రత
+      • చొరబాటు హెచ్చరిక — తప్పు పాస్‌వర్డ్ లాగ్, ముందు కెమెరా (ఐచ్ఛికం)
+      • అత్యవసర లాక్ — ఫోన్ తిప్పి వెంటనే లాక్
+      • మోస పాస్‌వర్డ్ (Pro) — వేరైన నకిలీ వాల్ట్
+      • పాస్‌వర్డ్ పునరుద్ధరణ — భద్రతా ప్రశ్న
+
+      💾 ఎన్‌క్రిప్ట్ బ్యాకప్ (Pro)
+
+      SecretSnap Pro: క్యాప్చర్, బ్యాకప్, మోస పాస్‌వర్డ్, హెచ్చరికలు
+
+      ఉచితం: వాల్ట్ పాస్‌వర్డ్, బయోమెట్రిక్, పాస్‌వర్డ్ పునరుద్ధరణ
+
+      వార · నెల · సంవత్సర (7 రోజులు ఉచితం) · జీవితకాల
+
+      Website: https://secretsnap.lubanlock.app
+      Privacy: https://secretsnap.lubanlock.app/privacy
+      Terms: https://secretsnap.lubanlock.app/terms
+      Support: https://secretsnap.lubanlock.app/support
+    keywords: ప్రైవేట్,ఫోటో,వాల్ట్,ఎన్‌క్రిప్ట్,క్యాప్చర్,ఆఫ్‌లైన్,సురక్షిత,బ్యాకప్,మోసం,faceid
+    whats_new: |-
+      SecretSnapకు స్వాగతం!
+
+      • ఫోటో, వీడియో & ఆడియోకు AES-256 లోకల్ ఎన్‌క్రిప్షన్
+      • యాప్‌లో క్యాప్చర్ — కెమెరా, వీడియో & వాయిస్ మెమో
+      • Decoy Password & నకిలీ వాల్ట్ (Pro)
+      • Intrusion alerts & emergency lock
+      • ఎన్‌క్రిప్ట్ బ్యాకప్ & రిస్టోర్ (Pro)
+      • SecretSnap Pro సబ్‌స్క్రిప్షన్‌లు
+    screenshot_captions:
+    - headline: మీ ప్రైవేట్ వాల్ట్
+      subline: డివైస్‌లో ఎన్‌క్రిప్ట్. క్లౌడ్‌లో ఎప్పుడూ కాదు.
+    - headline: క్యాప్చర్ & అమరిక
+      subline: యాప్‌లో ఫోటో, వీడియో & వాయిస్ మెమో
+    - headline: చొరబాటు హెచ్చరిక
+      subline: తప్పు పాస్‌వర్డ్? లాగ్ — ఫోటో తీయండి.
+    - headline: మారువేషం మోడ్
+      subline: మోస పాస్‌వర్డ్ నకిలీ వాల్ట్ తెరుస్తుంది
+    - headline: SecretSnap Pro
+      subline: 7 రోజులు ఉచితం · బ్యాకప్ · పూర్తి భద్రత
+    qa_notes: null
+    limits:
+      subtitle:
+        max: 30
+        current: 28
+      promotional_text:
+        max: 170
+        current: 106
+      description:
+        max: 4000
+        current: 1003
+      keywords:
+        max: 100
+        current: 81
+  kn:
+    display_name: Kannada
+    market_profile: trust_ui
+    title: SecretSnap
+    subtitle: ಖಾಸಗಿ ಎನ್‌ಕ್ರಿಪ್ಟ್ ಫೋಟೋ ವಾಲ್ಟ್
+    promotional_text: ಆ್ಯಪ್‌ನಲ್ಲಿ ಫೋಟೋ ಮತ್ತು ವೀಡಿಯೋ ಕ್ಯಾಪ್ಚರ್ — AES-256 ಸ್ಥಳೀಯ ಎನ್‌ಕ್ರಿಪ್ಷನ್, ಕ್ಲೌಡ್ ಇಲ್ಲ.
+      SecretSnap Pro 7 ದಿನಗಳು ಉಚಿತ.
+    description: |-
+      SecretSnap iPhone ಗಾಗಿ ಖಾಸಗಿ ವಾಲ್ಟ್ — ಫೋಟೋ, ವೀಡಿಯೋ, ಆಡಿಯೋ ಆ್ಯಪ್‌ನಲ್ಲಿ ಕ್ಯಾಪ್ಚರ್ ಮಾಡಿ ಸ್ಥಳೀಯವಾಗಿ ಎನ್‌ಕ್ರಿಪ್ಟ್. ಖಾತೆ ಇಲ್ಲ, ಕ್ಲೌಡ್ ಇಲ್ಲ.
+
+      🔒 100% ಸಾಧನದಲ್ಲಿ ಗೌಪ್ಯತೆ
+      • AES-256 ಎನ್‌ಕ್ರಿಪ್ಷನ್
+      • ಸಂಪೂರ್ಣ ಆಫ್‌ಲೈನ್ · Face ID / Touch ID
+      • ಸಿಸ್ಟಮ್ Photos ನಿಂದ ಪ್ರತ್ಯೇಕ
+
+      📸 ಆ್ಯಪ್‌ನಲ್ಲಿ ಕ್ಯಾಪ್ಚರ್
+      • ಕ್ಯಾಮರಾ, ವೀಡಿಯೋ, ವಾಯ್ಸ್ ಮೆಮೊ ನೇರವಾಗಿ ವಾಲ್ಟ್‌ಗೆ
+      • ಆಲ್ಬಮ್, ಸಾರ್ಟಿಂಗ್, ಫಿಲ್ಟರ್
+      • ಕ್ಯಾಪ್ಚರ್ ಅವಧಿ — ಆಟೋ-ಡಿಲೀಟ್
+      • ಅಗತ್ಯವಿದ್ದಾಗ ಎಕ್ಸ್‌ಪೋರ್ಟ್
+
+      🛡 ಸುಧಾರಿತ ಭದ್ರತೆ
+      • ನುಗ್ಗುವಿಕೆ ಎಚ್ಚರಿಕೆ — ತಪ್ಪು ಪಾಸ್‌ವರ್ಡ್ ಲಾಗ್, ಮುಂಭಾಗ ಕ್ಯಾಮರಾ (ಐಚ್ಛಿಕ)
+      • ತುರ್ತು ಲಾಕ್ — ಫೋನ್ ತಿರುಗಿಸಿ ತಕ್ಷಣ ಲಾಕ್
+      • ಮೋಸ ಪಾಸ್‌ವರ್ಡ್ (Pro) — ಪ್ರತ್ಯೇಕ ನಕಲಿ ವಾಲ್ಟ್
+      • ಪಾಸ್‌ವರ್ಡ್ ಮರುಪಡೆಯುವಿಕೆ — ಭದ್ರತಾ ಪ್ರಶ್ನೆ
+
+      💾 ಎನ್‌ಕ್ರಿಪ್ಟ್ ಬ್ಯಾಕಪ್ (Pro)
+
+      SecretSnap Pro: ಕ್ಯಾಪ್ಚರ್, ಬ್ಯಾಕಪ್, ಮೋಸ ಪಾಸ್‌ವರ್ಡ್, ಎಚ್ಚರಿಕೆಗಳು
+
+      ಉಚಿತ: ವಾಲ್ಟ್ ಪಾಸ್‌ವರ್ಡ್, ಬಯೋಮೆಟ್ರಿಕ್, ಪಾಸ್‌ವರ್ಡ್ ಮರುಪಡೆಯುವಿಕೆ
+
+      ವಾರ · ತಿಂಗಳ · ವಾರ್ಷಿಕ (7 ದಿನಗಳು ಉಚಿತ) · ಜೀವಿತಾವಧಿ
+
+      Website: https://secretsnap.lubanlock.app
+      Privacy: https://secretsnap.lubanlock.app/privacy
+      Terms: https://secretsnap.lubanlock.app/terms
+      Support: https://secretsnap.lubanlock.app/support
+    keywords: ಖಾಸಗಿ,ಫೋಟೋ,ವಾಲ್ಟ್,ಎನ್‌ಕ್ರಿಪ್ಟ್,ಕ್ಯಾಪ್ಚರ್,ಆಫ್‌ಲೈನ್,ಸುರಕ್ಷಿತ,ಬ್ಯಾಕಪ್,ಮೋಸ,faceid
+    whats_new: |-
+      SecretSnap ಗೆ ಸ್ವಾಗತ!
+
+      • ಫೋಟೋ, ವೀಡಿಯೋ & ಆಡಿಯೋಗೆ AES-256 ಸ್ಥಳೀಯ ಎನ್‌ಕ್ರಿಪ್ಷನ್
+      • ಆ್ಯಪ್‌ನಲ್ಲಿ ಕ್ಯಾಪ್ಚರ್ — ಕ್ಯಾಮರಾ, ವೀಡಿಯೋ & ವಾಯ್ಸ್ ಮೆಮೊ
+      • Decoy Password & ನಕಲಿ ವಾಲ್ಟ್ (Pro)
+      • Intrusion alerts & emergency lock
+      • ಎನ್‌ಕ್ರಿಪ್ಟ್ ಬ್ಯಾಕಪ್ & ರಿಸ್ಟೋರ್ (Pro)
+      • SecretSnap Pro ಚಂದಾದಾರಿಕೆಗಳು
+    screenshot_captions:
+    - headline: ನಿಮ್ಮ ಖಾಸಗಿ ವಾಲ್ಟ್
+      subline: ಸಾಧನದಲ್ಲಿ ಎನ್‌ಕ್ರಿಪ್ಟ್. ಕ್ಲೌಡ್‌ನಲ್ಲಿ ಎಂದಿಗೂ.
+    - headline: ಕ್ಯಾಪ್ಚರ್ & ಆಯೋಜನೆ
+      subline: ಆ್ಯಪ್‌ನಲ್ಲಿ ಫೋಟೋ, ವೀಡಿಯೋ & ವಾಯ್ಸ್ ಮೆಮೊ
+    - headline: ನುಗ್ಗುವಿಕೆ ಎಚ್ಚರಿಕೆ
+      subline: ತಪ್ಪು ಪಾಸ್‌ವರ್ಡ್? ಲಾಗ್ — ಫೋಟೋ.
+    - headline: ಮರೆಮಾಡುವ ಮೋಡ್
+      subline: ಮೋಸ ಪಾಸ್‌ವರ್ಡ್ ನಕಲಿ ವಾಲ್ಟ್ ತೆರೆಯುತ್ತದೆ
+    - headline: SecretSnap Pro
+      subline: 7 ದಿನಗಳು ಉಚಿತ · ಬ್ಯಾಕಪ್ · ಸಂಪೂರ್ಣ ಭದ್ರತೆ
+    qa_notes: null
+    limits:
+      subtitle:
+        max: 30
+        current: 30
+      promotional_text:
+        max: 170
+        current: 114
+      description:
+        max: 4000
+        current: 1032
+      keywords:
+        max: 100
+        current: 77
+  gu:
+    display_name: Gujarati
+    market_profile: trust_ui
+    title: SecretSnap
+    subtitle: ખાનગી એન્ક્રિપ્ટ ફોટો વૉલ્ટ
+    promotional_text: એપમાં ફોટો અને વીડિયો કેપ્ચર — AES-256 લોકલ એન્ક્રિપ્શન, ક્લાઉડ નહીં. SecretSnap
+      Pro 7 દિવસ મફત.
+    description: |-
+      SecretSnap iPhone માટે ખાનગી વૉલ્ટ — ફોટો, વીડિયો અને ઑડિયો એપમાં કેપ્ચર કરીને લોકલ એન્ક્રિપ્ટ. એકાઉન્ટ નહીં, ક્લાઉડ નહીં.
+
+      🔒 100% ડિવાઇસ પર ગોપનીયતા
+      • AES-256 એન્ક્રિપ્શન
+      • સંપૂર્ણ ઑફલાઇન · Face ID / Touch ID
+      • સિસ્ટમ Photos થી અલગ
+
+      📸 એપમાં કેપ્ચર
+      • કેમેરા, વીડિયો અને વૉઇસ મેમો સીધા વૉલ્ટમાં
+      • આલ્બમ, સૉર્ટિંગ, ફિલ્ટર
+      • કેપ્ચર વૈધતા — ઑટો-ડિલીટ
+      • જરૂર પડે ત્યારે એક્સપોર્ટ
+
+      🛡 અદ્યતન સુરક્ષા
+      • ઘુસણખોરી ચેતવણી — ખોટો પાસવર્ડ લોગ, ફ્રન્ટ કેમેરા (વૈકલ્પિક)
+      • કટોકટી લૉક — ફોન ઊંધો કરી તરત લૉક
+      • ધોકાદાયી પાસવર્ડ (Pro) — અલગ નકલી વૉલ્ટ
+      • પાસવર્ડ પુનઃપ્રાપ્તિ — સુરક્ષા પ્રશ્ન
+
+      💾 એન્ક્રિપ્ટ બેકઅપ (Pro)
+
+      SecretSnap Pro: કેપ્ચર, બેકઅપ, ધોકાદાયી પાસવર્ડ, ચેતવણીઓ
+
+      મફત: વૉલ્ટ પાસવર્ડ, બાયોમેટ્રિક, પાસવર્ડ પુનઃપ્રાપ્તિ
+
+      સાપ્તાહિક · માસિક · વાર્ષિક (7 દિવસ મફત) · આજીવન
+
+      Website: https://secretsnap.lubanlock.app
+      Privacy: https://secretsnap.lubanlock.app/privacy
+      Terms: https://secretsnap.lubanlock.app/terms
+      Support: https://secretsnap.lubanlock.app/support
+    keywords: ખાનગી,ફોટો,વૉલ્ટ,એન્ક્રિપ્ટ,કેપ્ચર,ઑફલાઇન,સુરક્ષિત,બેકઅપ,ધોકો,faceid
+    whats_new: |-
+      SecretSnap માં આપનું સ્વાગત છે!
+
+      • ફોટો, વીડિયો અને ઑડિયો માટે AES-256 લોકલ એન્ક્રિપ્શન
+      • એપમાં કેપ્ચર — કેમેરા, વીડિયો અને વૉઇસ મેમો
+      • Decoy Password અને નકલી વૉલ્ટ (Pro)
+      • Intrusion alerts અને emergency lock
+      • એન્ક્રિપ્ટ બેકઅપ અને રિસ્ટોર (Pro)
+      • SecretSnap Pro સબ્સ્ક્રિપ્શન
+    screenshot_captions:
+    - headline: તમારું ખાનગી વૉલ્ટ
+      subline: ડિવાઇસ પર એન્ક્રિપ્ટ. ક્લાઉડમાં ક્યારેય નહીં.
+    - headline: કેપ્ચર અને ગોઠવો
+      subline: એપમાં ફોટો, વીડિયો અને વૉઇસ મેમો
+    - headline: ઘુસણખોરી ચેતવણી
+      subline: ખોટો પાસવર્ડ? લોગ — ફોટો લો.
+    - headline: છદ્મ મોડ
+      subline: ધોકાદાયી પાસવર્ડ નકલી વૉલ્ટ ખોલે છે
+    - headline: SecretSnap Pro
+      subline: 7 દિવસ મફત · બેકઅપ · સંપૂર્ણ સુરક્ષા
+    qa_notes: null
+    limits:
+      subtitle:
+        max: 30
+        current: 27
+      promotional_text:
+        max: 170
+        current: 96
+      description:
+        max: 4000
+        current: 951
+      keywords:
+        max: 100
+        current: 68
+  or:
+    display_name: Odia
+    market_profile: trust_ui
+    title: SecretSnap
+    subtitle: ବ୍ୟକ୍ତିଗତ ଏନକ୍ରିପ୍ଟ ଭଲ୍ଟ
+    promotional_text: ଆପ୍‌ରେ ଫଟୋ ଓ ଭିଡିଓ କ୍ୟାପଚର — AES-256 ସ୍ଥାନୀୟ ଏନକ୍ରିପ୍ସନ, କ୍ଲାଉଡ୍ ନାହିଁ। SecretSnap
+      Pro 7 ଦିନ ମାଗଣା।
+    description: |-
+      SecretSnap iPhone ପାଇଁ ବ୍ୟକ୍ତିଗତ ଭଲ୍ଟ — ଫଟୋ, ଭିଡିଓ, ଅଡିଓ ଆପ୍‌ରେ କ୍ୟାପଚର କରି ସ୍ଥାନୀୟ ଏନକ୍ରିପ୍ଟ। ଆକାଉଣ୍ଟ ନାହିଁ, କ୍ଲାଉଡ୍ ନାହିଁ।
+
+      🔒 100% ଡିଭାଇସ୍‌ରେ ଗୋପନୀୟତା
+      • AES-256 ଏନକ୍ରିପ୍ସନ
+      • ସମ୍ପୂର୍ଣ୍ଣ ଅଫଲାଇନ · Face ID / Touch ID
+      • ସିଷ୍ଟମ Photos ଠାରୁ ଅଲଗା
+
+      📸 ଆପ୍‌ରେ କ୍ୟାପଚର
+      • କ୍ୟାମେରା, ଭିଡିଓ, ଭଏସ୍ ମେମୋ ସିଧା ଭଲ୍ଟରେ
+      • ଆଲବମ, ସର୍ଟିଂ, ଫିଲ୍ଟର
+      • କ୍ୟାପଚର ମেয়াদ — ଅଟୋ-ଡିଲିଟ୍
+      • ଆବଶ୍ୟକ ହେଲେ ଏକ୍ସପୋର୍ଟ
+
+      🛡 ଉନ୍ନତ ସୁରକ୍ଷା
+      • ଅନୁପ୍ରବେଶ ସତର୍କତା — ଭୁଲ ପାସୱାର୍ଡ ଲଗ୍, ସାମ୍ନା କ୍ୟାମେରା (ବିକଳ୍ପ)
+      • ଜରୁରୀ ଲକ୍ — ଫୋନ୍ ଉଲଟାଇ ତୁରନ୍ତ ଲକ୍
+      • ପ୍ରତାରଣା ପାସୱାର୍ଡ (Pro) — ଅଲଗା ନକଲି ଭଲ୍ଟ
+      • ପାସୱାର୍ଡ ପୁନରୁଦ୍ଧାର — ସୁରକ୍ଷା ପ୍ରଶ୍ନ
+
+      💾 ଏନକ୍ରିପ୍ଟ ବ୍ୟାକଅପ୍ (Pro)
+
+      SecretSnap Pro: କ୍ୟାପଚର, ବ୍ୟାକଅପ୍, ପ୍ରତାରଣା ପାସୱାର୍ଡ, ସତର୍କତା
+
+      ମାଗଣା: ଭଲ୍ଟ ପାସୱାର୍ଡ, ବାୟୋମେଟ୍ରିକ୍, ପାସୱାର୍ଡ ପୁନରୁଦ୍ଧାର
+
+      ସାପ୍ତାହିକ · ମାସିକ · ବାର୍ଷିକ (7 ଦିନ ମାଗଣା) · ଆଜୀବନ
+
+      Website: https://secretsnap.lubanlock.app
+      Privacy: https://secretsnap.lubanlock.app/privacy
+      Terms: https://secretsnap.lubanlock.app/terms
+      Support: https://secretsnap.lubanlock.app/support
+    keywords: ବ୍ୟକ୍ତିଗତ,ଫଟୋ,ଭଲ୍ଟ,ଏନକ୍ରିପ୍ଟ,କ୍ୟାପଚର,ଅଫଲାଇନ,ସୁରକ୍ଷିତ,ବ୍ୟାକଅପ୍,ପ୍ରତାରଣା,faceid
+    whats_new: |-
+      SecretSnap କୁ ସ୍ୱାଗତ!
+
+      • ଫଟୋ, ଭିଡିଓ ଓ ଅଡିଓ ପାଇଁ AES-256 ସ୍ଥାନୀୟ ଏନକ୍ରିପ୍ସନ
+      • ଆପ୍‌ରେ କ୍ୟାପଚର — କ୍ୟାମେରା, ଭିଡିଓ ଓ ଭଏସ୍ ମେମୋ
+      • Decoy Password ଓ ନକଲି ଭଲ୍ଟ (Pro)
+      • Intrusion alerts ଓ emergency lock
+      • ଏନକ୍ରିପ୍ଟ ବ୍ୟାକଅପ୍ ଓ ପୁନରୁଦ୍ଧାର (Pro)
+      • SecretSnap Pro ସବସ୍କ୍ରିପ୍ସନ
+    screenshot_captions:
+    - headline: ଆପଣଙ୍କ ବ୍ୟକ୍ତିଗତ ଭଲ୍ଟ
+      subline: ଡିଭାଇସ୍‌ରେ ଏନକ୍ରିପ୍ଟ। କ୍ଲାଉଡ୍‌ରେ କେବେ ନୁହେଁ।
+    - headline: କ୍ୟାପଚର ଓ ସଜାନ୍ତୁ
+      subline: ଆପ୍‌ରେ ଫଟୋ, ଭିଡିଓ ଓ ଭଏସ୍ ମେମୋ
+    - headline: ଅନୁପ୍ରବେଶ ସତର୍କତା
+      subline: ଭୁଲ ପାସୱାର୍ଡ? ଲଗ୍ — ଫଟୋ ନିଅନ୍ତୁ।
+    - headline: ଛଦ୍ମ ମୋଡ୍
+      subline: ପ୍ରତାରଣା ପାସୱାର୍ଡ ନକଲି ଭଲ୍ଟ ଖୋଲେ
+    - headline: SecretSnap Pro
+      subline: 7 ଦିନ ମାଗଣା · ବ୍ୟାକଅପ୍ · ସମ୍ପୂର୍ଣ୍ଣ ସୁରକ୍ଷା
+    qa_notes: null
+    limits:
+      subtitle:
+        max: 30
+        current: 24
+      promotional_text:
+        max: 170
+        current: 99
+      description:
+        max: 4000
+        current: 964
+      keywords:
+        max: 100
+        current: 77
+  pl:
+    display_name: Polish
+    market_profile: compliance_crypto
+    title: SecretSnap
+    subtitle: Prywatny szyfrowany sejf
+    promotional_text: Rób zdjęcia i filmy w aplikacji — AES-256 lokalnie, bez chmury. Wypróbuj SecretSnap
+      Pro przez 7 dni za darmo.
+    description: |-
+      SecretSnap to prywatny sejf na zdjęcia, filmy i audio — nagrywane w aplikacji i szyfrowane lokalnie na iPhone. Bez konta, bez chmury.
+
+      🔒 PRYWATNOŚĆ NA URZĄDZENIU
+      • Szyfrowanie AES-256
+      • W pełni offline · Face ID / Touch ID
+      • Oddzielnie od systemowych Zdjęć
+
+      📸 NAGRYWANIE W APLIKACJI
+      • Aparat, wideo i notatki głosowe prosto do sejfu
+      • Albumy, sortowanie, filtry
+      • Ważność nagrania z auto-usuwaniem
+      • Eksport tylko gdy chcesz
+
+      🛡 BEZPIECZEŃSTWO
+      • Alert włamania · Blokada awaryjna
+      • Hasło-przynęta (Pro) · Odzyskiwanie hasła
+
+      💾 Szyfrowana kopia (Pro)
+
+      SecretSnap Pro: nagrywanie, backup, przynęta, alerty
+
+      Bezpłatnie: hasło sejfu, biometria, odzyskiwanie
+
+      Tygodniowy · Miesięczny · Roczny (7 dni gratis) · Dożywotni
+
+      Website: https://secretsnap.lubanlock.app
+      Privacy: https://secretsnap.lubanlock.app/privacy
+      Terms: https://secretsnap.lubanlock.app/terms
+      Support: https://secretsnap.lubanlock.app/support
+    keywords: prywatny,zdjęcie,sejf,szyfrowanie,nagrywanie,offline,bezpieczny,backup,przynęta,faceid
+    whats_new: |-
+      Witamy w SecretSnap!
+
+      • Lokalne szyfrowanie AES-256 dla zdjęć, filmów i audio
+      • Nagrywanie w aplikacji — aparat, wideo i notatki głosowe
+      • Hasło-przynęta i fałszywy sejf (Pro)
+      • Alerty włamania i blokada awaryjna
+      • Szyfrowana kopia i przywracanie (Pro)
+      • Subskrypcje SecretSnap Pro
+    screenshot_captions:
+    - headline: Twój prywatny sejf
+      subline: Szyfrowane na urządzeniu. Nigdy w chmurze.
+    - headline: Nagrywaj i organizuj
+      subline: Zdjęcia, wideo i notatki głosowe w aplikacji
+    - headline: Alerty włamania
+      subline: Złe hasło? Logujemy — i robimy zdjęcie.
+    - headline: Tryb kamuflażu
+      subline: Hasło-przynęta otwiera fałszywy sejf
+    - headline: SecretSnap Pro
+      subline: 7 dni gratis · Backup · Pełne bezpieczeństwo
+    qa_notes: null
+    limits:
+      subtitle:
+        max: 30
+        current: 24
+      promotional_text:
+        max: 170
+        current: 109
+      description:
+        max: 4000
+        current: 902
+      keywords:
+        max: 100
+        current: 86
+  nl:
+    display_name: Dutch
+    market_profile: compliance_crypto
+    title: SecretSnap
+    subtitle: Privé versleutelde fotokluis
+    promotional_text: Maak foto's en video's in de app — AES-256 lokaal, geen cloud. Probeer SecretSnap
+      Pro 7 dagen gratis.
+    description: |-
+      SecretSnap is een privékluis voor foto's, video's en audio — vastgelegd in de app en lokaal versleuteld op je iPhone. Geen account, geen cloud.
+
+      🔒 100% LOKAAL
+      • AES-256-versleuteling
+      • Volledig offline · Face ID / Touch ID
+      • Gescheiden van systeem Foto's
+
+      📸 VASTLEGGEN IN DE APP
+      • Camera, video en spraakmemo's direct in de kluis
+      • Albums, sorteren, filters
+      • Vastleggeldheid met auto-verwijderen
+      • Exporteren wanneer jij wilt
+
+      🛡 BEVEILIGING
+      • Inbraakalarm · Noodvergrendeling
+      • Lokwachtwoord (Pro) · Wachtwoordherstel
+
+      💾 Versleutelde backup (Pro)
+
+      SecretSnap Pro: vastleggen, backup, lok, alarmen
+
+      Gratis: kluiswachtwoord, biometrie, herstel
+
+      Wekelijks · Maandelijks · Jaarlijks (7 dagen gratis) · Levenslang
+
+      Website: https://secretsnap.lubanlock.app
+      Privacy: https://secretsnap.lubanlock.app/privacy
+      Terms: https://secretsnap.lubanlock.app/terms
+      Support: https://secretsnap.lubanlock.app/support
+    keywords: privé,foto,kluis,versleutelen,vastleggen,offline,veilig,backup,lok,faceid
+    whats_new: |-
+      Welkom bij SecretSnap!
+
+      • AES-256 lokale versleuteling voor foto's, video's en audio
+      • Vastleggen in de app — camera, video en spraakmemo's
+      • Lokwachtwoord en nepkist (Pro)
+      • Inbraakalarmen en noodvergrendeling
+      • Versleutelde backup en herstel (Pro)
+      • SecretSnap Pro-abonnementen
+    screenshot_captions:
+    - headline: Jouw privékluis
+      subline: Versleuteld op je apparaat. Nooit in de cloud.
+    - headline: Vastleggen & ordenen
+      subline: Foto's, video en spraakmemo's in de app
+    - headline: Inbraakalarmen
+      subline: Verkeerd wachtwoord? Loggen — en foto maken.
+    - headline: Vermommodus
+      subline: Lokwachtwoord opent nepkist
+    - headline: SecretSnap Pro
+      subline: 7 dagen gratis · Backup · Volledige beveiliging
+    qa_notes: null
+    limits:
+      subtitle:
+        max: 30
+        current: 28
+      promotional_text:
+        max: 170
+        current: 101
+      description:
+        max: 4000
+        current: 898
+      keywords:
+        max: 100
+        current: 73
+  cs:
+    display_name: Czech
+    market_profile: compliance_crypto
+    title: SecretSnap
+    subtitle: Soukromý šifrovaný trezor
+    promotional_text: Fotky a videa přímo v aplikaci — AES-256 lokálně, bez cloudu. SecretSnap Pro 7 dní
+      zdarma.
+    description: |-
+      SecretSnap je soukromý trezor pro fotky, videa a audio — pořízené v aplikaci a lokálně šifrované na iPhonu. Bez účtu, bez cloudu.
+
+      🔒 SOUKROMÍ NA ZAŘÍZENÍ
+      • Šifrování AES-256
+      • Plně offline · Face ID / Touch ID
+      • Odděleno od systémových Fotek
+
+      📸 ZÁZNAM V APLIKACI
+      • Fotoaparát, video a hlasové poznámky přímo do trezoru
+      • Alba, řazení, filtry
+      • Platnost záznamu s automatickým smazáním
+      • Export pouze když chcete
+
+      🛡 BEZPEČNOST
+      • Upozornění na vniknutí · Nouzové uzamčení
+      • Návnadové heslo (Pro) · Obnova hesla
+
+      💾 Šifrovaná záloha (Pro)
+
+      SecretSnap Pro: záznam, záloha, návnada, upozornění
+
+      Zdarma: heslo trezoru, biometrie, obnova
+
+      Týdenní · Měsíční · Roční (7 dní zdarma) · Doživotní
+
+      Website: https://secretsnap.lubanlock.app
+      Privacy: https://secretsnap.lubanlock.app/privacy
+      Terms: https://secretsnap.lubanlock.app/terms
+      Support: https://secretsnap.lubanlock.app/support
+    keywords: soukromý,foto,trezor,šifrování,záznam,offline,bezpečný,záloha,návnada,faceid
+    whats_new: |-
+      Vítejte v SecretSnap!
+
+      • Lokální šifrování AES-256 pro fotky, videa a audio
+      • Záznam v aplikaci — fotoaparát, video a hlasové poznámky
+      • Návnadové heslo a falešný trezor (Pro)
+      • Upozornění na vniknutí a nouzové uzamčení
+      • Šifrovaná záloha a obnova (Pro)
+      • Předplatné SecretSnap Pro
+    screenshot_captions:
+    - headline: Váš soukromý trezor
+      subline: Šifrováno v zařízení. Nikdy v cloudu.
+    - headline: Nahrávejte a organizujte
+      subline: Fotky, video a hlasové poznámky v aplikaci
+    - headline: Upozornění na vniknutí
+      subline: Špatné heslo? Zaznamenáme — a vyfotíme.
+    - headline: Maskovací režim
+      subline: Návnadové heslo otevře falešný trezor
+    - headline: SecretSnap Pro
+      subline: 7 dní zdarma · Záloha · Plná bezpečnost
+    qa_notes: null
+    limits:
+      subtitle:
+        max: 30
+        current: 25
+      promotional_text:
+        max: 170
+        current: 90
+      description:
+        max: 4000
+        current: 872
+      keywords:
+        max: 100
+        current: 76
+  hr:
+    display_name: Croatian
+    market_profile: trust_ui
+    title: SecretSnap
+    subtitle: Privatni šifrirani trezor
+    promotional_text: Snimaj fotke i video u aplikaciji — AES-256 lokalno, bez oblaka. SecretSnap Pro
+      7 dana besplatno.
+    description: |-
+      SecretSnap je privatni trezor za fotografije, video i audio — snimljen u aplikaciji i lokalno šifriran na iPhoneu. Bez računa, bez oblaka.
+
+      🔒 PRIVATNOST NA UREĐAJU
+      • AES-256 enkripcija
+      • Potpuno offline · Face ID / Touch ID
+      • Odvojeno od sistemskih Fotografija
+
+      📸 SNIMANJE U APLIKACIJI
+      • Kamera, video i glasovne bilješke izravno u trezor
+      • Albumi, sortiranje, filtri
+      • Valjanost snimke s automatskim brisanjem
+      • Izvoz samo kad želite
+
+      🛡 SIGURNOST
+      • Upozorenje na upad · Hitno zaključavanje
+      • Mamac lozinka (Pro) · Oporavak lozinke
+
+      💾 Šifrirana sigurnosna kopija (Pro)
+
+      SecretSnap Pro: snimanje, backup, mamac, upozorenja
+
+      Besplatno: lozinka trezora, biometrija, oporavak
+
+      Tjedno · Mjesečno · Godišnje (7 dana besplatno) · Doživotno
+
+      Website: https://secretsnap.lubanlock.app
+      Privacy: https://secretsnap.lubanlock.app/privacy
+      Terms: https://secretsnap.lubanlock.app/terms
+      Support: https://secretsnap.lubanlock.app/support
+    keywords: privatno,foto,trezor,šifriranje,snimanje,offline,sigurno,backup,mamac,faceid
+    whats_new: |-
+      Dobrodošli u SecretSnap!
+
+      • Lokalno AES-256 šifriranje fotografija, videa i audiozapisa
+      • Snimanje u aplikaciji — kamera, video i glasovne bilješke
+      • Mamac lozinka i lažni trezor (Pro)
+      • Upozorenja na upad i hitno zaključavanje
+      • Šifrirana sigurnosna kopija i obnova (Pro)
+      • SecretSnap Pro pretplate
+    screenshot_captions:
+    - headline: Vaš privatni trezor
+      subline: Šifrirano na uređaju. Nikad u oblaku.
+    - headline: Snimajte i organizirajte
+      subline: Fotke, video i glasovne bilješke u aplikaciji
+    - headline: Upozorenja na upad
+      subline: Kriva lozinka? Zabilježimo — i fotografiramo.
+    - headline: Način maskiranja
+      subline: Mamac lozinka otvara lažni trezor
+    - headline: SecretSnap Pro
+      subline: 7 dana besplatno · Backup · Puna sigurnost
+    qa_notes: null
+    limits:
+      subtitle:
+        max: 30
+        current: 25
+      promotional_text:
+        max: 170
+        current: 97
+      description:
+        max: 4000
+        current: 921
+      keywords:
+        max: 100
+        current: 76
+  ro:
+    display_name: Romanian
+    market_profile: trust_ui
+    title: SecretSnap
+    subtitle: Seif privat criptat local
+    promotional_text: Capturează foto și video în aplicație — AES-256 local, fără cloud. SecretSnap Pro
+      7 zile gratuit.
+    description: |-
+      SecretSnap este un seif privat pentru foto, video și audio — capturate în aplicație și criptate local pe iPhone. Fără cont, fără cloud.
+
+      🔒 CONFIDENȚIALITATE LOCALĂ
+      • Criptare AES-256
+      • Complet offline · Face ID / Touch ID
+      • Izolat de Fotografii sistem
+
+      📸 CAPTURĂ ÎN APLICAȚIE
+      • Cameră, video și note vocale direct în seif
+      • Albume, sortare, filtre
+      • Valabilitate captură cu ștergere automată
+      • Export la cerere
+
+      🛡 SECURITATE
+      • Alertă de intruziune · Blocare de urgență
+      • Parolă momeală (Pro) · Recuperare parolă
+
+      💾 Backup criptat (Pro)
+
+      SecretSnap Pro: captură, backup, momeală, alerte
+
+      Gratuit: parolă seif, biometrie, recuperare
+
+      Săptămânal · Lunar · Anual (7 zile gratuit) · Pe viață
+
+      Website: https://secretsnap.lubanlock.app
+      Privacy: https://secretsnap.lubanlock.app/privacy
+      Terms: https://secretsnap.lubanlock.app/terms
+      Support: https://secretsnap.lubanlock.app/support
+    keywords: privat,foto,seif,criptare,captură,offline,securizat,backup,momeală,faceid
+    whats_new: |-
+      Bun venit la SecretSnap!
+
+      • Criptare AES-256 locală pentru foto, video și audio
+      • Captură în aplicație — cameră, video și note vocale
+      • Parolă momeală și seif fals (Pro)
+      • Alerte de intruziune și blocare de urgență
+      • Backup criptat și restaurare (Pro)
+      • Abonamente SecretSnap Pro
+    screenshot_captions:
+    - headline: Seiful tău privat
+      subline: Criptat pe dispozitiv. Niciodată în cloud.
+    - headline: Capturează și organizează
+      subline: Foto, video și note vocale în aplicație
+    - headline: Alerte de intruziune
+      subline: Parolă greșită? Înregistrăm — și fotografiem.
+    - headline: Mod deghizare
+      subline: Parola momeală deschide seif fals
+    - headline: SecretSnap Pro
+      subline: 7 zile gratuit · Backup · Securitate completă
+    qa_notes: null
+    limits:
+      subtitle:
+        max: 30
+        current: 25
+      promotional_text:
+        max: 170
+        current: 97
+      description:
+        max: 4000
+        current: 875
+      keywords:
+        max: 100
+        current: 73
+  sv:
+    display_name: Swedish
+    market_profile: compliance_crypto
+    title: SecretSnap
+    subtitle: Privat krypterat fotovalv
+    promotional_text: Ta foton och video i appen — AES-256 lokalt, ingen moln. Prova SecretSnap Pro gratis
+      i 7 dagar.
+    description: |-
+      SecretSnap är ett privat valv för foton, video och ljud — tagna i appen och krypterade lokalt på din iPhone. Inget konto, ingen molnlagring.
+
+      🔒 100% LOKALT
+      • AES-256-kryptering
+      • Helt offline · Face ID / Touch ID
+      • Isolerat från systemets Bilder
+
+      📸 CAPTURE I APPEN
+      • Kamera, video och röstanteckningar direkt till valvet
+      • Album, sortering, filter
+      • Giltighetstid med automatisk radering
+      • Exportera när du vill
+
+      🛡 SÄKERHET
+      • Intrångslarm · Nödlåsning
+      • Locklösenord (Pro) · Lösenordsåterställning
+
+      💾 Krypterad backup (Pro)
+
+      SecretSnap Pro: capture, backup, lock, larm
+
+      Gratis: valvlösenord, biometri, återställning
+
+      Veckovis · Månadsvis · Årsvis (7 dagar gratis) · Livstid
+
+      Website: https://secretsnap.lubanlock.app
+      Privacy: https://secretsnap.lubanlock.app/privacy
+      Terms: https://secretsnap.lubanlock.app/terms
+      Support: https://secretsnap.lubanlock.app/support
+    keywords: privat,foto,valv,kryptering,capture,offline,säker,backup,lock,faceid
+    whats_new: |-
+      Välkommen till SecretSnap!
+
+      • AES-256 lokal kryptering för foton, video och ljud
+      • Capture i appen — kamera, video och röstanteckningar
+      • Locklösenord och falskt valv (Pro)
+      • Intrångslarm och nödlåsning
+      • Krypterad backup och återställning (Pro)
+      • SecretSnap Pro-prenumerationer
+    screenshot_captions:
+    - headline: Ditt privata valv
+      subline: Krypterat på enheten. Aldrig i molnet.
+    - headline: Fånga och organisera
+      subline: Foton, video och röstanteckningar i appen
+    - headline: Intrångslarm
+      subline: Fel lösenord? Vi loggar — och tar ett foto.
+    - headline: Maskeringsläge
+      subline: Locklösenord öppnar falskt valv
+    - headline: SecretSnap Pro
+      subline: 7 dagar gratis · Backup · Full säkerhet
+    qa_notes: null
+    limits:
+      subtitle:
+        max: 30
+        current: 25
+      promotional_text:
+        max: 170
+        current: 95
+      description:
+        max: 4000
+        current: 862
+      keywords:
+        max: 100
+        current: 68
+  sk:
+    display_name: Slovak
+    market_profile: compliance_crypto
+    title: SecretSnap
+    subtitle: Súkromný šifrovaný trezor
+    promotional_text: Fotky a videá priamo v aplikácii — AES-256 lokálne, bez cloudu. SecretSnap Pro 7
+      dní zadarmo.
+    description: |-
+      SecretSnap je súkromný trezor pre fotky, videá a audio — nasnímané v aplikácii a lokálne zašifrované na iPhone. Bez účtu, bez cloudu.
+
+      🔒 SÚKROMIE NA ZARIADENÍ
+      • Šifrovanie AES-256
+      • Plne offline · Face ID / Touch ID
+      • Oddelené od systémových Fotiek
+
+      📸 ZÁZNAM V APLIKÁCII
+      • Fotoaparát, video a hlasové poznámky priamo do trezora
+      • Albumy, triedenie, filtre
+      • Platnosť záznamu s automatickým vymazaním
+      • Export len keď chcete
+
+      🛡 BEZPEČNOSŤ
+      • Upozornenie na vniknutie · Núdzové uzamknutie
+      • Návnadové heslo (Pro) · Obnova hesla
+
+      💾 Šifrovaná záloha (Pro)
+
+      SecretSnap Pro: záznam, záloha, návnada, upozornenia
+
+      Zadarmo: heslo trezora, biometria, obnova
+
+      Týždenné · Mesačné · Ročné (7 dní zadarmo) · Doživotné
+
+      Website: https://secretsnap.lubanlock.app
+      Privacy: https://secretsnap.lubanlock.app/privacy
+      Terms: https://secretsnap.lubanlock.app/terms
+      Support: https://secretsnap.lubanlock.app/support
+    keywords: súkromný,foto,trezor,šifrovanie,záznam,offline,bezpečný,záloha,návnada,faceid
+    whats_new: |-
+      Vitajte v SecretSnap!
+
+      • Lokálne šifrovanie AES-256 pre fotky, videá a audio
+      • Záznam v aplikácii — fotoaparát, video a hlasové poznámky
+      • Návnadové heslo a falošný trezor (Pro)
+      • Upozornenia na vniknutie a núdzové uzamknutie
+      • Šifrovaná záloha a obnova (Pro)
+      • Predplatné SecretSnap Pro
+    screenshot_captions:
+    - headline: Váš súkromný trezor
+      subline: Zašifrované v zariadení. Nikdy v cloude.
+    - headline: Nahrávajte a organizujte
+      subline: Fotky, video a hlasové poznámky v aplikácii
+    - headline: Upozornenia na vniknutie
+      subline: Zlé heslo? Zaznamenáme — a odfotíme.
+    - headline: Maskovací režim
+      subline: Návnadové heslo otvorí falošný trezor
+    - headline: SecretSnap Pro
+      subline: 7 dní zadarmo · Záloha · Plná bezpečnosť
+    qa_notes: null
+    limits:
+      subtitle:
+        max: 30
+        current: 25
+      promotional_text:
+        max: 170
+        current: 93
+      description:
+        max: 4000
+        current: 892
+      keywords:
+        max: 100
+        current: 77
+  sl:
+    display_name: Slovenian
+    market_profile: trust_ui
+    title: SecretSnap
+    subtitle: Zasebni šifriran trezor
+    promotional_text: Fotografije in video v aplikaciji — AES-256 lokalno, brez oblaka. SecretSnap Pro
+      7 dni brezplačno.
+    description: |-
+      SecretSnap je zasebni trezor za fotografije, video in zvok — posnet v aplikaciji in lokalno šifriran na iPhonu. Brez računa, brez oblaka.
+
+      🔒 ZASEBNOST NA NAPRAVI
+      • Šifriranje AES-256
+      • Popolnoma brez povezave · Face ID / Touch ID
+      • Ločeno od sistemskih Fotografij
+
+      📸 SNEMANJE V APLIKACIJI
+      • Kamera, video in glasovne opombe neposredno v trezor
+      • Albumi, razvrščanje, filtri
+      • Veljavnost posnetka s samodejnim brisanjem
+      • Izvoz le, ko želite
+
+      🛡 VARNOST
+      • Opozorilo o vdoru · Nujno zaklepanje
+      • Vaba geslo (Pro) · Obnova gesla
+
+      💾 Šifrirana varnostna kopija (Pro)
+
+      SecretSnap Pro: snemanje, backup, vaba, opozorila
+
+      Brezplačno: geslo trezorja, biometrija, obnova
+
+      Tedensko · Mesečno · Letno (7 dni brezplačno) · Doživljenjsko
+
+      Website: https://secretsnap.lubanlock.app
+      Privacy: https://secretsnap.lubanlock.app/privacy
+      Terms: https://secretsnap.lubanlock.app/terms
+      Support: https://secretsnap.lubanlock.app/support
+    keywords: zasebno,foto,trezor,šifriranje,snemanje,offline,varno,backup,vaba,faceid
+    whats_new: |-
+      Dobrodošli v SecretSnap!
+
+      • Lokalno AES-256 šifriranje fotografij, videov in zvoka
+      • Snemanje v aplikaciji — kamera, video in glasovne opombe
+      • Vaba geslo in lažni trezor (Pro)
+      • Opozorila o vdoru in nujno zaklepanje
+      • Šifrirana varnostna kopija in obnova (Pro)
+      • Naročnine SecretSnap Pro
+    screenshot_captions:
+    - headline: Vaš zasebni trezor
+      subline: Šifrirano v napravi. Nikoli v oblaku.
+    - headline: Snemajte in organizirajte
+      subline: Fotografije, video in glasovne opombe v aplikaciji
+    - headline: Opozorila o vdoru
+      subline: Napačno geslo? Zabeležimo — in posnamemo.
+    - headline: Način maskiranja
+      subline: Vaba geslo odpre lažni trezor
+    - headline: SecretSnap Pro
+      subline: 7 dni brezplačno · Backup · Popolna varnost
+    qa_notes: null
+    limits:
+      subtitle:
+        max: 30
+        current: 23
+      promotional_text:
+        max: 170
+        current: 98
+      description:
+        max: 4000
+        current: 911
+      keywords:
+        max: 100
+        current: 72
+  uk:
+    display_name: Ukrainian
+    market_profile: trust_ui
+    title: SecretSnap
+    subtitle: Приватне зашифроване сховище
+    promotional_text: Знімайте фото та відео в додатку — AES-256 локально, без хмари. SecretSnap Pro 7
+      днів безкоштовно.
+    description: |-
+      SecretSnap — приватне сховище для фото, відео та аудіо — зняте в додатку та зашифроване локально на iPhone. Без облікового запису, без хмари.
+
+      🔒 ЛИШЕ НА ПРИСТРОЇ
+      • Шифрування AES-256
+      • Повністю офлайн · Face ID / Touch ID
+      • Окремо від системних Фото
+
+      📸 ЗЙОМКА В ДОДАТКУ
+      • Камера, відео та голосові нотатки прямо в сховище
+      • Альбоми, сортування, фільтри
+      • Термін зйомки з авто-видаленням
+      • Експорт лише за вашим рішенням
+
+      🛡 БЕЗПЕКА
+      • Сповіщення про вторгнення · Аварійне блокування
+      • Приманка-пароль (Pro) · Відновлення пароля
+
+      💾 Зашифрована резервна копія (Pro)
+
+      SecretSnap Pro: зйомка, backup, приманка, сповіщення
+
+      Безкоштовно: пароль сховища, біометрія, відновлення
+
+      Щотижня · Щомісяця · Щороку (7 днів безкоштовно) · Назавжди
+
+      Website: https://secretsnap.lubanlock.app
+      Privacy: https://secretsnap.lubanlock.app/privacy
+      Terms: https://secretsnap.lubanlock.app/terms
+      Support: https://secretsnap.lubanlock.app/support
+    keywords: приват,фото,сховище,шифр,зйомка,офлайн,безпека,backup,приманка,faceid
+    whats_new: |-
+      Ласкаво просимо до SecretSnap!
+
+      • Локальне шифрування AES-256 для фото, відео та аудіо
+      • Зйомка в додатку — камера, відео та голосові нотатки
+      • Приманка-пароль і фальшиве сховище (Pro)
+      • Сповіщення про вторгнення та аварійне блокування
+      • Зашифрована резервна копія та відновлення (Pro)
+      • Підписки SecretSnap Pro
+    screenshot_captions:
+    - headline: Ваше приватне сховище
+      subline: Зашифровано на пристрої. Ніколи в хмарі.
+    - headline: Знімайте та організовуйте
+      subline: Фото, відео та голосові нотатки в додатку
+    - headline: Сповіщення про вторгнення
+      subline: Невірний пароль? Фіксуємо — і фото.
+    - headline: Режим маскування
+      subline: Приманка-пароль відкриває фальшиве сховище
+    - headline: SecretSnap Pro
+      subline: 7 днів безкоштовно · Backup · Повна безпека
+    qa_notes: null
+    limits:
+      subtitle:
+        max: 30
+        current: 28
+      promotional_text:
+        max: 170
+        current: 98
+      description:
+        max: 4000
+        current: 918
+      keywords:
+        max: 100
+        current: 69
+  el:
+    display_name: Greek
+    market_profile: trust_ui
+    title: SecretSnap
+    subtitle: Ιδιωτικό κρυπτογραφημένο vault
+    promotional_text: Λήψη φωτογραφιών & βίντεο στην εφαρμογή — AES-256 τοπικά, χωρίς cloud. SecretSnap
+      Pro 7 ημέρες δωρεάν.
+    description: |-
+      Το SecretSnap είναι ιδιωτικό θησαυροφυλάκιο για φωτογραφίες, βίντεο και ήχο — ληφθέντα στην εφαρμογή και κρυπτογραφημένα τοπικά στο iPhone. Χωρίς λογαριασμό, χωρίς cloud.
+
+      🔒 100% ΤΟΠΙΚΑ
+      • Κρυπτογράφηση AES-256
+      • Πλήρως offline · Face ID / Touch ID
+      • Απομονωμένο από τις Φωτογραφίες συστήματος
+
+      📸 ΛΗΨΗ ΣΤΗΝ ΕΦΑΡΜΟΓΗ
+      • Κάμερα, βίντεο και φωνητικές σημειώσεις απευθείας στο θησαυροφυλάκιο
+      • Άλμπουμ, ταξινόμηση, φίλτρα
+      • Ισχύς λήψης με αυτόματη διαγραφή
+      • Εξαγωγή μόνο όταν θέλετε
+
+      🛡 ΑΣΦΑΛΕΙΑ
+      • Ειδοποίηση εισβολής · Έκτακτο κλείδωμα
+      • Κωδικός-δόλωμα (Pro) · Ανάκτηση κωδικού
+
+      💾 Κρυπτογραφημένο backup (Pro)
+
+      SecretSnap Pro: λήψη, backup, δόλωμα, ειδοποιήσεις
+
+      Δωρεάν: κωδικός θησαυροφυλακίου, βιομετρικά, ανάκτηση
+
+      Εβδομαδιαία · Μηνιαία · Ετήσια (7 ημέρες δωρεάν) · Διά βίου
+
+      Website: https://secretsnap.lubanlock.app
+      Privacy: https://secretsnap.lubanlock.app/privacy
+      Terms: https://secretsnap.lubanlock.app/terms
+      Support: https://secretsnap.lubanlock.app/support
+    keywords: ιδιωτικό,φωτο,θησαυροφυλάκιο,κρυπτογράφηση,λήψη,offline,ασφαλές,backup,δόλωμα,faceid
+    whats_new: |-
+      Καλώς ήρθατε στο SecretSnap!
+
+      • Τοπική κρυπτογράφηση AES-256 για φωτογραφίες, βίντεο και ήχο
+      • Λήψη στην εφαρμογή — κάμερα, βίντεο και φωνητικές σημειώσεις
+      • Κωδικός-δόλωμα και ψεύτικο θησαυροφυλάκιο (Pro)
+      • Ειδοποιήσεις εισβολής και έκτακτο κλείδωμα
+      • Κρυπτογραφημένο backup και επαναφορά (Pro)
+      • Συνδρομές SecretSnap Pro
+    screenshot_captions:
+    - headline: Το ιδιωτικό σας θησαυροφυλάκιο
+      subline: Κρυπτογραφημένο στη συσκευή. Ποτέ στο cloud.
+    - headline: Λήψη & οργάνωση
+      subline: Φωτογραφίες, βίντεο και φωνητικές σημειώσεις στην εφαρμογή
+    - headline: Ειδοποιήσεις εισβολής
+      subline: Λάθος κωδικός; Καταγράφουμε — και φωτογραφία.
+    - headline: Λειτουργία μεταμφίεσης
+      subline: Κωδικός-δόλωμα ανοίγει ψεύτικο θησαυροφυλάκιο
+    - headline: SecretSnap Pro
+      subline: 7 ημέρες δωρεάν · Backup · Πλήρης ασφάλεια
+    qa_notes: null
+    limits:
+      subtitle:
+        max: 30
+        current: 30
+      promotional_text:
+        max: 170
+        current: 102
+      description:
+        max: 4000
+        current: 961
+      keywords:
+        max: 100
+        current: 84
+  hu:
+    display_name: Hungarian
+    market_profile: trust_ui
+    title: SecretSnap
+    subtitle: Privát titkosított fotótároló
+    promotional_text: Fotók és videók az appban — AES-256 helyi titkosítás, felhő nélkül. SecretSnap Pro
+      7 nap ingyen.
+    description: |-
+      A SecretSnap privát tároló fotókhoz, videókhoz és hanghoz — az appban rögzítve és helyileg titkosítva az iPhone-on. Nincs fiók, nincs felhő.
+
+      🔒 100% ESZKÖZÖN
+      • AES-256 titkosítás
+      • Teljesen offline · Face ID / Touch ID
+      • Elkülönítve a rendszer Fotóktól
+
+      📸 RÖGZÍTÉS AZ APPBAN
+      • Kamera, videó és hangjegyzetek egyenesen a tárolóba
+      • Albumok, rendezés, szűrők
+      • Rögzítés érvényessége automatikus törléssel
+      • Export csak ha szeretné
+
+      🛡 BIZTONSÁG
+      • Behatolás riasztás · Vészhelyzeti zár
+      • Csalétek jelszó (Pro) · Jelszó-visszaállítás
+
+      💾 Titkosított biztonsági mentés (Pro)
+
+      SecretSnap Pro: rögzítés, backup, csalétek, riasztások
+
+      Ingyenes: tároló jelszó, biometria, visszaállítás
+
+      Heti · Havi · Éves (7 nap ingyen) · Élethosszig
+
+      Website: https://secretsnap.lubanlock.app
+      Privacy: https://secretsnap.lubanlock.app/privacy
+      Terms: https://secretsnap.lubanlock.app/terms
+      Support: https://secretsnap.lubanlock.app/support
+    keywords: privát,fotó,tároló,titkosítás,rögzítés,offline,biztonságos,backup,csalétek,faceid
+    whats_new: |-
+      Üdvözöljük a SecretSnapben!
+
+      • AES-256 helyi titkosítás fotókhoz, videókhoz és hanghoz
+      • Rögzítés az appban — kamera, videó és hangjegyzetek
+      • Csalétek jelszó és hamis tároló (Pro)
+      • Behatolás riasztások és vészhelyzeti zár
+      • Titkosított biztonsági mentés és visszaállítás (Pro)
+      • SecretSnap Pro előfizetések
+    screenshot_captions:
+    - headline: Az Ön privát tárolója
+      subline: Titkosítva az eszközön. Soha a felhőben.
+    - headline: Rögzítés és rendezés
+      subline: Fotók, videók és hangjegyzetek az appban
+    - headline: Behatolás riasztások
+      subline: Rossz jelszó? Naplózzuk — és fotózunk.
+    - headline: Álcázás mód
+      subline: Csalétek jelszó hamis tárolót nyit
+    - headline: SecretSnap Pro
+      subline: 7 nap ingyen · Backup · Teljes biztonság
+    qa_notes: null
+    limits:
+      subtitle:
+        max: 30
+        current: 29
+      promotional_text:
+        max: 170
+        current: 96
+      description:
+        max: 4000
+        current: 912
+      keywords:
+        max: 100
+        current: 81
+  da:
+    display_name: Danish
+    market_profile: compliance_crypto
+    title: SecretSnap
+    subtitle: Privat krypteret fotoboks
+    promotional_text: Tag fotos og video i appen — AES-256 lokalt, ingen cloud. Prøv SecretSnap Pro gratis
+      i 7 dage.
+    description: |-
+      SecretSnap er en privat boks til fotos, video og lyd — optaget i appen og krypteret lokalt på din iPhone. Ingen konto, ingen cloud.
+
+      🔒 100% LOKALT
+      • AES-256-kryptering
+      • Fuldt offline · Face ID / Touch ID
+      • Adskilt fra systemets Fotos
+
+      📸 OPTAG I APPEN
+      • Kamera, video og stemmememoer direkte i boksen
+      • Albums, sortering, filtre
+      • Optagelsesgyldighed med auto-sletning
+      • Eksport når du vil
+
+      🛡 SIKKERHED
+      • Indbrudsalarm · Nødlåsning
+      • Lokke-adgangskode (Pro) · Gendannelse af adgangskode
+
+      💾 Krypteret backup (Pro)
+
+      SecretSnap Pro: optag, backup, lok, alarmer
+
+      Gratis: boks-adgangskode, biometri, gendannelse
+
+      Ugentlig · Månedlig · Årlig (7 dage gratis) · Livstid
+
+      Website: https://secretsnap.lubanlock.app
+      Privacy: https://secretsnap.lubanlock.app/privacy
+      Terms: https://secretsnap.lubanlock.app/terms
+      Support: https://secretsnap.lubanlock.app/support
+    keywords: privat,foto,boks,kryptering,optag,offline,sikker,backup,lok,faceid
+    whats_new: |-
+      Velkommen til SecretSnap!
+
+      • AES-256 lokal kryptering til fotos, video og lyd
+      • Optag i appen — kamera, video og stemmememoer
+      • Lokke-adgangskode og falsk boks (Pro)
+      • Indbrudsalarmer og nødlåsning
+      • Krypteret backup og gendannelse (Pro)
+      • SecretSnap Pro-abonnementer
+    screenshot_captions:
+    - headline: Din private boks
+      subline: Krypteret på enheden. Aldrig i skyen.
+    - headline: Optag og organiser
+      subline: Fotos, video og stemmememoer i appen
+    - headline: Indbrudsalarmer
+      subline: Forkert adgangskode? Vi logger — og tager foto.
+    - headline: Forklædningstilstand
+      subline: Lokke-adgangskode åbner falsk boks
+    - headline: SecretSnap Pro
+      subline: 7 dage gratis · Backup · Fuld sikkerhed
+    qa_notes: null
+    limits:
+      subtitle:
+        max: 30
+        current: 25
+      promotional_text:
+        max: 170
+        current: 94
+      description:
+        max: 4000
+        current: 850
+      keywords:
+        max: 100
+        current: 66
+  fi:
+    display_name: Finnish
+    market_profile: compliance_crypto
+    title: SecretSnap
+    subtitle: Yksityinen salattu holvi
+    promotional_text: Ota kuvia ja videoita sovelluksessa — AES-256 paikallisesti, ei pilveä. SecretSnap
+      Pro 7 päivää ilmaiseksi.
+    description: |-
+      SecretSnap on yksityinen holvi valokuville, videoille ja äänelle — kuvattu sovelluksessa ja salattu paikallisesti iPhonessa. Ei tiliä, ei pilveä.
+
+      🔒 100% PAIKALLISESTI
+      • AES-256-salaus
+      • Täysin offline · Face ID / Touch ID
+      • Erotettu järjestelmän Kuvat-sovelluksesta
+
+      📸 KUVAUS SOVELLUKSESSA
+      • Kamera, video ja äänimuistiot suoraan holviin
+      • Albumit, lajittelu, suodattimet
+      • Kuvausvoimassaolo automaattisella poistolla
+      • Vienti vain kun haluat
+
+      🛡 TURVALLISUUS
+      • Murtohälytys · Hätälukitus
+      • Houkutteleva salasana (Pro) · Salasanan palautus
+
+      💾 Salattu varmuuskopio (Pro)
+
+      SecretSnap Pro: kuvaus, backup, houkutin, hälytykset
+
+      Ilmainen: holvin salasana, biometria, palautus
+
+      Viikoittain · Kuukausittain · Vuosittain (7 päivää ilmaiseksi) · Elinikäinen
+
+      Website: https://secretsnap.lubanlock.app
+      Privacy: https://secretsnap.lubanlock.app/privacy
+      Terms: https://secretsnap.lubanlock.app/terms
+      Support: https://secretsnap.lubanlock.app/support
+    keywords: yksityinen,kuva,holvi,salaus,kuvaus,offline,turvallinen,backup,houkutin,faceid
+    whats_new: |-
+      Tervetuloa SecretSnapin pariin!
+
+      • AES-256 paikallinen salaus valokuville, videoille ja äänelle
+      • Kuvaus sovelluksessa — kamera, video ja äänimuistiot
+      • Houkutteleva salasana ja väärennetty holvi (Pro)
+      • Murtohälytykset ja hätälukitus
+      • Salattu varmuuskopio ja palautus (Pro)
+      • SecretSnap Pro -tilaukset
+    screenshot_captions:
+    - headline: Yksityinen holvisi
+      subline: Salattu laitteessa. Ei koskaan pilveen.
+    - headline: Kuvaa ja järjestä
+      subline: Valokuvat, videot ja äänimuistiot sovelluksessa
+    - headline: Murtohälytykset
+      subline: Väärä salasana? Kirjaamme — ja otamme kuvan.
+    - headline: Naamiointitila
+      subline: Houkutteleva salasana avaa väärennetyn holvin
+    - headline: SecretSnap Pro
+      subline: 7 päivää ilmaiseksi · Backup · Täysi turvallisuus
+    qa_notes: null
+    limits:
+      subtitle:
+        max: 30
+        current: 24
+      promotional_text:
+        max: 170
+        current: 107
+      description:
+        max: 4000
+        current: 938
+      keywords:
+        max: 100
+        current: 78
+  nb:
+    display_name: Norwegian Bokmål
+    market_profile: compliance_crypto
+    title: SecretSnap
+    subtitle: Privat kryptert fotoboks
+    promotional_text: Ta bilder og video i appen — AES-256 lokalt, ingen sky. Prøv SecretSnap Pro gratis
+      i 7 dager.
+    description: |-
+      SecretSnap er en privat boks for bilder, video og lyd — tatt i appen og kryptert lokalt på iPhone. Ingen konto, ingen sky.
+
+      🔒 100% LOKALT
+      • AES-256-kryptering
+      • Helt offline · Face ID / Touch ID
+      • Adskilt fra systemets Bilder
+
+      📸 OPPTAK I APPEN
+      • Kamera, video og talemeldinger rett i boksen
+      • Album, sortering, filtre
+      • Opptaksgyldighet med auto-sletting
+      • Eksport når du vil
+
+      🛡 SIKKERHET
+      • Innbruddsalarm · Nødlåsing
+      • Lokke-passord (Pro) · Passordgjenoppretting
+
+      💾 Kryptert sikkerhetskopi (Pro)
+
+      SecretSnap Pro: opptak, backup, lok, alarmer
+
+      Gratis: boks-passord, biometri, gjenoppretting
+
+      Ukentlig · Månedlig · Årlig (7 dager gratis) · Livstid
+
+      Website: https://secretsnap.lubanlock.app
+      Privacy: https://secretsnap.lubanlock.app/privacy
+      Terms: https://secretsnap.lubanlock.app/terms
+      Support: https://secretsnap.lubanlock.app/support
+    keywords: privat,bilde,boks,kryptering,opptak,offline,sikker,backup,lok,faceid
+    whats_new: |-
+      Velkommen til SecretSnap!
+
+      • AES-256 lokal kryptering for bilder, video og lyd
+      • Opptak i appen — kamera, video og talemeldinger
+      • Lokke-passord og falsk boks (Pro)
+      • Innbruddsalarmer og nødlåsing
+      • Kryptert sikkerhetskopi og gjenoppretting (Pro)
+      • SecretSnap Pro-abonnementer
+    screenshot_captions:
+    - headline: Din private boks
+      subline: Kryptert på enheten. Aldri i skyen.
+    - headline: Ta og organiser
+      subline: Bilder, video og talemeldinger i appen
+    - headline: Innbruddsalarmer
+      subline: Feil passord? Vi logger — og tar bilde.
+    - headline: Forkledningsmodus
+      subline: Lokke-passord åpner falsk boks
+    - headline: SecretSnap Pro
+      subline: 7 dager gratis · Backup · Full sikkerhet
+    qa_notes: null
+    limits:
+      subtitle:
+        max: 30
+        current: 24
+      promotional_text:
+        max: 170
+        current: 93
+      description:
+        max: 4000
+        current: 835
+      keywords:
+        max: 100
+        current: 68
+  ca:
+    display_name: Catalan
+    market_profile: easy_social
+    title: SecretSnap
+    subtitle: Caixa forta privada xifrada
+    promotional_text: Captura fotos i vídeos a l'app — AES-256 local, sense núvol. Prova SecretSnap Pro
+      7 dies gratis.
+    description: |-
+      SecretSnap és una caixa forta privada per a fotos, vídeos i àudio — capturats a l'app i xifrats localment a l'iPhone. Sense compte, sense núvol.
+
+      🔒 100% LOCAL
+      • Xifratge AES-256
+      • Completament fora de línia · Face ID / Touch ID
+      • Aïllat de l'app Fotos del sistema
+
+      📸 CAPTURA A L'APP
+      • Càmera, vídeo i notes de veu directament a la caixa forta
+      • Àlbums, ordenació, filtres
+      • Validesa de captura amb auto-esborrat
+      • Exporta només quan vulguis
+
+      🛡 SEGURETAT
+      • Alerta d'intrusió · Bloqueig d'emergència
+      • Contrasenya engany (Pro) · Recuperació de contrasenya
+
+      💾 Còpia xifrada (Pro)
+
+      SecretSnap Pro: captura, backup, engany, alertes
+
+      Gratis: contrasenya caixa forta, biometria, recuperació
+
+      Setmanal · Mensual · Anual (7 dies gratis) · Per sempre
+
+      Website: https://secretsnap.lubanlock.app
+      Privacy: https://secretsnap.lubanlock.app/privacy
+      Terms: https://secretsnap.lubanlock.app/terms
+      Support: https://secretsnap.lubanlock.app/support
+    keywords: privat,foto,caixa,xifrar,captura,offline,segur,backup,engany,faceid
+    whats_new: |-
+      Benvingut a SecretSnap!
+
+      • Xifratge AES-256 local per a fotos, vídeos i àudio
+      • Captura a l'app — càmera, vídeo i notes de veu
+      • Contrasenya engany i caixa forta falsa (Pro)
+      • Alertes d'intrusió i bloqueig d'emergència
+      • Còpia xifrada i restauració (Pro)
+      • Subscripcions SecretSnap Pro
+    screenshot_captions:
+    - headline: La teva caixa forta privada
+      subline: Xifrat al dispositiu. Mai al núvol.
+    - headline: Captura i organitza
+      subline: Fotos, vídeos i notes de veu a l'app
+    - headline: Alertes d'intrusió
+      subline: Contrasenya incorrecta? Registrem — i foto.
+    - headline: Mode disfressa
+      subline: Contrasenya engany obre caixa forta falsa
+    - headline: SecretSnap Pro
+      subline: 7 dies gratis · Backup · Seguretat completa
+    qa_notes: null
+    limits:
+      subtitle:
+        max: 30
+        current: 27
+      promotional_text:
+        max: 170
+        current: 96
+      description:
+        max: 4000
+        current: 929
+      keywords:
+        max: 100
+        current: 67
+  tr:
+    display_name: Turkish
+    market_profile: easy_social
+    title: SecretSnap
+    subtitle: Özel şifreli fotoğraf kasası
+    promotional_text: Uygulamada fotoğraf ve video çekin — AES-256 yerel şifreleme, bulut yok. SecretSnap
+      Pro 7 gün ücretsiz.
+    description: |-
+      SecretSnap, iPhone'da uygulama içinde çekilen fotoğraf, video ve ses için özel bir kasadır — yerel olarak şifrelenir. Hesap yok, bulut yok.
+
+      🔒 CİHAZDA %100 GİZLİLİK
+      • AES-256 şifreleme
+      • Tamamen çevrimdışı · Face ID / Touch ID
+      • Sistem Fotoğraflar'dan ayrı
+
+      📸 UYGULAMADA ÇEKİM
+      • Kamera, video ve ses notları doğrudan kasaya
+      • Albümler, sıralama, filtreler
+      • Çekim geçerliliği ile otomatik silme
+      • İstediğinizde dışa aktarma
+
+      🛡 GELİŞMİŞ GÜVENLİK
+      • İzinsiz giriş uyarısı · Acil kilitleme
+      • Yem şifre (Pro) · Şifre kurtarma
+
+      💾 Şifreli yedekleme (Pro)
+
+      SecretSnap Pro: çekim, yedek, yem, uyarılar
+
+      Ücretsiz: kasa şifresi, biyometri, kurtarma
+
+      Haftalık · Aylık · Yıllık (7 gün ücretsiz) · Ömür boyu
+
+      Website: https://secretsnap.lubanlock.app
+      Privacy: https://secretsnap.lubanlock.app/privacy
+      Terms: https://secretsnap.lubanlock.app/terms
+      Support: https://secretsnap.lubanlock.app/support
+    keywords: özel,fotoğraf,kasa,şifreleme,çekim,çevrimdışı,güvenli,yedek,yem,faceid
+    whats_new: |-
+      SecretSnap'e hoş geldiniz!
+
+      • Fotoğraf, video ve ses için AES-256 yerel şifreleme
+      • Uygulamada çekim — kamera, video ve ses notları
+      • Yem şifre ve sahte kasa (Pro)
+      • İzinsiz giriş uyarıları ve acil kilitleme
+      • Şifreli yedekleme ve geri yükleme (Pro)
+      • SecretSnap Pro abonelikleri
+    screenshot_captions:
+    - headline: Özel Kasanız
+      subline: Cihazda şifreli. Asla bulutta değil.
+    - headline: Çek ve düzenle
+      subline: Uygulamada fotoğraf, video ve ses notları
+    - headline: İzinsiz Giriş Uyarıları
+      subline: Yanlış şifre? Kaydederiz — ve fotoğraf çekeriz.
+    - headline: Kamuflaj Modu
+      subline: Yem şifre sahte kasayı açar
+    - headline: SecretSnap Pro
+      subline: 7 gün ücretsiz · Yedek · Tam güvenlik
+    qa_notes: null
+    limits:
+      subtitle:
+        max: 30
+        current: 28
+      promotional_text:
+        max: 170
+        current: 103
+      description:
+        max: 4000
+        current: 882
+      keywords:
+        max: 100
+        current: 70
+  ms:
+    display_name: Malay
+    market_profile: easy_social
+    title: SecretSnap
+    subtitle: Peti foto sulit disulitkan
+    promotional_text: Tangkap foto & video dalam app — AES-256 tempatan, tiada awan. SecretSnap Pro percuma
+      7 hari.
+    description: |-
+      SecretSnap ialah peti sulit untuk foto, video dan audio — ditangkap dalam app dan disulitkan tempatan di iPhone. Tiada akaun, tiada awan.
+
+      🔒 100% TEMPATAN
+      • Penyulitan AES-256
+      • Sepenuhnya luar talian · Face ID / Touch ID
+      • Terpisah dari Foto sistem
+
+      📸 TANGKAP DALAM APP
+      • Kamera, video dan memo suara terus ke peti
+      • Album, susunan, penapis
+      • Tempoh tangkapan dengan auto-padam
+      • Eksport bila anda mahu
+
+      🛡 KESELAMATAN
+      • Amaran pencerobohan · Kunci kecemasan
+      • Kata laluan umpan (Pro) · Pemulihan kata laluan
+
+      💾 Sandaran disulitkan (Pro)
+
+      SecretSnap Pro: tangkap, sandaran, umpan, amaran
+
+      Percuma: kata laluan peti, biometrik, pemulihan
+
+      Mingguan · Bulanan · Tahunan (7 hari percuma) · Seumur hidup
+
+      Website: https://secretsnap.lubanlock.app
+      Privacy: https://secretsnap.lubanlock.app/privacy
+      Terms: https://secretsnap.lubanlock.app/terms
+      Support: https://secretsnap.lubanlock.app/support
+    keywords: sulit,foto,peti,sulitkan,tangkap,luartalian,selamat,sandaran,umpan,faceid
+    whats_new: |-
+      Selamat datang ke SecretSnap!
+
+      • Penyulitan AES-256 tempatan untuk foto, video & audio
+      • Tangkap dalam app — kamera, video & memo suara
+      • Kata laluan umpan & peti palsu (Pro)
+      • Amaran pencerobohan & kunci kecemasan
+      • Sandaran disulitkan & pemulihan (Pro)
+      • Langganan SecretSnap Pro
+    screenshot_captions:
+    - headline: Peti Sulit Peribadi Anda
+      subline: Disulitkan di peranti. Tiada di awan.
+    - headline: Tangkap & susun
+      subline: Foto, video & memo suara dalam app
+    - headline: Amaran Pencerobohan
+      subline: Kata laluan salah? Kami log — dan ambil foto.
+    - headline: Mod Penyamaran
+      subline: Kata laluan umpan buka peti palsu
+    - headline: SecretSnap Pro
+      subline: 7 hari percuma · Sandaran · Keselamatan penuh
+    qa_notes: null
+    limits:
+      subtitle:
+        max: 30
+        current: 26
+      promotional_text:
+        max: 170
+        current: 93
+      description:
+        max: 4000
+        current: 887
+      keywords:
+        max: 100
+        current: 73
+  id:
+    display_name: Indonesian
+    market_profile: easy_social
+    title: SecretSnap
+    subtitle: Brankas privat terenkripsi
+    promotional_text: Ambil foto & video di app — AES-256 lokal, tanpa cloud. SecretSnap Pro gratis 7
+      hari.
+    description: |-
+      SecretSnap adalah brankas privat untuk foto, video, dan audio — diambil di app dan dienkripsi lokal di iPhone. Tanpa akun, tanpa cloud.
+
+      🔒 100% DI PERANGKAT
+      • Enkripsi AES-256
+      • Sepenuhnya offline · Face ID / Touch ID
+      • Terpisah dari Foto sistem
+
+      📸 AMBIL DI APP
+      • Kamera, video, dan memo suara langsung ke brankas
+      • Album, pengurutan, filter
+      • Masa berlaku tangkapan dengan hapus otomatis
+      • Ekspor saat Anda mau
+
+      🛡 KEAMANAN
+      • Peringatan intrusi · Kunci darurat
+      • Kata sandi umpan (Pro) · Pemulihan kata sandi
+
+      💾 Cadangan terenkripsi (Pro)
+
+      SecretSnap Pro: tangkap, cadangan, umpan, peringatan
+
+      Gratis: kata sandi brankas, biometrik, pemulihan
+
+      Mingguan · Bulanan · Tahunan (7 hari gratis) · Seumur hidup
+
+      Website: https://secretsnap.lubanlock.app
+      Privacy: https://secretsnap.lubanlock.app/privacy
+      Terms: https://secretsnap.lubanlock.app/terms
+      Support: https://secretsnap.lubanlock.app/support
+    keywords: privat,foto,brankas,enkripsi,tangkap,offline,aman,cadangan,umpan,faceid
+    whats_new: |-
+      Selamat datang di SecretSnap!
+
+      • Enkripsi AES-256 lokal untuk foto, video & audio
+      • Ambil di app — kamera, video & memo suara
+      • Kata sandi umpan & brankas palsu (Pro)
+      • Peringatan intrusi & kunci darurat
+      • Cadangan terenkripsi & pemulihan (Pro)
+      • Langganan SecretSnap Pro
+    screenshot_captions:
+    - headline: Brankas Privat Anda
+      subline: Terenkripsi di perangkat. Tidak pernah di cloud.
+    - headline: Ambil & atur
+      subline: Foto, video & memo suara di app
+    - headline: Peringatan Intrusi
+      subline: Kata sandi salah? Kami catat — dan ambil foto.
+    - headline: Mode Kamuflase
+      subline: Kata sandi umpan buka brankas palsu
+    - headline: SecretSnap Pro
+      subline: 7 hari gratis · Cadangan · Keamanan penuh
+    qa_notes: null
+    limits:
+      subtitle:
+        max: 30
+        current: 26
+      promotional_text:
+        max: 170
+        current: 85
+      description:
+        max: 4000
+        current: 892
+      keywords:
+        max: 100
+        current: 71

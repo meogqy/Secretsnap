@@ -21,11 +21,11 @@
 
         <variable
             name="viewModel"
-            type="com.lubanlock.app.backup.ui.UnlockBackupViewModel" />
+            type="com.secretsnap.app.backup.ui.UnlockBackupViewModel" />
 
         <variable
             name="context"
-            type="com.lubanlock.app.backup.ui.UnlockBackupDialogFragment" />
+            type="com.secretsnap.app.backup.ui.UnlockBackupDialogFragment" />
     </data>
 
     <LinearLayout
@@ -43,7 +43,7 @@
             android:layout_marginBottom="@dimen/small_gap"
             android:text="@string/backup_unlock_title" />
 
-        <com.lubanlock.app.uicomponnets.PasswordEditText
+        <com.secretsnap.app.uicomponnets.PasswordEditText
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
             app:textValue="@={viewModel.password}" />

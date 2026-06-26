@@ -1,0 +1,34 @@
+# Thai locale — keys reviewed / updated
+# Vault = ตู้เซฟ | Encryption = การเข้ารหัส | Decoy password = รหัสผ่านหลอก
+
+KEPT_BRAND	common.proTag	SecretSnap Pro
+KEPT_BRAND	features.check	✓
+UPDATED	features.coreTitle
+KEPT_BRAND	features.dash	—
+KEPT_BRAND	footer.pro	SecretSnap Pro
+UPDATED	footer.tagline
+KEPT_BRAND	home.features.backup.tag	SecretSnap Pro
+UPDATED	home.features.biometrics.title
+KEPT_BRAND	home.features.decoy.tag	SecretSnap Pro
+KEPT_BRAND	home.features.intrusion.tag	SecretSnap Pro
+KEPT_BRAND	home.hero.appStoreStrong	App Store
+UPDATED	home.hero.lead
+KEPT_BRAND	home.pro.dash	—
+KEPT_BRAND	home.pro.title	SecretSnap Pro
+KEPT_BRAND	home.screenshots.s2.tag	SecretSnap Pro
+KEPT_BRAND	home.screenshots.s3.tag	SecretSnap Pro
+KEPT_BRAND	home.screenshots.s4.label	SecretSnap Pro
+UPDATED	home.why.lead
+UPDATED	meta.brandTagline
+KEPT_BRAND	meta.contactEmail	contact.app
+KEPT_BRAND	meta.copyright	© 2026 SecretSnap
+KEPT_BRAND	meta.siteName	SecretSnap
+UPDATED	privacy.s11Body
+UPDATED	privacy.s12Body
+UPDATED	privacy.s1Body
+KEPT_BRAND	privacy.subtitle	SecretSnap
+UPDATED	terms.s14Body
+UPDATED	terms.s16Body
+KEPT_BRAND	terms.subtitle	SecretSnap
+
+# Terminology pass: ห้องเก็บข้อมูล/คลัง/ห้องนิรภัย/ที่เก็บข้อมูล → ตู้เซฟ

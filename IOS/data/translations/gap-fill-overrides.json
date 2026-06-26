@@ -1,0 +1,356 @@
+{
+  "adjustSaturation": {
+    "fr": "Saturation des couleurs"
+  },
+  "adjustVibrance": {
+    "fr": "Vivacité"
+  },
+  "albums": {
+    "fr": "Albums"
+  },
+  "assetTaskDeleteSubtitle": {
+    "th": "กำลังลบไฟล์ออกจากตู้นิรภัยของคุณอย่างปลอดภัย…"
+  },
+  "assetTaskDeleteTitle": {
+    "th": "กำลังลบไฟล์"
+  },
+  "assetTaskExportSubtitle": {
+    "th": "กำลังถอดรหัสและเตรียมการส่งออก…"
+  },
+  "assetTaskExportTitle": {
+    "th": "ส่งออกอย่างปลอดภัย"
+  },
+  "assetTaskFailedTitle": {
+    "th": "ไม่สามารถดำเนินการให้เสร็จสิ้น"
+  },
+  "assetTaskImportSubtitle": {
+    "th": "กำลังเข้ารหัสและจัดเก็บไฟล์ที่นำเข้าอย่างปลอดภัย…"
+  },
+  "assetTaskImportTitle": {
+    "th": "นำเข้าอย่างปลอดภัย"
+  },
+  "assetTaskMinimize": {
+    "th": "ย่อ"
+  },
+  "assetTaskMinimizedDelete": {
+    "th": "กำลังลบ…"
+  },
+  "assetTaskMinimizedExport": {
+    "th": "กำลังส่งออก…"
+  },
+  "assetTaskMinimizedImport": {
+    "th": "กำลังนำเข้า…"
+  },
+  "assetTaskPreparing": {
+    "th": "กำลังเตรียมพื้นที่ทำงานที่ปลอดภัย…"
+  },
+  "assetTaskProgress": {
+    "th": "%1$lld จาก %2$lld"
+  },
+  "audioBadge": {
+    "de": "Audio",
+    "fr": "Audio",
+    "es": "Audio",
+    "it": "Audio"
+  },
+  "backup": {
+    "pt": "Backup",
+    "it": "Backup"
+  },
+  "categoryApp": {
+    "de": "App",
+    "it": "App"
+  },
+  "cropOriginal": {
+    "de": "Original",
+    "fr": "Original",
+    "es": "Original",
+    "pt": "Original"
+  },
+  "decoyPasswordStatus": {
+    "de": "Status",
+    "pt": "Status"
+  },
+  "details": {
+    "de": "Details"
+  },
+  "filter": {
+    "de": "Filter"
+  },
+  "filterAudio": {
+    "de": "Audio",
+    "fr": "Audio",
+    "es": "Audio",
+    "it": "Audio"
+  },
+  "filterMono": {
+    "de": "Mono",
+    "fr": "Mono",
+    "es": "Mono",
+    "pt": "Mono",
+    "it": "Mono"
+  },
+  "filterNoir": {
+    "de": "Noir",
+    "fr": "Noir",
+    "es": "Noir",
+    "pt": "Noir",
+    "it": "Noir"
+  },
+  "filterOriginal": {
+    "de": "Original",
+    "fr": "Original",
+    "es": "Original",
+    "pt": "Original"
+  },
+  "filterPhotos": {
+    "fr": "Photos"
+  },
+  "filterPicker": {
+    "de": "Filter"
+  },
+  "filterVideos": {
+    "de": "Videos",
+    "es": "Vídeos"
+  },
+  "filterVivid": {
+    "es": "Vívido"
+  },
+  "footprintClusterCount": {
+    "fr": "%lld photos"
+  },
+  "horizontal": {
+    "de": "Horizontal",
+    "fr": "Horizontal",
+    "es": "Horizontal",
+    "pt": "Horizontal"
+  },
+  "markerTool": {
+    "de": "Markierstift"
+  },
+  "markup": {
+    "de": "Markierung"
+  },
+  "mediaKindAudio": {
+    "fr": "audio",
+    "es": "audio",
+    "it": "audio"
+  },
+  "mediaKindPhoto": {
+    "fr": "photo"
+  },
+  "mediaKindVideo": {
+    "es": "vídeo",
+    "it": "video",
+    "vi": "video"
+  },
+  "nameField": {
+    "de": "Name"
+  },
+  "no": {
+    "es": "No",
+    "it": "No"
+  },
+  "noteSection": {
+    "fr": "Note"
+  },
+  "ok": {
+    "ja": "OK",
+    "de": "OK",
+    "fr": "OK",
+    "pt": "OK",
+    "it": "OK"
+  },
+  "password": {
+    "it": "Password"
+  },
+  "pause": {
+    "de": "Pause",
+    "fr": "Pause"
+  },
+  "paywallBilledImmediately": {
+    "th": "เรียกเก็บเงินทันที"
+  },
+  "paywallPeriodMonth": {
+    "th": "เดือน"
+  },
+  "paywallPeriodWeek": {
+    "th": "สัปดาห์"
+  },
+  "paywallPeriodYear": {
+    "th": "ปี"
+  },
+  "paywallPriceLifetime": {
+    "zh-Hans": "%@",
+    "zh-Hant": "%@",
+    "ja": "%@",
+    "ko": "%@",
+    "de": "%@",
+    "fr": "%@",
+    "es": "%@",
+    "pt": "%@",
+    "it": "%@",
+    "ru": "%@",
+    "vi": "%@"
+  },
+  "pin": {
+    "it": "Fissa"
+  },
+  "recoveryRescueEmailPlaceholder": {
+    "ja": "name@example.com",
+    "de": "name@example.com",
+    "vi": "name@example.com"
+  },
+  "resetVaultFooter": {
+    "th": "คุณจะต้องตั้งรหัสผ่านใหม่ เหมือนติดตั้งครั้งแรก โปรดสำรองข้อมูลสำคัญก่อนดำเนินการ"
+  },
+  "resetVaultItemAlbums": {
+    "th": "อัลบั้ม แท็ก และหมายเหตุทั้งหมด"
+  },
+  "resetVaultItemBackups": {
+    "th": "รายการสำรองข้อมูลในแอป (ไฟล์ .zip บนอุปกรณ์ต้องลบด้วยตนเอง)"
+  },
+  "resetVaultItemMedia": {
+    "th": "รูปภาพ วิดีโอ และเสียงทั้งหมด"
+  },
+  "resetVaultItemPreferences": {
+    "th": "การตั้งค่าทั้งหมด (จะกลับเป็นค่าเริ่มต้น)"
+  },
+  "resetVaultItemSecurity": {
+    "th": "รหัสผ่านและการตั้งค่าปลดล็อกด้วย Face ID"
+  },
+  "settingsSubscription": {
+    "zh-Hans": "SecretSnap Pro",
+    "zh-Hant": "SecretSnap Pro",
+    "ja": "SecretSnap Pro",
+    "de": "SecretSnap Pro",
+    "fr": "SecretSnap Pro",
+    "es": "SecretSnap Pro",
+    "pt": "SecretSnap Pro",
+    "it": "SecretSnap Pro",
+    "ru": "SecretSnap Pro",
+    "vi": "SecretSnap Pro",
+    "th": "SecretSnap Pro"
+  },
+  "shareExtensionImportFailed": {
+    "th": "นำเข้าไม่สำเร็จ"
+  },
+  "shareExtensionNoRecognizableFiles": {
+    "th": "ไม่พบไฟล์ที่รองรับ โปรดลองอีกครั้ง"
+  },
+  "shareExtensionPleaseWait": {
+    "th": "โปรดรอสักครู่…"
+  },
+  "tags": {
+    "de": "Tags"
+  },
+  "tagsSection": {
+    "de": "Tags"
+  },
+  "themeSystem": {
+    "de": "System"
+  },
+  "timeoutFiveMinutes": {
+    "fr": "5 minutes"
+  },
+  "timeoutOneMinute": {
+    "fr": "1 minute"
+  },
+  "timeoutTenMinutes": {
+    "fr": "10 minutes"
+  },
+  "timeoutTwoMinutes": {
+    "fr": "2 minutes"
+  },
+  "unsupportedFileType": {
+    "th": "ประเภทไฟล์ไม่รองรับ"
+  },
+  "version": {
+    "de": "Version",
+    "fr": "Version"
+  },
+  "videoBadge": {
+    "de": "Video",
+    "it": "Video",
+    "vi": "Video"
+  },
+  "videoPause": {
+    "de": "Pause",
+    "fr": "Pause"
+  },
+  "videoSection": {
+    "de": "Video",
+    "it": "Video",
+    "vi": "Video"
+  },
+  "videoSpeed05": {
+    "zh-Hans": "0.5×",
+    "zh-Hant": "0.5×",
+    "ja": "0.5×",
+    "ko": "0.5×",
+    "es": "0,5×",
+    "ru": "0,5×",
+    "vi": "0,5×",
+    "th": "0.5×"
+  },
+  "videoSpeed10": {
+    "zh-Hans": "1.0×",
+    "zh-Hant": "1.0×",
+    "ja": "1.0×",
+    "ko": "1.0×",
+    "es": "1,0×",
+    "ru": "1,0×",
+    "vi": "1,0×",
+    "th": "1.0×"
+  },
+  "videoSpeed15": {
+    "zh-Hans": "1.5×",
+    "zh-Hant": "1.5×",
+    "ja": "1.5×",
+    "ko": "1.5×",
+    "es": "1,5×",
+    "ru": "1,5×",
+    "vi": "1,5×",
+    "th": "1.5×"
+  },
+  "videoSpeed20": {
+    "zh-Hans": "2.0×",
+    "zh-Hant": "2.0×",
+    "ja": "2.0×",
+    "ko": "2.0×",
+    "es": "2,0×",
+    "ru": "2,0×",
+    "vi": "2,0×",
+    "th": "2.0×"
+  },
+  "whatsNewDecoyBody": {
+    "th": "เปิดตู้นิรภัยปลอมที่มีรูปไม่สำคัญเมื่อมีคนขอรหัสผ่าน ต้องใช้ Pro"
+  },
+  "whatsNewDecoyTitle": {
+    "th": "รหัสผ่านหลอก"
+  },
+  "whatsNewEmergencyLockBody": {
+    "th": "พลิกโทรศัพท์หงายหน้าลงเพื่อล็อกตู้นิรภัยทันที"
+  },
+  "whatsNewEmergencyLockTitle": {
+    "th": "ล็อกฉุกเฉิน"
+  },
+  "whatsNewExportFixesBody": {
+    "th": "การแชร์และส่งออกจากหน้ารายละเอียดสื่อทำงานได้อย่างเสถียร"
+  },
+  "whatsNewExportFixesTitle": {
+    "th": "ปรับปรุงการส่งออกและแชร์"
+  },
+  "whatsNewPinchBody": {
+    "th": "ใช้นิ้วบีบและเลื่อนดูรูปภาพและวิดีโอในโหมดดู คล้ายแอปรูปภาพ"
+  },
+  "whatsNewPinchTitle": {
+    "th": "บีบเพื่อซูม"
+  },
+  "whatsNewSubscriptionBody": {
+    "th": "อัปเกรด กู้คืนการซื้อ และจัดการแผนของคุณได้จากการตั้งค่า"
+  },
+  "whatsNewSubscriptionTitle": {
+    "th": "จัดการการสมัครสมาชิก"
+  }
+}
